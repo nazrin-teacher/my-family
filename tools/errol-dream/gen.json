@@ -350,14 +350,14 @@
  "e|Eye!": {
   "text": "Eye!",
   "file": "dream/audio/e/eye.mp3",
-  "score": 2.0,
-  "used": "Eye!",
+  "score": 0.0,
+  "used": "eye-cut sp0.85 c150",
   "speed": 0.9,
   "heard": [
-   "Lie",
-   "Lie"
+   "I",
+   "I"
   ],
-  "dur": 0.53
+  "dur": 0.51
  },
  "e|I've got two eyes.": {
   "text": "I've got two eyes.",
@@ -470,14 +470,14 @@
  "e|Find the mouth!": {
   "text": "Find the mouth!",
   "file": "dream/audio/e/find_the_mouth.mp3",
-  "score": 0.6666666666666666,
-  "used": "Find the mouth!",
+  "score": 0.0,
+  "used": "th-splice think sp0.9",
   "speed": 0.9,
   "heard": [
-   "Find the mouse.",
-   "Find the mouse."
+   "Find the mouth.",
+   "Find the mouth."
   ],
-  "dur": 1.05
+  "dur": 0.77
  },
  "e|Yes! The mouth!": {
   "text": "Yes! The mouth!",
@@ -518,26 +518,26 @@
  "e|Mouth!": {
   "text": "Mouth!",
   "file": "dream/audio/e/mouth.mp3",
-  "score": 2.0,
-  "used": "Mouth!",
+  "score": 0.0,
+  "used": "th-splice thank you sp0.85",
   "speed": 0.9,
   "heard": [
-   "Mouse",
-   "mouse"
+   "Mouth.",
+   "Mouth"
   ],
-  "dur": 0.56
+  "dur": 0.52
  },
  "e|I've got one mouth.": {
   "text": "I've got one mouth.",
   "file": "dream/audio/e/ive_got_one_mouth.mp3",
-  "score": 0.4,
-  "used": "I've got one mouth.",
+  "score": 0.0,
+  "used": "th-splice thank you sp0.9",
   "speed": 0.9,
   "heard": [
-   "I've got one mouse.",
-   "I've got one mouse."
+   "I've got one mouth.",
+   "I've got one mouth."
   ],
-  "dur": 1.11
+  "dur": 0.96
  },
  "e|Yes! Mouth!": {
   "text": "Yes! Mouth!",
@@ -719,18 +719,6 @@
   ],
   "dur": 1.03
  },
- "e|Find fingers!": {
-  "text": "Find fingers!",
-  "file": "dream/audio/e/find_fingers.mp3",
-  "score": 0.0,
-  "used": "Find fingers!",
-  "speed": 0.9,
-  "heard": [
-   "Find fingers.",
-   "Find fingers."
-  ],
-  "dur": 0.99
- },
  "e|Yes! Fingers!": {
   "text": "Yes! Fingers!",
   "file": "dream/audio/e/yes_fingers.mp3",
@@ -742,30 +730,6 @@
    "Yes, fingers."
   ],
   "dur": 1.26
- },
- "e|No, that's fingers. Try again!": {
-  "text": "No, that's fingers. Try again!",
-  "file": "dream/audio/e/no_thats_fingers_try_again.mp3",
-  "score": 0.0,
-  "used": "No, that's fingers. Try again!",
-  "speed": 0.9,
-  "heard": [
-   "No, that's fingers. Try again.",
-   "No, that's fingers try again"
-  ],
-  "dur": 2.07
- },
- "e|That's fingers. Try again!": {
-  "text": "That's fingers. Try again!",
-  "file": "dream/audio/e/thats_fingers_try_again.mp3",
-  "score": 0.0,
-  "used": "That's fingers. Try again!",
-  "speed": 0.9,
-  "heard": [
-   "That's fingers, try again.",
-   "That's fingers try again"
-  ],
-  "dur": 1.8
  },
  "e|Fingers!": {
   "text": "Fingers!",
@@ -958,18 +922,6 @@
    "Make a monster"
   ],
   "dur": 1.0
- },
- "e|Find two the same! Say it!": {
-  "text": "Find two the same! Say it!",
-  "file": "dream/audio/e/find_two_the_same_say_it.mp3",
-  "score": 0.16666666666666666,
-  "used": "Find two the same! Say it.",
-  "speed": 0.85,
-  "heard": [
-   "Fine to the same, say it.",
-   "Find to the same, say it."
-  ],
-  "dur": 1.93
  },
  "e|Look! What's next?": {
   "text": "Look! What's next?",
@@ -1523,18 +1475,6 @@
   ],
   "dur": 2.06
  },
- "e|Touch, touch, touch... hands!": {
-  "text": "Touch, touch, touch... hands!",
-  "file": "dream/audio/e/touch_touch_touch_hands.mp3",
-  "score": 0.0,
-  "used": "Touch, touch, touch... hands!",
-  "speed": 0.9,
-  "heard": [
-   "Touch, touch, touch. Hands.",
-   "touch touch touch hands"
-  ],
-  "dur": 2.01
- },
  "e|Touch, touch, touch... fingers!": {
   "text": "Touch, touch, touch... fingers!",
   "file": "dream/audio/e/touch_touch_touch_fingers.mp3",
@@ -1835,42 +1775,6 @@
   ],
   "dur": 1.29
  },
- "e|Point to Lucy's head!": {
-  "text": "Point to Lucy's head!",
-  "file": "dream/audio/e/point_to_lucys_head.mp3",
-  "score": 0.0,
-  "used": "Point to Lucy's head!",
-  "speed": 0.9,
-  "heard": [
-   "Point to Lucy's head.",
-   "Point to Lucy's head"
-  ],
-  "dur": 1.3
- },
- "e|How many heads has Lucy got?": {
-  "text": "How many heads has Lucy got?",
-  "file": "dream/audio/e/how_many_heads_has_lucy_got.mp3",
-  "score": 0.0,
-  "used": "How many heads has Lucy got?",
-  "speed": 0.9,
-  "heard": [
-   "How many heads has Lucy got?",
-   "How many heads has Lucy got?"
-  ],
-  "dur": 1.63
- },
- "e|She has got one head.": {
-  "text": "She has got one head.",
-  "file": "dream/audio/e/she_has_got_one_head.mp3",
-  "score": 0.0,
-  "used": "She has got one head.",
-  "speed": 0.9,
-  "heard": [
-   "She has got one head.",
-   "She has got one head."
-  ],
-  "dur": 1.37
- },
  "e|ears, eyes, ears... What's next?": {
   "text": "ears, eyes, ears... What's next?",
   "file": "dream/audio/e/ears_eyes_ears_whats_next.mp3",
@@ -1966,30 +1870,6 @@
    "legs arms legs arms"
   ],
   "dur": 1.93
- },
- "e|eyes, eyes, nose... What's next?": {
-  "text": "eyes, eyes, nose... What's next?",
-  "file": "dream/audio/e/eyes_eyes_nose_whats_next.mp3",
-  "score": 0.0,
-  "used": "eyes, eyes, nose... What's next?",
-  "speed": 0.9,
-  "heard": [
-   "Eyes, eyes, nose. What's next?",
-   "Eyes eyes nose, what's next?"
-  ],
-  "dur": 2.18
- },
- "e|eyes, eyes, nose, nose!": {
-  "text": "eyes, eyes, nose, nose!",
-  "file": "dream/audio/e/eyes_eyes_nose_nose.mp3",
-  "score": 0.0,
-  "used": "eyes, eyes, nose, nose!",
-  "speed": 0.9,
-  "heard": [
-   "Eyes, eyes, nose, nose.",
-   "Eyes, eyes, nose, nose."
-  ],
-  "dur": 1.84
  },
  "e|head, mouth, head... What's next?": {
   "text": "head, mouth, head... What's next?",
@@ -2198,14 +2078,14 @@
  "e|One mouth!": {
   "text": "One mouth!",
   "file": "dream/audio/e/one_mouth.mp3",
-  "score": 1.0,
-  "used": "One mouth!",
+  "score": 0.0,
+  "used": "th-splice think sp0.85",
   "speed": 0.9,
   "heard": [
-   "One mouse.",
-   "One mouse."
+   "One mouth.",
+   "One mouth"
   ],
-  "dur": 0.73
+  "dur": 0.75
  },
  "e|Make a monster! One mouth!": {
   "text": "Make a monster! One mouth!",
@@ -2498,11 +2378,11 @@
  "e|Eight!": {
   "text": "Eight!",
   "file": "dream/audio/e/eight.mp3",
-  "score": 1.0,
-  "used": "Eight!",
+  "score": 0.0,
+  "used": "PH:\u02c8e\u026at! pitch=1.18921 +boost",
   "speed": 0.95,
   "heard": [
-   "Yeah.",
+   "Eight.",
    "8"
   ],
   "dur": 0.48
@@ -2843,18 +2723,6 @@
   ],
   "dur": 2.06
  },
- "e|Yes! A bag! It's not a body part.": {
-  "text": "Yes! A bag! It's not a body part.",
-  "file": "dream/audio/e/yes_a_bag_its_not_a_body_part.mp3",
-  "score": 0.0,
-  "used": "Yes! A bag! It's not a body part.",
-  "speed": 0.9,
-  "heard": [
-   "Yes, a bag. It's not a body part.",
-   "Yes, a bag. It's not a body part."
-  ],
-  "dur": 2.41
- },
  "e|That's a leg. It's a body part.": {
   "text": "That's a leg. It's a body part.",
   "file": "dream/audio/e/thats_a_leg_its_a_body_part.mp3",
@@ -2866,18 +2734,6 @@
    "That's a leg. It's a body part."
   ],
   "dur": 2.11
- },
- "e|That's fingers. It's a body part.": {
-  "text": "That's fingers. It's a body part.",
-  "file": "dream/audio/e/thats_fingers_its_a_body_part.mp3",
-  "score": 0.0,
-  "used": "That's fingers. It's a body part.",
-  "speed": 0.9,
-  "heard": [
-   "That's fingers, it's a body part.",
-   "That's fingers. It's a body part."
-  ],
-  "dur": 2.14
  },
  "e|That's a mouth. It's a body part.": {
   "text": "That's a mouth. It's a body part.",
@@ -3022,18 +2878,6 @@
    "Wiggle your fingers."
   ],
   "dur": 1.07
- },
- "e|Open your mouth!": {
-  "text": "Open your mouth!",
-  "file": "dream/audio/e/open_your_mouth.mp3",
-  "score": 0.3333333333333333,
-  "used": "Open your mouth!",
-  "speed": 0.8,
-  "heard": [
-   "Open your mouth.",
-   "Open your mouse."
-  ],
-  "dur": 1.26
  },
  "e|Jump! Jump! Jump!": {
   "text": "Jump! Jump! Jump!",
@@ -3647,126 +3491,6 @@
   ],
   "dur": 1.5
  },
- "e|Wow! 31 balloons!": {
-  "text": "Wow! 31 balloons!",
-  "file": "dream/audio/e/wow_31_balloons.mp3",
-  "score": 0.6666666666666666,
-  "used": "Wow! 31 balloons!",
-  "speed": 0.9,
-  "heard": [
-   "Wow, thirty-one balloons.",
-   "Wow 31 balloons"
-  ],
-  "dur": 1.73
- },
- "e|Wow! 32 balloons!": {
-  "text": "Wow! 32 balloons!",
-  "file": "dream/audio/e/wow_32_balloons.mp3",
-  "score": 0.6666666666666666,
-  "used": "Wow! 32 balloons!",
-  "speed": 0.9,
-  "heard": [
-   "Wow, thirty-two balloons.",
-   "Wow, 32 balloons."
-  ],
-  "dur": 1.63
- },
- "e|Wow! 33 balloons!": {
-  "text": "Wow! 33 balloons!",
-  "file": "dream/audio/e/wow_33_balloons.mp3",
-  "score": 0.6666666666666666,
-  "used": "Wow! 33 balloons!",
-  "speed": 0.9,
-  "heard": [
-   "Wow, thirty three balloons",
-   "Wow 33 balloons"
-  ],
-  "dur": 1.77
- },
- "e|Wow! 34 balloons!": {
-  "text": "Wow! 34 balloons!",
-  "file": "dream/audio/e/wow_34_balloons.mp3",
-  "score": 0.6666666666666666,
-  "used": "Wow! 34 balloons!",
-  "speed": 0.9,
-  "heard": [
-   "Wow, thirty four balloons",
-   "Wow 34 balloons"
-  ],
-  "dur": 1.71
- },
- "e|Wow! 35 balloons!": {
-  "text": "Wow! 35 balloons!",
-  "file": "dream/audio/e/wow_35_balloons.mp3",
-  "score": 0.6666666666666666,
-  "used": "Wow! 35 balloons!",
-  "speed": 0.9,
-  "heard": [
-   "Wow thirty five balloons",
-   "Wow 35 balloons"
-  ],
-  "dur": 1.8
- },
- "e|Wow! 36 balloons!": {
-  "text": "Wow! 36 balloons!",
-  "file": "dream/audio/e/wow_36_balloons.mp3",
-  "score": 0.6666666666666666,
-  "used": "Wow! 36 balloons!",
-  "speed": 0.9,
-  "heard": [
-   "Wow, thirty-six balloons",
-   "Wow 36 balloons"
-  ],
-  "dur": 1.9
- },
- "e|Wow! 37 balloons!": {
-  "text": "Wow! 37 balloons!",
-  "file": "dream/audio/e/wow_37_balloons.mp3",
-  "score": 0.6666666666666666,
-  "used": "Wow! 37 balloons!",
-  "speed": 0.9,
-  "heard": [
-   "Wow thirty-seven balloons",
-   "Wow 37 balloons"
-  ],
-  "dur": 1.98
- },
- "e|Wow! 38 balloons!": {
-  "text": "Wow! 38 balloons!",
-  "file": "dream/audio/e/wow_38_balloons.mp3",
-  "score": 0.6666666666666666,
-  "used": "Wow! 38 balloons!",
-  "speed": 0.9,
-  "heard": [
-   "Wow, thirty-eight balloons.",
-   "Wow 38 balloons"
-  ],
-  "dur": 1.73
- },
- "e|Wow! 39 balloons!": {
-  "text": "Wow! 39 balloons!",
-  "file": "dream/audio/e/wow_39_balloons.mp3",
-  "score": 0.6666666666666666,
-  "used": "Wow! 39 balloons!",
-  "speed": 0.9,
-  "heard": [
-   "Wow, thirty-nine balloons.",
-   "Wow 39 balloons"
-  ],
-  "dur": 1.8
- },
- "e|Wow! 40 balloons!": {
-  "text": "Wow! 40 balloons!",
-  "file": "dream/audio/e/wow_40_balloons.mp3",
-  "score": 0.3333333333333333,
-  "used": "Wow! 40 balloons!",
-  "speed": 0.9,
-  "heard": [
-   "Wow, forty balloons.",
-   "Wow, 40 balloons."
-  ],
-  "dur": 1.54
- },
  "e|Dance!": {
   "text": "Dance!",
   "file": "dream/audio/e/dance.mp3",
@@ -4342,5 +4066,257 @@
    "No, I haven't. I haven't got a hat."
   ],
   "dur": 1.98
+ },
+ "e|Find the fingers!": {
+  "text": "Find the fingers!",
+  "file": "dream/audio/e/find_the_fingers.mp3",
+  "score": 0.0,
+  "used": "Find the fingers!",
+  "speed": 0.9,
+  "heard": [
+   "Find the fingers.",
+   "Find the fingers."
+  ],
+  "dur": 1.07
+ },
+ "e|Yes! The fingers!": {
+  "text": "Yes! The fingers!",
+  "file": "dream/audio/e/yes_the_fingers.mp3",
+  "score": 0.0,
+  "used": "Yes! The fingers!",
+  "speed": 0.9,
+  "heard": [
+   "Yes, the fingers.",
+   "Yes, the fingers."
+  ],
+  "dur": 1.29
+ },
+ "e|No, those are the fingers. Try again!": {
+  "text": "No, those are the fingers. Try again!",
+  "file": "dream/audio/e/no_those_are_the_fingers_try_again.mp3",
+  "score": 0.0,
+  "used": "No, those are the fingers. Try again!",
+  "speed": 0.9,
+  "heard": [
+   "No, those are the fingers. Try again.",
+   "No, those are the fingers. Try again."
+  ],
+  "dur": 2.41
+ },
+ "e|Those are the fingers. Try again!": {
+  "text": "Those are the fingers. Try again!",
+  "file": "dream/audio/e/those_are_the_fingers_try_again.mp3",
+  "score": 0.0,
+  "used": "Those are the fingers. Try again!",
+  "speed": 0.9,
+  "heard": [
+   "Those are the fingers, try again.",
+   "Those are the fingers. Try again."
+  ],
+  "dur": 2.24
+ },
+ "e|Find a pair! Say it!": {
+  "text": "Find a pair! Say it!",
+  "file": "dream/audio/e/find_a_pair_say_it.mp3",
+  "score": 0.0,
+  "used": "Find a pair! Say it!",
+  "speed": 0.9,
+  "heard": [
+   "Find a pair, say it.",
+   "Find a pair, say it."
+  ],
+  "dur": 1.46
+ },
+ "e|It's a draw! Well done, everyone!": {
+  "text": "It's a draw! Well done, everyone!",
+  "file": "dream/audio/e/its_a_draw_well_done_everyone.mp3",
+  "score": 0.0,
+  "used": "It's a draw! Well done, everyone!",
+  "speed": 0.9,
+  "heard": [
+   "It's a draw, well done everyone!",
+   "It's a draw. Well done, everyone."
+  ],
+  "dur": 2.11
+ },
+ "e|This is Dan! Point to Dan's nose!": {
+  "text": "This is Dan! Point to Dan's nose!",
+  "file": "dream/audio/e/this_is_dan_point_to_dans_nose.mp3",
+  "score": 0.0,
+  "used": "This is Dan! Point to Dan's nose!",
+  "speed": 0.9,
+  "heard": [
+   "This is Dan. Point to Dan's nose.",
+   "This is Dan. Point to Dan's nose."
+  ],
+  "dur": 2.33
+ },
+ "e|This is Lucy! Point to Lucy's ears!": {
+  "text": "This is Lucy! Point to Lucy's ears!",
+  "file": "dream/audio/e/this_is_lucy_point_to_lucys_ears.mp3",
+  "score": 0.0,
+  "used": "This is Lucy! Point to Lucy's ears!",
+  "speed": 0.9,
+  "heard": [
+   "This is Lucy. Point to Lucy's ears.",
+   "This is Lucy. Point to Lucy's ears."
+  ],
+  "dur": 2.45
+ },
+ "e|This is Dan! Point to Dan's hands!": {
+  "text": "This is Dan! Point to Dan's hands!",
+  "file": "dream/audio/e/this_is_dan_point_to_dans_hands.mp3",
+  "score": 0.0,
+  "used": "This is Dan! Point to Dan's hands!",
+  "speed": 0.9,
+  "heard": [
+   "This is Dan. Point to Dan's hands.",
+   "This is Dan. Point to Dan's hands."
+  ],
+  "dur": 2.33
+ },
+ "e|This is Lucy! Point to Lucy's eyes!": {
+  "text": "This is Lucy! Point to Lucy's eyes!",
+  "file": "dream/audio/e/this_is_lucy_point_to_lucys_eyes.mp3",
+  "score": 0.0,
+  "used": "This is Lucy! Point to Lucy's eyes!",
+  "speed": 0.9,
+  "heard": [
+   "This is Lucy. Point to Lucy's eyes.",
+   "This is Lucy. Point to Lucy's eyes."
+  ],
+  "dur": 2.39
+ },
+ "e|This is Dan! Point to Dan's legs!": {
+  "text": "This is Dan! Point to Dan's legs!",
+  "file": "dream/audio/e/this_is_dan_point_to_dans_legs.mp3",
+  "score": 0.0,
+  "used": "This is Dan! Point to Dan's legs!",
+  "speed": 0.9,
+  "heard": [
+   "This is Dan. Point to Dan's legs.",
+   "This is Dan. Point to Dan's legs."
+  ],
+  "dur": 2.33
+ },
+ "e|This is Lucy! Point to Lucy's mouth!": {
+  "text": "This is Lucy! Point to Lucy's mouth!",
+  "file": "dream/audio/e/this_is_lucy_point_to_lucys_mouth.mp3",
+  "score": 0.0,
+  "used": "This is Lucy! Point to Lucy's mouth!",
+  "speed": 0.9,
+  "heard": [
+   "This is Lucy. Point to Lucy's mouth.",
+   "This is Lucy. Point to Lucy's mouth."
+  ],
+  "dur": 2.35
+ },
+ "e|This is Dan! Point to Dan's arms!": {
+  "text": "This is Dan! Point to Dan's arms!",
+  "file": "dream/audio/e/this_is_dan_point_to_dans_arms.mp3",
+  "score": 0.0,
+  "used": "This is Dan! Point to Dan's arms!",
+  "speed": 0.9,
+  "heard": [
+   "This is Dan, point to Dan's arms.",
+   "This is Dan. Point to Dan's arms."
+  ],
+  "dur": 2.22
+ },
+ "e|Point to Lucy's fingers!": {
+  "text": "Point to Lucy's fingers!",
+  "file": "dream/audio/e/point_to_lucys_fingers.mp3",
+  "score": 0.0,
+  "used": "Point to Lucy's fingers!",
+  "speed": 0.9,
+  "heard": [
+   "Point to Lucy's fingers.",
+   "Point to Lucy's fingers"
+  ],
+  "dur": 1.37
+ },
+ "e|This is Lucy! Point to Lucy's fingers!": {
+  "text": "This is Lucy! Point to Lucy's fingers!",
+  "file": "dream/audio/e/this_is_lucy_point_to_lucys_fingers.mp3",
+  "score": 0.0,
+  "used": "This is Lucy! Point to Lucy's fingers!",
+  "speed": 0.9,
+  "heard": [
+   "This is Lucy. Point to Lucy's fingers.",
+   "This is Lucy. Point to Lucy's fingers."
+  ],
+  "dur": 2.5
+ },
+ "e|How many fingers has Lucy got?": {
+  "text": "How many fingers has Lucy got?",
+  "file": "dream/audio/e/how_many_fingers_has_lucy_got.mp3",
+  "score": 0.0,
+  "used": "How many fingers has Lucy got?",
+  "speed": 0.9,
+  "heard": [
+   "How many fingers has Lucy got?",
+   "How many fingers has Lucy got?"
+  ],
+  "dur": 1.84
+ },
+ "e|She has got ten fingers.": {
+  "text": "She has got ten fingers.",
+  "file": "dream/audio/e/she_has_got_ten_fingers.mp3",
+  "score": 0.0,
+  "used": "She has got ten fingers.",
+  "speed": 0.9,
+  "heard": [
+   "She has got ten fingers.",
+   "She has got ten fingers."
+  ],
+  "dur": 1.52
+ },
+ "e|eyes, nose, eyes... What's next?": {
+  "text": "eyes, nose, eyes... What's next?",
+  "file": "dream/audio/e/eyes_nose_eyes_whats_next.mp3",
+  "score": 0.0,
+  "used": "eyes, nose, eyes... What's next?",
+  "speed": 0.9,
+  "heard": [
+   "Eyes, nose, eyes. What's next?",
+   "Eyes, nose, eyes. What's next?"
+  ],
+  "dur": 2.2
+ },
+ "e|eyes, nose, eyes, nose!": {
+  "text": "eyes, nose, eyes, nose!",
+  "file": "dream/audio/e/eyes_nose_eyes_nose.mp3",
+  "score": 0.0,
+  "used": "eyes, nose, eyes, nose!",
+  "speed": 0.9,
+  "heard": [
+   "Eyes, nose, eyes, nose.",
+   "Eyes, nose, eyes, nose."
+  ],
+  "dur": 1.73
+ },
+ "e|Yes! A schoolbag! It's not a body part.": {
+  "text": "Yes! A schoolbag! It's not a body part.",
+  "file": "dream/audio/e/yes_a_schoolbag_its_not_a_body_part.mp3",
+  "score": 0.4444444444444444,
+  "used": "Yes! A schoolbag! It's not a body part.",
+  "speed": 0.9,
+  "heard": [
+   "Yes, a school bag. It's not a body part.",
+   "Yes, a school bag. It's not a body part."
+  ],
+  "dur": 2.75
+ },
+ "e|They're fingers. They're body parts.": {
+  "text": "They're fingers. They're body parts.",
+  "file": "dream/audio/e/theyre_fingers_theyre_body_parts.mp3",
+  "score": 0.8571428571428571,
+  "used": "They're fingers. They're body parts.",
+  "speed": 0.9,
+  "heard": [
+   "They are fingers, their body parts.",
+   "Their fingers, their body parts."
+  ],
+  "dur": 2.14
  }
 }
