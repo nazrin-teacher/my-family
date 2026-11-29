@@ -1,0 +1,4346 @@
+{
+ "e|Great!": {
+  "text": "Great!",
+  "file": "dream/audio/e/great.mp3",
+  "score": 0.0,
+  "used": "Great!",
+  "speed": 0.9,
+  "heard": [
+   "Great.",
+   "Great!"
+  ],
+  "dur": 0.66
+ },
+ "e|Well done!": {
+  "text": "Well done!",
+  "file": "dream/audio/e/well_done.mp3",
+  "score": 0.0,
+  "used": "Well done!",
+  "speed": 0.9,
+  "heard": [
+   "Well done.",
+   "Well done."
+  ],
+  "dur": 0.83
+ },
+ "e|Super!": {
+  "text": "Super!",
+  "file": "dream/audio/e/super.mp3",
+  "score": 0.0,
+  "used": "Super!",
+  "speed": 0.9,
+  "heard": [
+   "Super",
+   "Super"
+  ],
+  "dur": 0.67
+ },
+ "e|Good job!": {
+  "text": "Good job!",
+  "file": "dream/audio/e/good_job.mp3",
+  "score": 0.0,
+  "used": "Good job!",
+  "speed": 0.9,
+  "heard": [
+   "Good job.",
+   "Good job!"
+  ],
+  "dur": 0.86
+ },
+ "e|Brilliant!": {
+  "text": "Brilliant!",
+  "file": "dream/audio/e/brilliant.mp3",
+  "score": 0.0,
+  "used": "Brilliant!",
+  "speed": 0.9,
+  "heard": [
+   "Brilliant.",
+   "Brilliant"
+  ],
+  "dur": 0.83
+ },
+ "e|Yes!": {
+  "text": "Yes!",
+  "file": "dream/audio/e/yes.mp3",
+  "score": 0.0,
+  "used": "Yes!",
+  "speed": 0.9,
+  "heard": [
+   "Yes.",
+   "Yes."
+  ],
+  "dur": 0.52
+ },
+ "e|Try again!": {
+  "text": "Try again!",
+  "file": "dream/audio/e/try_again.mp3",
+  "score": 0.0,
+  "used": "Try again!",
+  "speed": 0.9,
+  "heard": [
+   "Try again.",
+   "Try again."
+  ],
+  "dur": 0.86
+ },
+ "e|All done! Well done!": {
+  "text": "All done! Well done!",
+  "file": "dream/audio/e/all_done_well_done.mp3",
+  "score": 0.0,
+  "used": "All done! Well done!",
+  "speed": 0.9,
+  "heard": [
+   "All done, well done.",
+   "All done, well done."
+  ],
+  "dur": 1.6
+ },
+ "e|Good try!": {
+  "text": "Good try!",
+  "file": "dream/audio/e/good_try.mp3",
+  "score": 0.0,
+  "used": "Good try!",
+  "speed": 0.9,
+  "heard": [
+   "Good try.",
+   "Good try."
+  ],
+  "dur": 0.73
+ },
+ "e|Super star!": {
+  "text": "Super star!",
+  "file": "dream/audio/e/super_star.mp3",
+  "score": 2.0,
+  "used": "Super star!",
+  "speed": 0.9,
+  "heard": [
+   "Superstar",
+   "Superstar"
+  ],
+  "dur": 1.06
+ },
+ "e|Sound on!": {
+  "text": "Sound on!",
+  "file": "dream/audio/e/sound_on.mp3",
+  "score": 0.0,
+  "used": "Sound on!",
+  "speed": 0.9,
+  "heard": [
+   "Sound on.",
+   "Sound on."
+  ],
+  "dur": 0.92
+ },
+ "e|Find the head!": {
+  "text": "Find the head!",
+  "file": "dream/audio/e/find_the_head.mp3",
+  "score": 0.0,
+  "used": "Find the head!",
+  "speed": 0.9,
+  "heard": [
+   "Find the head.",
+   "Find the head."
+  ],
+  "dur": 0.9
+ },
+ "e|Yes! The head!": {
+  "text": "Yes! The head!",
+  "file": "dream/audio/e/yes_the_head.mp3",
+  "score": 0.0,
+  "used": "Yes! The head!",
+  "speed": 0.9,
+  "heard": [
+   "Yes, the head.",
+   "Yes, the head."
+  ],
+  "dur": 0.99
+ },
+ "e|No, that's the head. Try again!": {
+  "text": "No, that's the head. Try again!",
+  "file": "dream/audio/e/no_thats_the_head_try_again.mp3",
+  "score": 0.0,
+  "used": "No, that's the head. Try again!",
+  "speed": 0.9,
+  "heard": [
+   "No, that's the head. Try again.",
+   "No, that's the head. Try again."
+  ],
+  "dur": 1.93
+ },
+ "e|That's the head. Try again!": {
+  "text": "That's the head. Try again!",
+  "file": "dream/audio/e/thats_the_head_try_again.mp3",
+  "score": 0.0,
+  "used": "That's the head. Try again!",
+  "speed": 0.9,
+  "heard": [
+   "That's the head, try again.",
+   "That's the head, try again."
+  ],
+  "dur": 1.86
+ },
+ "e|Head!": {
+  "text": "Head!",
+  "file": "dream/audio/e/head.mp3",
+  "score": 1.0,
+  "used": "Head.",
+  "speed": 0.85,
+  "heard": [
+   "Head",
+   "had"
+  ],
+  "dur": 0.48
+ },
+ "e|I've got one head.": {
+  "text": "I've got one head.",
+  "file": "dream/audio/e/ive_got_one_head.mp3",
+  "score": 0.0,
+  "used": "I've got one head.",
+  "speed": 0.9,
+  "heard": [
+   "I've got one head.",
+   "I've got one head."
+  ],
+  "dur": 0.94
+ },
+ "e|Yes! Head!": {
+  "text": "Yes! Head!",
+  "file": "dream/audio/e/yes_head.mp3",
+  "score": 0.0,
+  "used": "Yes! Head!",
+  "speed": 0.9,
+  "heard": [
+   "Yes, head.",
+   "Yes, head."
+  ],
+  "dur": 0.82
+ },
+ "e|Find the ear!": {
+  "text": "Find the ear!",
+  "file": "dream/audio/e/find_the_ear.mp3",
+  "score": 0.0,
+  "used": "Find the ear!",
+  "speed": 0.9,
+  "heard": [
+   "Find the ear.",
+   "Find the ear."
+  ],
+  "dur": 1.0
+ },
+ "e|Yes! The ear!": {
+  "text": "Yes! The ear!",
+  "file": "dream/audio/e/yes_the_ear.mp3",
+  "score": 0.0,
+  "used": "Yes! The ear!",
+  "speed": 0.9,
+  "heard": [
+   "Yes, the ear.",
+   "Yes, the ear."
+  ],
+  "dur": 1.11
+ },
+ "e|No, that's the ear. Try again!": {
+  "text": "No, that's the ear. Try again!",
+  "file": "dream/audio/e/no_thats_the_ear_try_again.mp3",
+  "score": 0.0,
+  "used": "No, that's the ear. Try again!",
+  "speed": 0.85,
+  "heard": [
+   "No, that's the ear. Try again.",
+   "No, that's the ear. Try again."
+  ],
+  "dur": 2.11
+ },
+ "e|That's the ear. Try again!": {
+  "text": "That's the ear. Try again!",
+  "file": "dream/audio/e/thats_the_ear_try_again.mp3",
+  "score": 0.0,
+  "used": "That's the ear. Try again!",
+  "speed": 0.9,
+  "heard": [
+   "That's the ear, try again.",
+   "That's the ear, try again."
+  ],
+  "dur": 1.8
+ },
+ "e|Ear!": {
+  "text": "Ear!",
+  "file": "dream/audio/e/ear.mp3",
+  "score": 0.0,
+  "used": "Ear.",
+  "speed": 0.95,
+  "heard": [
+   "Ear.",
+   "ear"
+  ],
+  "dur": 0.48
+ },
+ "e|I've got two ears.": {
+  "text": "I've got two ears.",
+  "file": "dream/audio/e/ive_got_two_ears.mp3",
+  "score": 0.0,
+  "used": "I've got two ears.",
+  "speed": 0.9,
+  "heard": [
+   "I've got two ears.",
+   "I've got two ears."
+  ],
+  "dur": 1.17
+ },
+ "e|Yes! Ear!": {
+  "text": "Yes! Ear!",
+  "file": "dream/audio/e/yes_ear.mp3",
+  "score": 0.0,
+  "used": "Yes! Ear!",
+  "speed": 0.9,
+  "heard": [
+   "Yes, Ear.",
+   "Yes, ear."
+  ],
+  "dur": 0.9
+ },
+ "e|Find the eye!": {
+  "text": "Find the eye!",
+  "file": "dream/audio/e/find_the_eye.mp3",
+  "score": 0.0,
+  "used": "Find the eye!",
+  "speed": 0.9,
+  "heard": [
+   "Find the eye.",
+   "Find the eye."
+  ],
+  "dur": 1.0
+ },
+ "e|Yes! The eye!": {
+  "text": "Yes! The eye!",
+  "file": "dream/audio/e/yes_the_eye.mp3",
+  "score": 0.0,
+  "used": "Yes! The eye!",
+  "speed": 0.9,
+  "heard": [
+   "Yes, the eye.",
+   "Yes, the eye."
+  ],
+  "dur": 1.0
+ },
+ "e|No, that's the eye. Try again!": {
+  "text": "No, that's the eye. Try again!",
+  "file": "dream/audio/e/no_thats_the_eye_try_again.mp3",
+  "score": 0.0,
+  "used": "No, that's the eye. Try again!",
+  "speed": 0.9,
+  "heard": [
+   "No that's the eye, try again.",
+   "No, that's the eye. Try again."
+  ],
+  "dur": 2.03
+ },
+ "e|That's the eye. Try again!": {
+  "text": "That's the eye. Try again!",
+  "file": "dream/audio/e/thats_the_eye_try_again.mp3",
+  "score": 0.0,
+  "used": "That's the eye. Try again!",
+  "speed": 0.9,
+  "heard": [
+   "That's the eye, try again.",
+   "That's the eye, try again."
+  ],
+  "dur": 1.86
+ },
+ "e|Eye!": {
+  "text": "Eye!",
+  "file": "dream/audio/e/eye.mp3",
+  "score": 2.0,
+  "used": "Eye!",
+  "speed": 0.9,
+  "heard": [
+   "Lie",
+   "Lie"
+  ],
+  "dur": 0.53
+ },
+ "e|I've got two eyes.": {
+  "text": "I've got two eyes.",
+  "file": "dream/audio/e/ive_got_two_eyes.mp3",
+  "score": 0.0,
+  "used": "I've got two eyes.",
+  "speed": 0.9,
+  "heard": [
+   "I've got two eyes.",
+   "I've got two eyes."
+  ],
+  "dur": 1.03
+ },
+ "e|Yes! Eye!": {
+  "text": "Yes! Eye!",
+  "file": "dream/audio/e/yes_eye.mp3",
+  "score": 1.0,
+  "used": "Yes! Eye!",
+  "speed": 0.9,
+  "heard": [
+   "Yes, I.",
+   "Yes, I."
+  ],
+  "dur": 0.87
+ },
+ "e|Find the nose!": {
+  "text": "Find the nose!",
+  "file": "dream/audio/e/find_the_nose.mp3",
+  "score": 0.0,
+  "used": "Find the nose!",
+  "speed": 0.9,
+  "heard": [
+   "Find the nose.",
+   "Find the nose."
+  ],
+  "dur": 1.03
+ },
+ "e|Yes! The nose!": {
+  "text": "Yes! The nose!",
+  "file": "dream/audio/e/yes_the_nose.mp3",
+  "score": 0.0,
+  "used": "Yes! The nose!",
+  "speed": 0.9,
+  "heard": [
+   "Yes, the nose.",
+   "Yes, the nose."
+  ],
+  "dur": 1.39
+ },
+ "e|No, that's the nose. Try again!": {
+  "text": "No, that's the nose. Try again!",
+  "file": "dream/audio/e/no_thats_the_nose_try_again.mp3",
+  "score": 0.0,
+  "used": "No, that's the nose. Try again!",
+  "speed": 0.9,
+  "heard": [
+   "No, that's the nose. Try again.",
+   "No, that's the nose. Try again."
+  ],
+  "dur": 2.11
+ },
+ "e|That's the nose. Try again!": {
+  "text": "That's the nose. Try again!",
+  "file": "dream/audio/e/thats_the_nose_try_again.mp3",
+  "score": 0.0,
+  "used": "That's the nose. Try again!",
+  "speed": 0.9,
+  "heard": [
+   "That's the nose, try again.",
+   "That's the nose try again"
+  ],
+  "dur": 1.89
+ },
+ "e|Nose!": {
+  "text": "Nose!",
+  "file": "dream/audio/e/nose.mp3",
+  "score": 0.0,
+  "used": "Nose!",
+  "speed": 0.8,
+  "heard": [
+   "Nose.",
+   "nose"
+  ],
+  "dur": 0.79
+ },
+ "e|I've got one nose.": {
+  "text": "I've got one nose.",
+  "file": "dream/audio/e/ive_got_one_nose.mp3",
+  "score": 0.0,
+  "used": "I've got one nose.",
+  "speed": 0.9,
+  "heard": [
+   "I've got one nose.",
+   "I've got one nose."
+  ],
+  "dur": 1.16
+ },
+ "e|Yes! Nose!": {
+  "text": "Yes! Nose!",
+  "file": "dream/audio/e/yes_nose.mp3",
+  "score": 1.0,
+  "used": "Yes! Nose!",
+  "speed": 0.9,
+  "heard": [
+   "Yes, no's.",
+   "Yes/no's"
+  ],
+  "dur": 1.09
+ },
+ "e|Find the mouth!": {
+  "text": "Find the mouth!",
+  "file": "dream/audio/e/find_the_mouth.mp3",
+  "score": 0.6666666666666666,
+  "used": "Find the mouth!",
+  "speed": 0.9,
+  "heard": [
+   "Find the mouse.",
+   "Find the mouse."
+  ],
+  "dur": 1.05
+ },
+ "e|Yes! The mouth!": {
+  "text": "Yes! The mouth!",
+  "file": "dream/audio/e/yes_the_mouth.mp3",
+  "score": 0.0,
+  "used": "Yes! The mouth!",
+  "speed": 0.9,
+  "heard": [
+   "Yes, the mouth.",
+   "Yes, the mouth."
+  ],
+  "dur": 1.26
+ },
+ "e|No, that's the mouth. Try again!": {
+  "text": "No, that's the mouth. Try again!",
+  "file": "dream/audio/e/no_thats_the_mouth_try_again.mp3",
+  "score": 0.0,
+  "used": "No, that's the mouth. Try again!",
+  "speed": 0.9,
+  "heard": [
+   "No, that's the mouth. Try again.",
+   "No, that's the mouth. Try again."
+  ],
+  "dur": 2.01
+ },
+ "e|That's the mouth. Try again!": {
+  "text": "That's the mouth. Try again!",
+  "file": "dream/audio/e/thats_the_mouth_try_again.mp3",
+  "score": 0.0,
+  "used": "That's the mouth. Try again!",
+  "speed": 0.9,
+  "heard": [
+   "That's the mouth, try again.",
+   "That's the mouth, try again."
+  ],
+  "dur": 1.84
+ },
+ "e|Mouth!": {
+  "text": "Mouth!",
+  "file": "dream/audio/e/mouth.mp3",
+  "score": 2.0,
+  "used": "Mouth!",
+  "speed": 0.9,
+  "heard": [
+   "Mouse",
+   "mouse"
+  ],
+  "dur": 0.56
+ },
+ "e|I've got one mouth.": {
+  "text": "I've got one mouth.",
+  "file": "dream/audio/e/ive_got_one_mouth.mp3",
+  "score": 0.4,
+  "used": "I've got one mouth.",
+  "speed": 0.9,
+  "heard": [
+   "I've got one mouse.",
+   "I've got one mouse."
+  ],
+  "dur": 1.11
+ },
+ "e|Yes! Mouth!": {
+  "text": "Yes! Mouth!",
+  "file": "dream/audio/e/yes_mouth.mp3",
+  "score": 0.0,
+  "used": "Yes! Mouth!",
+  "speed": 0.9,
+  "heard": [
+   "Yes, mouth.",
+   "Yes, mouth."
+  ],
+  "dur": 1.0
+ },
+ "e|Find the arm!": {
+  "text": "Find the arm!",
+  "file": "dream/audio/e/find_the_arm.mp3",
+  "score": 0.0,
+  "used": "Find the arm!",
+  "speed": 0.9,
+  "heard": [
+   "Find the arm.",
+   "Find the arm."
+  ],
+  "dur": 0.94
+ },
+ "e|Yes! The arm!": {
+  "text": "Yes! The arm!",
+  "file": "dream/audio/e/yes_the_arm.mp3",
+  "score": 0.0,
+  "used": "Yes! The arm!",
+  "speed": 0.9,
+  "heard": [
+   "Yes, the arm.",
+   "Yes, the arm."
+  ],
+  "dur": 1.16
+ },
+ "e|No, that's the arm. Try again!": {
+  "text": "No, that's the arm. Try again!",
+  "file": "dream/audio/e/no_thats_the_arm_try_again.mp3",
+  "score": 0.0,
+  "used": "No, that's the arm. Try again!",
+  "speed": 0.9,
+  "heard": [
+   "No, that's the arm. Try again.",
+   "No, that's the arm. Try again."
+  ],
+  "dur": 2.07
+ },
+ "e|That's the arm. Try again!": {
+  "text": "That's the arm. Try again!",
+  "file": "dream/audio/e/thats_the_arm_try_again.mp3",
+  "score": 0.0,
+  "used": "That's the arm. Try again!",
+  "speed": 0.9,
+  "heard": [
+   "That's the arm. Try again.",
+   "That's the arm, try again."
+  ],
+  "dur": 1.84
+ },
+ "e|Arm!": {
+  "text": "Arm!",
+  "file": "dream/audio/e/arm.mp3",
+  "score": 0.0,
+  "used": "Arm!",
+  "speed": 0.95,
+  "heard": [
+   "Arm",
+   "Arm"
+  ],
+  "dur": 0.66
+ },
+ "e|I've got two arms.": {
+  "text": "I've got two arms.",
+  "file": "dream/audio/e/ive_got_two_arms.mp3",
+  "score": 0.0,
+  "used": "I've got two arms.",
+  "speed": 0.9,
+  "heard": [
+   "I've got two arms.",
+   "I've got two arms."
+  ],
+  "dur": 1.26
+ },
+ "e|Yes! Arm!": {
+  "text": "Yes! Arm!",
+  "file": "dream/audio/e/yes_arm.mp3",
+  "score": 0.0,
+  "used": "Yes! Arm!",
+  "speed": 0.9,
+  "heard": [
+   "Yes, Arm.",
+   "Yes, arm."
+  ],
+  "dur": 1.09
+ },
+ "e|Find the hand!": {
+  "text": "Find the hand!",
+  "file": "dream/audio/e/find_the_hand.mp3",
+  "score": 0.0,
+  "used": "Find the hand!",
+  "speed": 0.9,
+  "heard": [
+   "Find the hand.",
+   "Find the hand."
+  ],
+  "dur": 1.09
+ },
+ "e|Yes! The hand!": {
+  "text": "Yes! The hand!",
+  "file": "dream/audio/e/yes_the_hand.mp3",
+  "score": 0.0,
+  "used": "Yes! The hand!",
+  "speed": 0.9,
+  "heard": [
+   "Yes, the hand.",
+   "Yes, the hand."
+  ],
+  "dur": 1.17
+ },
+ "e|No, that's the hand. Try again!": {
+  "text": "No, that's the hand. Try again!",
+  "file": "dream/audio/e/no_thats_the_hand_try_again.mp3",
+  "score": 0.0,
+  "used": "No, that's the hand. Try again!",
+  "speed": 0.9,
+  "heard": [
+   "No, that's the hand. Try again.",
+   "No, that's the hand. Try again."
+  ],
+  "dur": 2.11
+ },
+ "e|That's the hand. Try again!": {
+  "text": "That's the hand. Try again!",
+  "file": "dream/audio/e/thats_the_hand_try_again.mp3",
+  "score": 0.0,
+  "used": "That's the hand. Try again!",
+  "speed": 0.9,
+  "heard": [
+   "That's the hand, try again.",
+   "That's the hand, try again."
+  ],
+  "dur": 1.98
+ },
+ "e|Hand!": {
+  "text": "Hand!",
+  "file": "dream/audio/e/hand.mp3",
+  "score": 0.0,
+  "used": "Hand!",
+  "speed": 0.9,
+  "heard": [
+   "Hand.",
+   "hand"
+  ],
+  "dur": 0.7
+ },
+ "e|I've got two hands.": {
+  "text": "I've got two hands.",
+  "file": "dream/audio/e/ive_got_two_hands.mp3",
+  "score": 0.0,
+  "used": "I've got two hands.",
+  "speed": 0.9,
+  "heard": [
+   "I've got two hands.",
+   "I've got two hands."
+  ],
+  "dur": 1.26
+ },
+ "e|Yes! Hand!": {
+  "text": "Yes! Hand!",
+  "file": "dream/audio/e/yes_hand.mp3",
+  "score": 0.0,
+  "used": "Yes! Hand!",
+  "speed": 0.9,
+  "heard": [
+   "Yes, hand.",
+   "Yes, hand."
+  ],
+  "dur": 1.03
+ },
+ "e|Find fingers!": {
+  "text": "Find fingers!",
+  "file": "dream/audio/e/find_fingers.mp3",
+  "score": 0.0,
+  "used": "Find fingers!",
+  "speed": 0.9,
+  "heard": [
+   "Find fingers.",
+   "Find fingers."
+  ],
+  "dur": 0.99
+ },
+ "e|Yes! Fingers!": {
+  "text": "Yes! Fingers!",
+  "file": "dream/audio/e/yes_fingers.mp3",
+  "score": 0.0,
+  "used": "Yes! Fingers!",
+  "speed": 0.9,
+  "heard": [
+   "Yes, fingers.",
+   "Yes, fingers."
+  ],
+  "dur": 1.26
+ },
+ "e|No, that's fingers. Try again!": {
+  "text": "No, that's fingers. Try again!",
+  "file": "dream/audio/e/no_thats_fingers_try_again.mp3",
+  "score": 0.0,
+  "used": "No, that's fingers. Try again!",
+  "speed": 0.9,
+  "heard": [
+   "No, that's fingers. Try again.",
+   "No, that's fingers try again"
+  ],
+  "dur": 2.07
+ },
+ "e|That's fingers. Try again!": {
+  "text": "That's fingers. Try again!",
+  "file": "dream/audio/e/thats_fingers_try_again.mp3",
+  "score": 0.0,
+  "used": "That's fingers. Try again!",
+  "speed": 0.9,
+  "heard": [
+   "That's fingers, try again.",
+   "That's fingers try again"
+  ],
+  "dur": 1.8
+ },
+ "e|Fingers!": {
+  "text": "Fingers!",
+  "file": "dream/audio/e/fingers.mp3",
+  "score": 0.0,
+  "used": "Fingers!",
+  "speed": 0.9,
+  "heard": [
+   "Fingers.",
+   "Fingers"
+  ],
+  "dur": 0.7
+ },
+ "e|I've got ten fingers.": {
+  "text": "I've got ten fingers.",
+  "file": "dream/audio/e/ive_got_ten_fingers.mp3",
+  "score": 0.0,
+  "used": "I've got ten fingers.",
+  "speed": 0.9,
+  "heard": [
+   "I've got ten fingers.",
+   "I've got ten fingers."
+  ],
+  "dur": 1.34
+ },
+ "e|Find the leg!": {
+  "text": "Find the leg!",
+  "file": "dream/audio/e/find_the_leg.mp3",
+  "score": 0.0,
+  "used": "Find the leg!",
+  "speed": 0.9,
+  "heard": [
+   "Find the leg.",
+   "Find the leg."
+  ],
+  "dur": 0.94
+ },
+ "e|Yes! The leg!": {
+  "text": "Yes! The leg!",
+  "file": "dream/audio/e/yes_the_leg.mp3",
+  "score": 0.0,
+  "used": "Yes! The leg!",
+  "speed": 0.9,
+  "heard": [
+   "Yes, the leg.",
+   "Yes, the leg."
+  ],
+  "dur": 1.22
+ },
+ "e|No, that's the leg. Try again!": {
+  "text": "No, that's the leg. Try again!",
+  "file": "dream/audio/e/no_thats_the_leg_try_again.mp3",
+  "score": 0.0,
+  "used": "No, that's the leg. Try again!",
+  "speed": 0.9,
+  "heard": [
+   "No, that's the leg. Try again.",
+   "No, that's the leg. Try again."
+  ],
+  "dur": 2.01
+ },
+ "e|That's the leg. Try again!": {
+  "text": "That's the leg. Try again!",
+  "file": "dream/audio/e/thats_the_leg_try_again.mp3",
+  "score": 0.0,
+  "used": "That's the leg. Try again!",
+  "speed": 0.9,
+  "heard": [
+   "That's the leg, try again.",
+   "That's the leg, try again."
+  ],
+  "dur": 1.86
+ },
+ "e|Leg!": {
+  "text": "Leg!",
+  "file": "dream/audio/e/leg.mp3",
+  "score": 0.0,
+  "used": "Leg!",
+  "speed": 0.85,
+  "heard": [
+   "Leg",
+   "leg"
+  ],
+  "dur": 0.62
+ },
+ "e|I've got two legs.": {
+  "text": "I've got two legs.",
+  "file": "dream/audio/e/ive_got_two_legs.mp3",
+  "score": 0.0,
+  "used": "I've got two legs.",
+  "speed": 0.9,
+  "heard": [
+   "I've got two legs.",
+   "I've got two legs."
+  ],
+  "dur": 1.13
+ },
+ "e|Yes! Leg!": {
+  "text": "Yes! Leg!",
+  "file": "dream/audio/e/yes_leg.mp3",
+  "score": 0.0,
+  "used": "Yes! Leg!",
+  "speed": 0.9,
+  "heard": [
+   "Yes, leg.",
+   "Yes leg"
+  ],
+  "dur": 1.13
+ },
+ "e|Look and say!": {
+  "text": "Look and say!",
+  "file": "dream/audio/e/look_and_say.mp3",
+  "score": 0.0,
+  "used": "Look and say!",
+  "speed": 0.9,
+  "heard": [
+   "Look and say.",
+   "Look and say"
+  ],
+  "dur": 0.78
+ },
+ "e|Close your eyes!": {
+  "text": "Close your eyes!",
+  "file": "dream/audio/e/close_your_eyes.mp3",
+  "score": 0.0,
+  "used": "Close your eyes!",
+  "speed": 0.9,
+  "heard": [
+   "Close your eyes.",
+   "Close your eyes."
+  ],
+  "dur": 1.05
+ },
+ "e|What's missing?": {
+  "text": "What's missing?",
+  "file": "dream/audio/e/whats_missing.mp3",
+  "score": 0.0,
+  "used": "What's missing?",
+  "speed": 0.9,
+  "heard": [
+   "What's missing?",
+   "What's missing?"
+  ],
+  "dur": 0.82
+ },
+ "e|What have you got?": {
+  "text": "What have you got?",
+  "file": "dream/audio/e/what_have_you_got.mp3",
+  "score": 0.0,
+  "used": "What have you got?",
+  "speed": 0.9,
+  "heard": [
+   "What have you got?",
+   "What have you got?"
+  ],
+  "dur": 0.94
+ },
+ "e|Look! Listen! Say it!": {
+  "text": "Look! Listen! Say it!",
+  "file": "dream/audio/e/look_listen_say_it.mp3",
+  "score": 0.0,
+  "used": "Look! Listen! Say it!",
+  "speed": 0.9,
+  "heard": [
+   "Look, listen, say it.",
+   "Look, listen, say it."
+  ],
+  "dur": 1.37
+ },
+ "e|Listen and touch!": {
+  "text": "Listen and touch!",
+  "file": "dream/audio/e/listen_and_touch.mp3",
+  "score": 0.0,
+  "used": "Listen and touch!",
+  "speed": 0.9,
+  "heard": [
+   "Listen and touch.",
+   "Listen and touch."
+  ],
+  "dur": 1.03
+ },
+ "e|Make a monster!": {
+  "text": "Make a monster!",
+  "file": "dream/audio/e/make_a_monster.mp3",
+  "score": 0.0,
+  "used": "Make a monster!",
+  "speed": 0.9,
+  "heard": [
+   "Make a monster.",
+   "Make a monster"
+  ],
+  "dur": 1.0
+ },
+ "e|Find two the same! Say it!": {
+  "text": "Find two the same! Say it!",
+  "file": "dream/audio/e/find_two_the_same_say_it.mp3",
+  "score": 0.16666666666666666,
+  "used": "Find two the same! Say it.",
+  "speed": 0.85,
+  "heard": [
+   "Fine to the same, say it.",
+   "Find to the same, say it."
+  ],
+  "dur": 1.93
+ },
+ "e|Look! What's next?": {
+  "text": "Look! What's next?",
+  "file": "dream/audio/e/look_whats_next.mp3",
+  "score": 0.0,
+  "used": "Look! What's next?",
+  "speed": 0.9,
+  "heard": [
+   "Look what's next.",
+   "Look what's next."
+  ],
+  "dur": 1.16
+ },
+ "e|Look! Which one is the odd one out?": {
+  "text": "Look! Which one is the odd one out?",
+  "file": "dream/audio/e/look_which_one_is_the_odd_one_out.mp3",
+  "score": 0.0,
+  "used": "Look! Which one is the odd one out?",
+  "speed": 0.9,
+  "heard": [
+   "Look, which one is the odd one out?",
+   "Look, which one is the odd one out?"
+  ],
+  "dur": 2.28
+ },
+ "e|Touch and say!": {
+  "text": "Touch and say!",
+  "file": "dream/audio/e/touch_and_say.mp3",
+  "score": 0.0,
+  "used": "Touch and say!",
+  "speed": 0.9,
+  "heard": [
+   "Touch and say.",
+   "Touch and say"
+  ],
+  "dur": 0.9
+ },
+ "e|What's inside?": {
+  "text": "What's inside?",
+  "file": "dream/audio/e/whats_inside.mp3",
+  "score": 0.0,
+  "used": "What's inside?",
+  "speed": 0.9,
+  "heard": [
+   "What's inside?",
+   "What's inside?"
+  ],
+  "dur": 0.9
+ },
+ "e|Say it!": {
+  "text": "Say it!",
+  "file": "dream/audio/e/say_it.mp3",
+  "score": 0.0,
+  "used": "Say it!",
+  "speed": 0.9,
+  "heard": [
+   "Say it.",
+   "Say it."
+  ],
+  "dur": 0.74
+ },
+ "e|What's inside? Touch the bag!": {
+  "text": "What's inside? Touch the bag!",
+  "file": "dream/audio/e/whats_inside_touch_the_bag.mp3",
+  "score": 0.0,
+  "used": "What's inside? Touch the bag!",
+  "speed": 0.9,
+  "heard": [
+   "What's inside? Touch the bag.",
+   "What's inside? Touch the bag."
+  ],
+  "dur": 2.01
+ },
+ "e|What's this?": {
+  "text": "What's this?",
+  "file": "dream/audio/e/whats_this.mp3",
+  "score": 0.0,
+  "used": "What's this?",
+  "speed": 0.9,
+  "heard": [
+   "What's this?",
+   "What's this?"
+  ],
+  "dur": 0.73
+ },
+ "e|Well done! You found them all!": {
+  "text": "Well done! You found them all!",
+  "file": "dream/audio/e/well_done_you_found_them_all.mp3",
+  "score": 0.0,
+  "used": "Well done! You found them all!",
+  "speed": 0.9,
+  "heard": [
+   "Well done, you found them all.",
+   "Well done, you found them all."
+  ],
+  "dur": 1.9
+ },
+ "e|Hello! I'm Errol. Let's play!": {
+  "text": "Hello! I'm Errol. Let's play!",
+  "file": "dream/audio/e/hello_im_errol_lets_play.mp3",
+  "score": 0.0,
+  "used": "Hello! I'm Errel. Let's play!",
+  "speed": 0.9,
+  "heard": [
+   "Hello, I'm Errol, let's play.",
+   "Hello, I'm Errol. Let's play."
+  ],
+  "dur": 1.84
+ },
+ "e|Hello! I'm Errol. What is your name?": {
+  "text": "Hello! I'm Errol. What is your name?",
+  "file": "dream/audio/e/hello_im_errol_what_is_your_name.mp3",
+  "score": 0.0,
+  "used": "Hello! I'm Errel. What is your name?",
+  "speed": 0.9,
+  "heard": [
+   "Hello, I'm Errol. What is your name?",
+   "Hello, I'm Errol. What is your name?"
+  ],
+  "dur": 2.33
+ },
+ "e|Hello, Monty!": {
+  "text": "Hello, Monty!",
+  "file": "dream/audio/e/hello_monty.mp3",
+  "score": 0.0,
+  "used": "Hello, Monty!",
+  "speed": 0.9,
+  "heard": [
+   "Hello, Monty.",
+   "Hello Monty"
+  ],
+  "dur": 1.03
+ },
+ "e|Oh no! Next team!": {
+  "text": "Oh no! Next team!",
+  "file": "dream/audio/e/oh_no_next_team.mp3",
+  "score": 0.0,
+  "used": "Oh no! Next team!",
+  "speed": 0.9,
+  "heard": [
+   "Oh no, next team.",
+   "Oh no, next team."
+  ],
+  "dur": 1.64
+ },
+ "e|Team 1! What have you got?": {
+  "text": "Team 1! What have you got?",
+  "file": "dream/audio/e/team_1_what_have_you_got.mp3",
+  "score": 0.0,
+  "used": "Team 1! What have you got?",
+  "speed": 0.9,
+  "heard": [
+   "Team 1, what have you got?",
+   "Team One, what have you got?"
+  ],
+  "dur": 1.86
+ },
+ "e|Team 2! What have you got?": {
+  "text": "Team 2! What have you got?",
+  "file": "dream/audio/e/team_2_what_have_you_got.mp3",
+  "score": 0.0,
+  "used": "Team 2! What have you got?",
+  "speed": 0.9,
+  "heard": [
+   "Team 2, what have you got?",
+   "Team 2, what have you got?"
+  ],
+  "dur": 1.81
+ },
+ "e|Team 1 wins! The highest tower wins!": {
+  "text": "Team 1 wins! The highest tower wins!",
+  "file": "dream/audio/e/team_1_wins_the_highest_tower_wins.mp3",
+  "score": 0.0,
+  "used": "Team 1 wins! The highest tower wins!",
+  "speed": 0.9,
+  "heard": [
+   "Team 1 wins, the highest tower wins.",
+   "Team 1 wins. The highest tower wins."
+  ],
+  "dur": 2.57
+ },
+ "e|Team 2 wins! The highest tower wins!": {
+  "text": "Team 2 wins! The highest tower wins!",
+  "file": "dream/audio/e/team_2_wins_the_highest_tower_wins.mp3",
+  "score": 0.0,
+  "used": "Team 2 wins! The highest tower wins!",
+  "speed": 0.9,
+  "heard": [
+   "Team 2 wins. The highest tower wins.",
+   "Team 2 wins. The highest tower wins."
+  ],
+  "dur": 2.67
+ },
+ "e|It's a draw! The highest tower wins!": {
+  "text": "It's a draw! The highest tower wins!",
+  "file": "dream/audio/e/its_a_draw_the_highest_tower_wins.mp3",
+  "score": 0.0,
+  "used": "It's a draw! The highest tower wins!",
+  "speed": 0.9,
+  "heard": [
+   "It's a draw, the highest tower wins.",
+   "It's a draw. The highest tower wins."
+  ],
+  "dur": 2.37
+ },
+ "e|Touch spin!": {
+  "text": "Touch spin!",
+  "file": "dream/audio/e/touch_spin.mp3",
+  "score": 0.0,
+  "used": "Touch spin!",
+  "speed": 0.9,
+  "heard": [
+   "Touch spin.",
+   "Touch spin"
+  ],
+  "dur": 0.96
+ },
+ "e|Spin again!": {
+  "text": "Spin again!",
+  "file": "dream/audio/e/spin_again.mp3",
+  "score": 0.0,
+  "used": "Spin again!",
+  "speed": 0.9,
+  "heard": [
+   "Spin again.",
+   "Spin again."
+  ],
+  "dur": 1.0
+ },
+ "e|All envelopes open! Spin again!": {
+  "text": "All envelopes open! Spin again!",
+  "file": "dream/audio/e/all_envelopes_open_spin_again.mp3",
+  "score": 0.0,
+  "used": "All envelopes open! Spin again!",
+  "speed": 0.9,
+  "heard": [
+   "All envelopes open, spin again.",
+   "All envelopes open. Spin again."
+  ],
+  "dur": 2.31
+ },
+ "e|Great job!": {
+  "text": "Great job!",
+  "file": "dream/audio/e/great_job.mp3",
+  "score": 0.0,
+  "used": "Great job!",
+  "speed": 0.9,
+  "heard": [
+   "Great job.",
+   "Great job!"
+  ],
+  "dur": 0.86
+ },
+ "e|Goodbye!": {
+  "text": "Goodbye!",
+  "file": "dream/audio/e/goodbye.mp3",
+  "score": 0.0,
+  "used": "Goodbye!",
+  "speed": 0.9,
+  "heard": [
+   "Goodbye.",
+   "Goodbye."
+  ],
+  "dur": 0.73
+ },
+ "e|See you!": {
+  "text": "See you!",
+  "file": "dream/audio/e/see_you.mp3",
+  "score": 0.0,
+  "used": "See you!",
+  "speed": 0.9,
+  "heard": [
+   "See you.",
+   "See you!"
+  ],
+  "dur": 0.78
+ },
+ "e|Goodbye! See you!": {
+  "text": "Goodbye! See you!",
+  "file": "dream/audio/e/goodbye_see_you.mp3",
+  "score": 0.0,
+  "used": "Goodbye! See you!",
+  "speed": 0.9,
+  "heard": [
+   "Goodbye. See you.",
+   "Goodbye, see you."
+  ],
+  "dur": 1.16
+ },
+ "e|Great job! Goodbye! See you!": {
+  "text": "Great job! Goodbye! See you!",
+  "file": "dream/audio/e/great_job_goodbye_see_you.mp3",
+  "score": 0.0,
+  "used": "Great job! Goodbye! See you!",
+  "speed": 0.9,
+  "heard": [
+   "Great job. Goodbye. See you.",
+   "Great job. Goodbye. See you"
+  ],
+  "dur": 1.98
+ },
+ "e|Tap the box! Tap, tap, tap!": {
+  "text": "Tap the box! Tap, tap, tap!",
+  "file": "dream/audio/e/tap_the_box_tap_tap_tap.mp3",
+  "score": 0.0,
+  "used": "Tap the box! Tap, tap, tap!",
+  "speed": 0.9,
+  "heard": [
+   "Tap the box, tap tap tap.",
+   "Tap the box tap tap tap"
+  ],
+  "dur": 2.2
+ },
+ "e|Tap!": {
+  "text": "Tap!",
+  "file": "dream/audio/e/tap.mp3",
+  "score": 0.0,
+  "used": "Tap.",
+  "speed": 0.85,
+  "heard": [
+   "Tap",
+   "Tap"
+  ],
+  "dur": 0.65
+ },
+ "e|Tap again!": {
+  "text": "Tap again!",
+  "file": "dream/audio/e/tap_again.mp3",
+  "score": 0.0,
+  "used": "Tap again!",
+  "speed": 0.9,
+  "heard": [
+   "Tap again.",
+   "Tap again."
+  ],
+  "dur": 0.96
+ },
+ "e|A sticker for you!": {
+  "text": "A sticker for you!",
+  "file": "dream/audio/e/a_sticker_for_you.mp3",
+  "score": 0.0,
+  "used": "A sticker for you!",
+  "speed": 0.9,
+  "heard": [
+   "A sticker for you.",
+   "A sticker for you."
+  ],
+  "dur": 1.09
+ },
+ "e|Great copying!": {
+  "text": "Great copying!",
+  "file": "dream/audio/e/great_copying.mp3",
+  "score": 0.0,
+  "used": "Great copying!",
+  "speed": 0.9,
+  "heard": [
+   "Great copying.",
+   "Great copying!"
+  ],
+  "dur": 0.99
+ },
+ "e|Freeze!": {
+  "text": "Freeze!",
+  "file": "dream/audio/e/freeze.mp3",
+  "score": 0.0,
+  "used": "Freeze!",
+  "speed": 0.9,
+  "heard": [
+   "Freeze.",
+   "Freeze"
+  ],
+  "dur": 0.7
+ },
+ "e|Let's dance! Freeze Dance or Level Up?": {
+  "text": "Let's dance! Freeze Dance or Level Up?",
+  "file": "dream/audio/e/lets_dance_freeze_dance_or_level_up.mp3",
+  "score": 0.0,
+  "used": "Let's dance! Freeze Dance or Level Up?",
+  "speed": 0.9,
+  "heard": [
+   "Let's dance, freeze dance or level up.",
+   "Let's dance, freeze dance or level up."
+  ],
+  "dur": 2.58
+ },
+ "e|Get ready! 3": {
+  "text": "Get ready! 3",
+  "file": "dream/audio/e/get_ready_3.mp3",
+  "score": 0.0,
+  "used": "Get ready! 3",
+  "speed": 0.9,
+  "heard": [
+   "Get ready, three.",
+   "Get ready, three."
+  ],
+  "dur": 1.34
+ },
+ "e|3": {
+  "text": "3",
+  "file": "dream/audio/e/3.mp3",
+  "score": 0.0,
+  "used": "Three!",
+  "speed": 0.9,
+  "heard": [
+   "3.",
+   "3"
+  ],
+  "dur": 0.56
+ },
+ "e|2": {
+  "text": "2",
+  "file": "dream/audio/e/2.mp3",
+  "score": 0.0,
+  "used": "Two.",
+  "speed": 0.95,
+  "heard": [
+   "Two.",
+   "to"
+  ],
+  "dur": 0.53
+ },
+ "e|1": {
+  "text": "1",
+  "file": "dream/audio/e/1.mp3",
+  "score": 0.0,
+  "used": "One!",
+  "speed": 0.9,
+  "heard": [
+   "1.",
+   "1"
+  ],
+  "dur": 0.52
+ },
+ "e|Level up!": {
+  "text": "Level up!",
+  "file": "dream/audio/e/level_up.mp3",
+  "score": 0.0,
+  "used": "Level up!",
+  "speed": 0.9,
+  "heard": [
+   "Level up.",
+   "Level up"
+  ],
+  "dur": 0.69
+ },
+ "e|You're a super star!": {
+  "text": "You're a super star!",
+  "file": "dream/audio/e/youre_a_super_star.mp3",
+  "score": 0.8,
+  "used": "You're a super star!",
+  "speed": 0.9,
+  "heard": [
+   "You're a superstar.",
+   "You're a superstar."
+  ],
+  "dur": 1.22
+ },
+ "e|Great dancing!": {
+  "text": "Great dancing!",
+  "file": "dream/audio/e/great_dancing.mp3",
+  "score": 0.0,
+  "used": "Great dancing!",
+  "speed": 0.9,
+  "heard": [
+   "Great dancing.",
+   "Great dancing!"
+  ],
+  "dur": 1.07
+ },
+ "e|Pop the balloons!": {
+  "text": "Pop the balloons!",
+  "file": "dream/audio/e/pop_the_balloons.mp3",
+  "score": 0.0,
+  "used": "Pop the balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Pop the balloons.",
+   "Pop the balloons."
+  ],
+  "dur": 1.17
+ },
+ "e|Touch, touch, touch... nose!": {
+  "text": "Touch, touch, touch... nose!",
+  "file": "dream/audio/e/touch_touch_touch_nose.mp3",
+  "score": 0.0,
+  "used": "Touch, touch, touch... nose!",
+  "speed": 0.9,
+  "heard": [
+   "Touch, touch, touch. Nose.",
+   "touch touch touch nose"
+  ],
+  "dur": 2.07
+ },
+ "e|Touch, touch, touch... head!": {
+  "text": "Touch, touch, touch... head!",
+  "file": "dream/audio/e/touch_touch_touch_head.mp3",
+  "score": 0.0,
+  "used": "Touch, touch, touch... head!",
+  "speed": 0.9,
+  "heard": [
+   "Touch touch touch head",
+   "touch touch touch head"
+  ],
+  "dur": 1.9
+ },
+ "e|Touch, touch, touch... ears!": {
+  "text": "Touch, touch, touch... ears!",
+  "file": "dream/audio/e/touch_touch_touch_ears.mp3",
+  "score": 0.0,
+  "used": "Touch, touch, touch... ears!",
+  "speed": 0.9,
+  "heard": [
+   "Touch, touch, touch. Ears.",
+   "touch touch touch ears"
+  ],
+  "dur": 1.97
+ },
+ "e|Touch, touch, touch... eyes!": {
+  "text": "Touch, touch, touch... eyes!",
+  "file": "dream/audio/e/touch_touch_touch_eyes.mp3",
+  "score": 0.0,
+  "used": "Touch, touch, touch... eyes!",
+  "speed": 0.9,
+  "heard": [
+   "Touch touch touch eyes",
+   "touch touch touch eyes"
+  ],
+  "dur": 2.01
+ },
+ "e|Touch, touch, touch... mouth!": {
+  "text": "Touch, touch, touch... mouth!",
+  "file": "dream/audio/e/touch_touch_touch_mouth.mp3",
+  "score": 0.0,
+  "used": "Touch, touch, touch... mouth!",
+  "speed": 0.9,
+  "heard": [
+   "Touch, touch, touch. Mouth.",
+   "touch touch touch mouth"
+  ],
+  "dur": 1.94
+ },
+ "e|Touch, touch, touch... arms!": {
+  "text": "Touch, touch, touch... arms!",
+  "file": "dream/audio/e/touch_touch_touch_arms.mp3",
+  "score": 0.0,
+  "used": "Touch, touch, touch... arms!",
+  "speed": 0.9,
+  "heard": [
+   "Touch, touch, touch. Arms.",
+   "touch touch touch arms"
+  ],
+  "dur": 2.06
+ },
+ "e|Touch, touch, touch... hands!": {
+  "text": "Touch, touch, touch... hands!",
+  "file": "dream/audio/e/touch_touch_touch_hands.mp3",
+  "score": 0.0,
+  "used": "Touch, touch, touch... hands!",
+  "speed": 0.9,
+  "heard": [
+   "Touch, touch, touch. Hands.",
+   "touch touch touch hands"
+  ],
+  "dur": 2.01
+ },
+ "e|Touch, touch, touch... fingers!": {
+  "text": "Touch, touch, touch... fingers!",
+  "file": "dream/audio/e/touch_touch_touch_fingers.mp3",
+  "score": 0.0,
+  "used": "Touch, touch, touch... fingers!",
+  "speed": 0.9,
+  "heard": [
+   "Touch touch touch fingers",
+   "touch touch touch fingers"
+  ],
+  "dur": 2.11
+ },
+ "e|Touch, touch, touch... legs!": {
+  "text": "Touch, touch, touch... legs!",
+  "file": "dream/audio/e/touch_touch_touch_legs.mp3",
+  "score": 0.0,
+  "used": "Touch, touch, touch... legs!",
+  "speed": 0.9,
+  "heard": [
+   "Touch touch touch legs",
+   "touch touch touch legs"
+  ],
+  "dur": 1.97
+ },
+ "e|Point to Dan's nose!": {
+  "text": "Point to Dan's nose!",
+  "file": "dream/audio/e/point_to_dans_nose.mp3",
+  "score": 0.0,
+  "used": "Point to Dan's nose!",
+  "speed": 0.9,
+  "heard": [
+   "Point to Dan's nose.",
+   "Point to Dan's nose"
+  ],
+  "dur": 1.39
+ },
+ "e|How many noses has Dan got?": {
+  "text": "How many noses has Dan got?",
+  "file": "dream/audio/e/how_many_noses_has_dan_got.mp3",
+  "score": 0.0,
+  "used": "How many noses has Dan got?",
+  "speed": 0.9,
+  "heard": [
+   "How many noses has Dan got?",
+   "How many noses has Dan got?"
+  ],
+  "dur": 1.71
+ },
+ "e|He has got one nose.": {
+  "text": "He has got one nose.",
+  "file": "dream/audio/e/he_has_got_one_nose.mp3",
+  "score": 0.0,
+  "used": "He has got one nose.",
+  "speed": 0.9,
+  "heard": [
+   "He has got one nose.",
+   "He has got one nose."
+  ],
+  "dur": 1.34
+ },
+ "e|One!": {
+  "text": "One!",
+  "file": "dream/audio/e/one.mp3",
+  "score": 0.0,
+  "used": "One!",
+  "speed": 0.9,
+  "heard": [
+   "1.",
+   "1"
+  ],
+  "dur": 0.52
+ },
+ "e|Point to Lucy's ears!": {
+  "text": "Point to Lucy's ears!",
+  "file": "dream/audio/e/point_to_lucys_ears.mp3",
+  "score": 0.0,
+  "used": "Point to Lucy's ears!",
+  "speed": 0.9,
+  "heard": [
+   "Point to Lucy's ears.",
+   "Point to Lucy's ears"
+  ],
+  "dur": 1.24
+ },
+ "e|How many ears has Lucy got?": {
+  "text": "How many ears has Lucy got?",
+  "file": "dream/audio/e/how_many_ears_has_lucy_got.mp3",
+  "score": 0.0,
+  "used": "How many ears has Lucy got?",
+  "speed": 0.9,
+  "heard": [
+   "How many ears has Lucy got?",
+   "How many ears has Lucy got?"
+  ],
+  "dur": 1.64
+ },
+ "e|She has got two ears.": {
+  "text": "She has got two ears.",
+  "file": "dream/audio/e/she_has_got_two_ears.mp3",
+  "score": 0.0,
+  "used": "She has got two ears.",
+  "speed": 0.9,
+  "heard": [
+   "She has got two ears.",
+   "She has got two ears"
+  ],
+  "dur": 1.35
+ },
+ "e|Two!": {
+  "text": "Two!",
+  "file": "dream/audio/e/two.mp3",
+  "score": 0.0,
+  "used": "Two.",
+  "speed": 0.95,
+  "heard": [
+   "Two.",
+   "to"
+  ],
+  "dur": 0.53
+ },
+ "e|Point to Dan's hands!": {
+  "text": "Point to Dan's hands!",
+  "file": "dream/audio/e/point_to_dans_hands.mp3",
+  "score": 0.0,
+  "used": "Point to Dan's hands!",
+  "speed": 0.9,
+  "heard": [
+   "Point to Dan's hands.",
+   "Point to Dan's hands"
+  ],
+  "dur": 1.3
+ },
+ "e|How many hands has Dan got?": {
+  "text": "How many hands has Dan got?",
+  "file": "dream/audio/e/how_many_hands_has_dan_got.mp3",
+  "score": 0.0,
+  "used": "How many hands has Dan got?",
+  "speed": 0.9,
+  "heard": [
+   "How many hands has Dan got?",
+   "How many hands has Dan got?"
+  ],
+  "dur": 1.69
+ },
+ "e|He has got two hands.": {
+  "text": "He has got two hands.",
+  "file": "dream/audio/e/he_has_got_two_hands.mp3",
+  "score": 0.0,
+  "used": "He has got two hands.",
+  "speed": 0.9,
+  "heard": [
+   "He has got two hands.",
+   "He has got two hands."
+  ],
+  "dur": 1.3
+ },
+ "e|Point to Lucy's eyes!": {
+  "text": "Point to Lucy's eyes!",
+  "file": "dream/audio/e/point_to_lucys_eyes.mp3",
+  "score": 0.0,
+  "used": "Point to Lucy's eyes!",
+  "speed": 0.9,
+  "heard": [
+   "Point to Lucy's eyes.",
+   "Point to Lucy's eyes"
+  ],
+  "dur": 1.39
+ },
+ "e|How many eyes has Lucy got?": {
+  "text": "How many eyes has Lucy got?",
+  "file": "dream/audio/e/how_many_eyes_has_lucy_got.mp3",
+  "score": 0.0,
+  "used": "How many eyes has Lucy got?",
+  "speed": 0.9,
+  "heard": [
+   "How many eyes has Lucy got?",
+   "How many eyes has Lucy got?"
+  ],
+  "dur": 1.63
+ },
+ "e|She has got two eyes.": {
+  "text": "She has got two eyes.",
+  "file": "dream/audio/e/she_has_got_two_eyes.mp3",
+  "score": 0.0,
+  "used": "She has got two eyes.",
+  "speed": 0.9,
+  "heard": [
+   "She has got two eyes.",
+   "She has got two eyes."
+  ],
+  "dur": 1.33
+ },
+ "e|Point to Dan's legs!": {
+  "text": "Point to Dan's legs!",
+  "file": "dream/audio/e/point_to_dans_legs.mp3",
+  "score": 0.0,
+  "used": "Point to Dan's legs!",
+  "speed": 0.9,
+  "heard": [
+   "Point to Dan's legs.",
+   "Point to Dan's legs"
+  ],
+  "dur": 1.2
+ },
+ "e|How many legs has Dan got?": {
+  "text": "How many legs has Dan got?",
+  "file": "dream/audio/e/how_many_legs_has_dan_got.mp3",
+  "score": 0.0,
+  "used": "How many legs has Dan got?",
+  "speed": 0.9,
+  "heard": [
+   "How many legs has Dan got?",
+   "How many legs has Dan got?"
+  ],
+  "dur": 1.69
+ },
+ "e|He has got two legs.": {
+  "text": "He has got two legs.",
+  "file": "dream/audio/e/he_has_got_two_legs.mp3",
+  "score": 0.0,
+  "used": "He has got two legs.",
+  "speed": 0.9,
+  "heard": [
+   "He has got two legs.",
+   "He has got two legs."
+  ],
+  "dur": 1.16
+ },
+ "e|Point to Lucy's mouth!": {
+  "text": "Point to Lucy's mouth!",
+  "file": "dream/audio/e/point_to_lucys_mouth.mp3",
+  "score": 0.0,
+  "used": "Point to Lucy's mouth!",
+  "speed": 0.9,
+  "heard": [
+   "Point to Lucy's mouth.",
+   "Point to Lucy's mouth"
+  ],
+  "dur": 1.39
+ },
+ "e|How many mouths has Lucy got?": {
+  "text": "How many mouths has Lucy got?",
+  "file": "dream/audio/e/how_many_mouths_has_lucy_got.mp3",
+  "score": 0.0,
+  "used": "How many mouths has Lucy got?",
+  "speed": 0.9,
+  "heard": [
+   "How many mouths has Lucy got?",
+   "How many mouths has Lucy got?"
+  ],
+  "dur": 1.77
+ },
+ "e|She has got one mouth.": {
+  "text": "She has got one mouth.",
+  "file": "dream/audio/e/she_has_got_one_mouth.mp3",
+  "score": 0.0,
+  "used": "She has got one mouth.",
+  "speed": 0.9,
+  "heard": [
+   "She has got one mouth.",
+   "She has got one mouth."
+  ],
+  "dur": 1.42
+ },
+ "e|Point to Dan's arms!": {
+  "text": "Point to Dan's arms!",
+  "file": "dream/audio/e/point_to_dans_arms.mp3",
+  "score": 0.0,
+  "used": "Point to Dan's arms!",
+  "speed": 0.9,
+  "heard": [
+   "Point to Dan's arms.",
+   "Point to Dan's arms"
+  ],
+  "dur": 1.34
+ },
+ "e|How many arms has Dan got?": {
+  "text": "How many arms has Dan got?",
+  "file": "dream/audio/e/how_many_arms_has_dan_got.mp3",
+  "score": 0.0,
+  "used": "How many arms has Dan got?",
+  "speed": 0.9,
+  "heard": [
+   "How many arms has Dan got?",
+   "How many arms has Dan got?"
+  ],
+  "dur": 1.63
+ },
+ "e|He has got two arms.": {
+  "text": "He has got two arms.",
+  "file": "dream/audio/e/he_has_got_two_arms.mp3",
+  "score": 0.0,
+  "used": "He has got two arms.",
+  "speed": 0.9,
+  "heard": [
+   "He has got two arms.",
+   "He has got two arms."
+  ],
+  "dur": 1.29
+ },
+ "e|Point to Lucy's head!": {
+  "text": "Point to Lucy's head!",
+  "file": "dream/audio/e/point_to_lucys_head.mp3",
+  "score": 0.0,
+  "used": "Point to Lucy's head!",
+  "speed": 0.9,
+  "heard": [
+   "Point to Lucy's head.",
+   "Point to Lucy's head"
+  ],
+  "dur": 1.3
+ },
+ "e|How many heads has Lucy got?": {
+  "text": "How many heads has Lucy got?",
+  "file": "dream/audio/e/how_many_heads_has_lucy_got.mp3",
+  "score": 0.0,
+  "used": "How many heads has Lucy got?",
+  "speed": 0.9,
+  "heard": [
+   "How many heads has Lucy got?",
+   "How many heads has Lucy got?"
+  ],
+  "dur": 1.63
+ },
+ "e|She has got one head.": {
+  "text": "She has got one head.",
+  "file": "dream/audio/e/she_has_got_one_head.mp3",
+  "score": 0.0,
+  "used": "She has got one head.",
+  "speed": 0.9,
+  "heard": [
+   "She has got one head.",
+   "She has got one head."
+  ],
+  "dur": 1.37
+ },
+ "e|ears, eyes, ears... What's next?": {
+  "text": "ears, eyes, ears... What's next?",
+  "file": "dream/audio/e/ears_eyes_ears_whats_next.mp3",
+  "score": 0.0,
+  "used": "ears, eyes, ears... What's next?",
+  "speed": 0.9,
+  "heard": [
+   "Ears, eyes, ears. What's next?",
+   "Ears eyes ears what's next?"
+  ],
+  "dur": 2.18
+ },
+ "e|ears, eyes, ears, eyes!": {
+  "text": "ears, eyes, ears, eyes!",
+  "file": "dream/audio/e/ears_eyes_ears_eyes.mp3",
+  "score": 0.0,
+  "used": "ears, eyes, ears, eyes!",
+  "speed": 0.9,
+  "heard": [
+   "Ears, eyes, ears, eyes.",
+   "Ears eyes ears eyes"
+  ],
+  "dur": 1.76
+ },
+ "e|nose, nose, mouth... What's next?": {
+  "text": "nose, nose, mouth... What's next?",
+  "file": "dream/audio/e/nose_nose_mouth_whats_next.mp3",
+  "score": 0.0,
+  "used": "nose, nose, mouth... What's next?",
+  "speed": 0.9,
+  "heard": [
+   "Nose, nose, mouth. What's next?",
+   "Nose, nose mouth. What's next?"
+  ],
+  "dur": 2.28
+ },
+ "e|nose, nose, mouth, mouth!": {
+  "text": "nose, nose, mouth, mouth!",
+  "file": "dream/audio/e/nose_nose_mouth_mouth.mp3",
+  "score": 0.0,
+  "used": "nose, nose, mouth, mouth!",
+  "speed": 0.9,
+  "heard": [
+   "Nose, nose, mouth, mouth.",
+   "nose, nose, mouth, mouth"
+  ],
+  "dur": 1.86
+ },
+ "e|fingers, hands, hands... What's next?": {
+  "text": "fingers, hands, hands... What's next?",
+  "file": "dream/audio/e/fingers_hands_hands_whats_next.mp3",
+  "score": 0.0,
+  "used": "fingers, hands, hands... What's next?",
+  "speed": 0.9,
+  "heard": [
+   "Fingers, hands, hands. What's next?",
+   "Fingers, hands, hands. What's next?"
+  ],
+  "dur": 2.48
+ },
+ "e|fingers, hands, hands, fingers!": {
+  "text": "fingers, hands, hands, fingers!",
+  "file": "dream/audio/e/fingers_hands_hands_fingers.mp3",
+  "score": 0.0,
+  "used": "fingers, hands, hands, fingers!",
+  "speed": 0.9,
+  "heard": [
+   "Fingers, hands, hands, fingers.",
+   "Fingers, hands, hands, fingers."
+  ],
+  "dur": 2.31
+ },
+ "e|legs, arms, legs... What's next?": {
+  "text": "legs, arms, legs... What's next?",
+  "file": "dream/audio/e/legs_arms_legs_whats_next.mp3",
+  "score": 0.0,
+  "used": "legs, arms, legs... What's next?",
+  "speed": 0.9,
+  "heard": [
+   "Legs, arms, legs. What's next?",
+   "Legs, arms, legs. What's next?"
+  ],
+  "dur": 2.41
+ },
+ "e|legs, arms, legs, arms!": {
+  "text": "legs, arms, legs, arms!",
+  "file": "dream/audio/e/legs_arms_legs_arms.mp3",
+  "score": 0.0,
+  "used": "legs, arms, legs, arms!",
+  "speed": 0.9,
+  "heard": [
+   "Legs, arms, legs, arms.",
+   "legs arms legs arms"
+  ],
+  "dur": 1.93
+ },
+ "e|eyes, eyes, nose... What's next?": {
+  "text": "eyes, eyes, nose... What's next?",
+  "file": "dream/audio/e/eyes_eyes_nose_whats_next.mp3",
+  "score": 0.0,
+  "used": "eyes, eyes, nose... What's next?",
+  "speed": 0.9,
+  "heard": [
+   "Eyes, eyes, nose. What's next?",
+   "Eyes eyes nose, what's next?"
+  ],
+  "dur": 2.18
+ },
+ "e|eyes, eyes, nose, nose!": {
+  "text": "eyes, eyes, nose, nose!",
+  "file": "dream/audio/e/eyes_eyes_nose_nose.mp3",
+  "score": 0.0,
+  "used": "eyes, eyes, nose, nose!",
+  "speed": 0.9,
+  "heard": [
+   "Eyes, eyes, nose, nose.",
+   "Eyes, eyes, nose, nose."
+  ],
+  "dur": 1.84
+ },
+ "e|head, mouth, head... What's next?": {
+  "text": "head, mouth, head... What's next?",
+  "file": "dream/audio/e/head_mouth_head_whats_next.mp3",
+  "score": 0.0,
+  "used": "head, mouth, head... What's next?",
+  "speed": 0.9,
+  "heard": [
+   "Head mouth head, what's next?",
+   "Head mouth head what's next?"
+  ],
+  "dur": 2.11
+ },
+ "e|head, mouth, head, mouth!": {
+  "text": "head, mouth, head, mouth!",
+  "file": "dream/audio/e/head_mouth_head_mouth.mp3",
+  "score": 0.25,
+  "used": "head, mouth, head, mouth.",
+  "speed": 0.95,
+  "heard": [
+   "Head mouth head mouth.",
+   "Head mouth, head mouse."
+  ],
+  "dur": 1.37
+ },
+ "e|ears, legs, legs... What's next?": {
+  "text": "ears, legs, legs... What's next?",
+  "file": "dream/audio/e/ears_legs_legs_whats_next.mp3",
+  "score": 0.0,
+  "used": "ears, legs, legs... What's next?",
+  "speed": 0.9,
+  "heard": [
+   "Ears, legs, legs. What's next?",
+   "Ears, legs, legs. What's next?"
+  ],
+  "dur": 2.22
+ },
+ "e|ears, legs, legs, ears!": {
+  "text": "ears, legs, legs, ears!",
+  "file": "dream/audio/e/ears_legs_legs_ears.mp3",
+  "score": 0.0,
+  "used": "ears, legs, legs, ears!",
+  "speed": 0.85,
+  "heard": [
+   "Ears, legs, legs, ears.",
+   "Ears, legs, legs, ears."
+  ],
+  "dur": 2.03
+ },
+ "e|mouth, arms, mouth... What's next?": {
+  "text": "mouth, arms, mouth... What's next?",
+  "file": "dream/audio/e/mouth_arms_mouth_whats_next.mp3",
+  "score": 0.0,
+  "used": "mouth, arms, mouth... What's next?",
+  "speed": 0.9,
+  "heard": [
+   "Mouth, arms, mouth. What's next?",
+   "Mouth, arms, mouth. What's next?"
+  ],
+  "dur": 2.27
+ },
+ "e|mouth, arms, mouth, arms!": {
+  "text": "mouth, arms, mouth, arms!",
+  "file": "dream/audio/e/mouth_arms_mouth_arms.mp3",
+  "score": 0.0,
+  "used": "mouth, arms, mouth, arms!",
+  "speed": 0.9,
+  "heard": [
+   "Mouth, arms, mouth, arms.",
+   "Mouth, arms, mouth, arms."
+  ],
+  "dur": 2.03
+ },
+ "e|Three eyes!": {
+  "text": "Three eyes!",
+  "file": "dream/audio/e/three_eyes.mp3",
+  "score": 0.0,
+  "used": "Three eyes!",
+  "speed": 0.9,
+  "heard": [
+   "Three eyes.",
+   "3 eyes"
+  ],
+  "dur": 0.92
+ },
+ "e|Make a monster! Three eyes!": {
+  "text": "Make a monster! Three eyes!",
+  "file": "dream/audio/e/make_a_monster_three_eyes.mp3",
+  "score": 0.0,
+  "used": "Make a monster! Three eyes!",
+  "speed": 0.9,
+  "heard": [
+   "Make a monster, three eyes.",
+   "Make a monster, three eyes."
+  ],
+  "dur": 1.89
+ },
+ "e|How many eyes can you see?": {
+  "text": "How many eyes can you see?",
+  "file": "dream/audio/e/how_many_eyes_can_you_see.mp3",
+  "score": 0.0,
+  "used": "How many eyes can you see?",
+  "speed": 0.9,
+  "heard": [
+   "How many eyes can you see?",
+   "How many eyes can you see?"
+  ],
+  "dur": 1.51
+ },
+ "e|Three!": {
+  "text": "Three!",
+  "file": "dream/audio/e/three.mp3",
+  "score": 0.0,
+  "used": "Three!",
+  "speed": 0.9,
+  "heard": [
+   "3.",
+   "3"
+  ],
+  "dur": 0.56
+ },
+ "e|Two noses!": {
+  "text": "Two noses!",
+  "file": "dream/audio/e/two_noses.mp3",
+  "score": 0.0,
+  "used": "Two noses!",
+  "speed": 0.9,
+  "heard": [
+   "Two noses.",
+   "two noses"
+  ],
+  "dur": 0.78
+ },
+ "e|Make a monster! Two noses!": {
+  "text": "Make a monster! Two noses!",
+  "file": "dream/audio/e/make_a_monster_two_noses.mp3",
+  "score": 0.0,
+  "used": "Make a monster! Two noses!",
+  "speed": 0.9,
+  "heard": [
+   "Make a monster, two noses.",
+   "Make a monster, two noses."
+  ],
+  "dur": 1.93
+ },
+ "e|How many noses can you see?": {
+  "text": "How many noses can you see?",
+  "file": "dream/audio/e/how_many_noses_can_you_see.mp3",
+  "score": 0.0,
+  "used": "How many noses can you see?",
+  "speed": 0.9,
+  "heard": [
+   "How many noses can you see?",
+   "How many noses can you see?"
+  ],
+  "dur": 1.59
+ },
+ "e|Four ears!": {
+  "text": "Four ears!",
+  "file": "dream/audio/e/four_ears.mp3",
+  "score": 0.0,
+  "used": "Four ears!",
+  "speed": 0.9,
+  "heard": [
+   "Four ears",
+   "4 ears"
+  ],
+  "dur": 0.87
+ },
+ "e|Make a monster! Four ears!": {
+  "text": "Make a monster! Four ears!",
+  "file": "dream/audio/e/make_a_monster_four_ears.mp3",
+  "score": 0.0,
+  "used": "Make a monster! Four ears!",
+  "speed": 0.9,
+  "heard": [
+   "Make a monster, four ears.",
+   "Make a monster, four ears."
+  ],
+  "dur": 1.89
+ },
+ "e|How many ears can you see?": {
+  "text": "How many ears can you see?",
+  "file": "dream/audio/e/how_many_ears_can_you_see.mp3",
+  "score": 0.0,
+  "used": "How many ears can you see?",
+  "speed": 0.9,
+  "heard": [
+   "How many ears can you see?",
+   "How many ears can you see?"
+  ],
+  "dur": 1.39
+ },
+ "e|Four!": {
+  "text": "Four!",
+  "file": "dream/audio/e/four.mp3",
+  "score": 0.0,
+  "used": "Four!",
+  "speed": 0.9,
+  "heard": [
+   "Four",
+   "4"
+  ],
+  "dur": 0.62
+ },
+ "e|One mouth!": {
+  "text": "One mouth!",
+  "file": "dream/audio/e/one_mouth.mp3",
+  "score": 1.0,
+  "used": "One mouth!",
+  "speed": 0.9,
+  "heard": [
+   "One mouse.",
+   "One mouse."
+  ],
+  "dur": 0.73
+ },
+ "e|Make a monster! One mouth!": {
+  "text": "Make a monster! One mouth!",
+  "file": "dream/audio/e/make_a_monster_one_mouth.mp3",
+  "score": 0.0,
+  "used": "Make a monster! One mouth!",
+  "speed": 0.9,
+  "heard": [
+   "Make a monster, one mouth.",
+   "Make a monster, one mouth."
+  ],
+  "dur": 1.94
+ },
+ "e|How many mouths can you see?": {
+  "text": "How many mouths can you see?",
+  "file": "dream/audio/e/how_many_mouths_can_you_see.mp3",
+  "score": 0.0,
+  "used": "How many mouths can you see?",
+  "speed": 0.9,
+  "heard": [
+   "How many mouths can you see?",
+   "How many mouths can you see?"
+  ],
+  "dur": 1.6
+ },
+ "e|One eye!": {
+  "text": "One eye!",
+  "file": "dream/audio/e/one_eye.mp3",
+  "score": 0.0,
+  "used": "One eye!",
+  "speed": 0.9,
+  "heard": [
+   "One eye.",
+   "One eye"
+  ],
+  "dur": 0.7
+ },
+ "e|Make a monster! One eye!": {
+  "text": "Make a monster! One eye!",
+  "file": "dream/audio/e/make_a_monster_one_eye.mp3",
+  "score": 0.0,
+  "used": "Make a monster! One eye!",
+  "speed": 0.9,
+  "heard": [
+   "Make a monster, one eye.",
+   "Make a monster, one eye."
+  ],
+  "dur": 1.8
+ },
+ "e|Two mouths!": {
+  "text": "Two mouths!",
+  "file": "dream/audio/e/two_mouths.mp3",
+  "score": 0.0,
+  "used": "Two mouths!",
+  "speed": 0.9,
+  "heard": [
+   "Two mouths.",
+   "2 mouths"
+  ],
+  "dur": 0.73
+ },
+ "e|Make a monster! Two mouths!": {
+  "text": "Make a monster! Two mouths!",
+  "file": "dream/audio/e/make_a_monster_two_mouths.mp3",
+  "score": 0.0,
+  "used": "Make a monster! Two mouths!",
+  "speed": 0.9,
+  "heard": [
+   "Make a monster, two mouths.",
+   "Make a monster, two mouths."
+  ],
+  "dur": 1.98
+ },
+ "e|Four arms!": {
+  "text": "Four arms!",
+  "file": "dream/audio/e/four_arms.mp3",
+  "score": 1.0,
+  "used": "Four arms!",
+  "speed": 0.9,
+  "heard": [
+   "Four arms",
+   "Forearms"
+  ],
+  "dur": 0.96
+ },
+ "e|Make a monster! Four arms!": {
+  "text": "Make a monster! Four arms!",
+  "file": "dream/audio/e/make_a_monster_four_arms.mp3",
+  "score": 0.0,
+  "used": "Make a monster! Four arms!",
+  "speed": 0.9,
+  "heard": [
+   "Make a monster, four arms.",
+   "Make a monster, for arms."
+  ],
+  "dur": 1.93
+ },
+ "e|How many arms can you see?": {
+  "text": "How many arms can you see?",
+  "file": "dream/audio/e/how_many_arms_can_you_see.mp3",
+  "score": 0.0,
+  "used": "How many arms can you see?",
+  "speed": 0.9,
+  "heard": [
+   "How many arms can you see?",
+   "How many arms can you see?"
+  ],
+  "dur": 1.56
+ },
+ "e|Three legs!": {
+  "text": "Three legs!",
+  "file": "dream/audio/e/three_legs.mp3",
+  "score": 0.0,
+  "used": "Three legs!",
+  "speed": 0.9,
+  "heard": [
+   "Three legs.",
+   "3 legs"
+  ],
+  "dur": 0.86
+ },
+ "e|Make a monster! Three legs!": {
+  "text": "Make a monster! Three legs!",
+  "file": "dream/audio/e/make_a_monster_three_legs.mp3",
+  "score": 0.0,
+  "used": "Make a monster! Three legs!",
+  "speed": 0.9,
+  "heard": [
+   "Make a monster, three legs.",
+   "Make a monster, three legs."
+  ],
+  "dur": 1.98
+ },
+ "e|How many legs can you see?": {
+  "text": "How many legs can you see?",
+  "file": "dream/audio/e/how_many_legs_can_you_see.mp3",
+  "score": 0.0,
+  "used": "How many legs can you see?",
+  "speed": 0.9,
+  "heard": [
+   "How many legs can you see?",
+   "How many legs can you see?"
+  ],
+  "dur": 1.41
+ },
+ "e|Two ears!": {
+  "text": "Two ears!",
+  "file": "dream/audio/e/two_ears.mp3",
+  "score": 0.0,
+  "used": "Two ears!",
+  "speed": 0.9,
+  "heard": [
+   "Two ears.",
+   "2 ears"
+  ],
+  "dur": 0.87
+ },
+ "e|Make a monster! Two ears!": {
+  "text": "Make a monster! Two ears!",
+  "file": "dream/audio/e/make_a_monster_two_ears.mp3",
+  "score": 0.0,
+  "used": "Make a monster! Two ears!",
+  "speed": 0.9,
+  "heard": [
+   "Make a monster, two ears.",
+   "Make a monster, two ears."
+  ],
+  "dur": 1.8
+ },
+ "e|Five eyes!": {
+  "text": "Five eyes!",
+  "file": "dream/audio/e/five_eyes.mp3",
+  "score": 0.0,
+  "used": "Five eyes!",
+  "speed": 0.9,
+  "heard": [
+   "Five Eyes",
+   "Five eyes."
+  ],
+  "dur": 0.82
+ },
+ "e|Make a monster! Five eyes!": {
+  "text": "Make a monster! Five eyes!",
+  "file": "dream/audio/e/make_a_monster_five_eyes.mp3",
+  "score": 0.0,
+  "used": "Make a monster! Five eyes!",
+  "speed": 0.9,
+  "heard": [
+   "Make a monster five eyes",
+   "Make a monster five eyes"
+  ],
+  "dur": 1.89
+ },
+ "e|Five!": {
+  "text": "Five!",
+  "file": "dream/audio/e/five.mp3",
+  "score": 0.0,
+  "used": "Five!",
+  "speed": 0.9,
+  "heard": [
+   "Five",
+   "5"
+  ],
+  "dur": 0.66
+ },
+ "e|One nose!": {
+  "text": "One nose!",
+  "file": "dream/audio/e/one_nose.mp3",
+  "score": 1.0,
+  "used": "One nose!",
+  "speed": 0.9,
+  "heard": [
+   "One knows.",
+   "One knows"
+  ],
+  "dur": 0.96
+ },
+ "e|Make a monster! One nose!": {
+  "text": "Make a monster! One nose!",
+  "file": "dream/audio/e/make_a_monster_one_nose.mp3",
+  "score": 0.4,
+  "used": "Make a monster! One nose!",
+  "speed": 0.9,
+  "heard": [
+   "Make a monster, one knows.",
+   "Make a monster one knows"
+  ],
+  "dur": 1.94
+ },
+ "e|Two hands!": {
+  "text": "Two hands!",
+  "file": "dream/audio/e/two_hands.mp3",
+  "score": 0.0,
+  "used": "Two hands!",
+  "speed": 0.9,
+  "heard": [
+   "Two hands.",
+   "Two hands."
+  ],
+  "dur": 0.96
+ },
+ "e|Make a monster! Two hands!": {
+  "text": "Make a monster! Two hands!",
+  "file": "dream/audio/e/make_a_monster_two_hands.mp3",
+  "score": 0.0,
+  "used": "Make a monster! Two hands!",
+  "speed": 0.9,
+  "heard": [
+   "Make a monster, two hands.",
+   "Make a monster, two hands."
+  ],
+  "dur": 1.84
+ },
+ "e|How many hands can you see?": {
+  "text": "How many hands can you see?",
+  "file": "dream/audio/e/how_many_hands_can_you_see.mp3",
+  "score": 0.0,
+  "used": "How many hands can you see?",
+  "speed": 0.9,
+  "heard": [
+   "How many hands can you see?",
+   "How many hands can you see?"
+  ],
+  "dur": 1.56
+ },
+ "e|Six!": {
+  "text": "Six!",
+  "file": "dream/audio/e/six.mp3",
+  "score": 0.0,
+  "used": "Six!",
+  "speed": 0.9,
+  "heard": [
+   "Six.",
+   "6."
+  ],
+  "dur": 0.62
+ },
+ "e|Seven!": {
+  "text": "Seven!",
+  "file": "dream/audio/e/seven.mp3",
+  "score": 0.0,
+  "used": "Seven!",
+  "speed": 0.9,
+  "heard": [
+   "7",
+   "7"
+  ],
+  "dur": 0.6
+ },
+ "e|Eight!": {
+  "text": "Eight!",
+  "file": "dream/audio/e/eight.mp3",
+  "score": 1.0,
+  "used": "Eight!",
+  "speed": 0.95,
+  "heard": [
+   "Yeah.",
+   "8"
+  ],
+  "dur": 0.48
+ },
+ "e|Nine!": {
+  "text": "Nine!",
+  "file": "dream/audio/e/nine.mp3",
+  "score": 0.0,
+  "used": "Nine!",
+  "speed": 0.9,
+  "heard": [
+   "9.",
+   "9"
+  ],
+  "dur": 0.56
+ },
+ "e|Ten!": {
+  "text": "Ten!",
+  "file": "dream/audio/e/ten.mp3",
+  "score": 0.0,
+  "used": "Ten.",
+  "speed": 0.85,
+  "heard": [
+   "10.",
+   "10"
+  ],
+  "dur": 0.66
+ },
+ "e|Have you got legs?": {
+  "text": "Have you got legs?",
+  "file": "dream/audio/e/have_you_got_legs.mp3",
+  "score": 0.0,
+  "used": "Have you got legs?",
+  "speed": 0.9,
+  "heard": [
+   "Have you got legs?",
+   "Have you got legs?"
+  ],
+  "dur": 1.11
+ },
+ "e|Monty, have you got legs?": {
+  "text": "Monty, have you got legs?",
+  "file": "dream/audio/e/monty_have_you_got_legs.mp3",
+  "score": 0.0,
+  "used": "Monty, have you got legs?",
+  "speed": 0.9,
+  "heard": [
+   "Monty, have you got legs?",
+   "Monty, have you got legs?"
+  ],
+  "dur": 1.59
+ },
+ "e|Have you got eyes?": {
+  "text": "Have you got eyes?",
+  "file": "dream/audio/e/have_you_got_eyes.mp3",
+  "score": 0.0,
+  "used": "Have you got eyes?",
+  "speed": 0.9,
+  "heard": [
+   "Have you got eyes?",
+   "Have you got eyes?"
+  ],
+  "dur": 1.13
+ },
+ "e|Monty, have you got eyes?": {
+  "text": "Monty, have you got eyes?",
+  "file": "dream/audio/e/monty_have_you_got_eyes.mp3",
+  "score": 0.0,
+  "used": "Monty, have you got eyes?",
+  "speed": 0.9,
+  "heard": [
+   "Monty, have you got eyes?",
+   "Monty, have you got eyes?"
+  ],
+  "dur": 1.64
+ },
+ "e|Have you got a bag?": {
+  "text": "Have you got a bag?",
+  "file": "dream/audio/e/have_you_got_a_bag.mp3",
+  "score": 0.0,
+  "used": "Have you got a bag?",
+  "speed": 0.9,
+  "heard": [
+   "Have you got a bag?",
+   "Have you got a bag?"
+  ],
+  "dur": 1.17
+ },
+ "e|Monty, have you got a bag?": {
+  "text": "Monty, have you got a bag?",
+  "file": "dream/audio/e/monty_have_you_got_a_bag.mp3",
+  "score": 0.0,
+  "used": "Monty, have you got a bag?",
+  "speed": 0.9,
+  "heard": [
+   "Monty, have you got a bag?",
+   "Monty, have you got a bag?"
+  ],
+  "dur": 1.71
+ },
+ "e|Have you got arms?": {
+  "text": "Have you got arms?",
+  "file": "dream/audio/e/have_you_got_arms.mp3",
+  "score": 0.0,
+  "used": "Have you got arms?",
+  "speed": 0.9,
+  "heard": [
+   "Have you got arms?",
+   "Have you got arms?"
+  ],
+  "dur": 1.17
+ },
+ "e|Monty, have you got arms?": {
+  "text": "Monty, have you got arms?",
+  "file": "dream/audio/e/monty_have_you_got_arms.mp3",
+  "score": 0.0,
+  "used": "Monty, have you got arms?",
+  "speed": 0.9,
+  "heard": [
+   "Monty, have you got arms?",
+   "Monty, have you got arms?"
+  ],
+  "dur": 1.67
+ },
+ "e|Have you got wings?": {
+  "text": "Have you got wings?",
+  "file": "dream/audio/e/have_you_got_wings.mp3",
+  "score": 0.0,
+  "used": "Have you got wings?",
+  "speed": 0.9,
+  "heard": [
+   "Have you got wings?",
+   "Have you got wings?"
+  ],
+  "dur": 1.16
+ },
+ "e|Monty, have you got wings?": {
+  "text": "Monty, have you got wings?",
+  "file": "dream/audio/e/monty_have_you_got_wings.mp3",
+  "score": 0.0,
+  "used": "Monty, have you got wings?",
+  "speed": 0.9,
+  "heard": [
+   "Monty, have you got wings?",
+   "Monty, have you got wings?"
+  ],
+  "dur": 1.59
+ },
+ "e|Have you got ears?": {
+  "text": "Have you got ears?",
+  "file": "dream/audio/e/have_you_got_ears.mp3",
+  "score": 0.0,
+  "used": "Have you got ears?",
+  "speed": 0.9,
+  "heard": [
+   "Have you got ears?",
+   "Have you got ears?"
+  ],
+  "dur": 1.11
+ },
+ "e|Monty, have you got ears?": {
+  "text": "Monty, have you got ears?",
+  "file": "dream/audio/e/monty_have_you_got_ears.mp3",
+  "score": 0.0,
+  "used": "Monty, have you got ears?",
+  "speed": 0.9,
+  "heard": [
+   "Monty, have you got ears?",
+   "Monty, have you got ears?"
+  ],
+  "dur": 1.59
+ },
+ "e|Have you got a nose?": {
+  "text": "Have you got a nose?",
+  "file": "dream/audio/e/have_you_got_a_nose.mp3",
+  "score": 0.0,
+  "used": "Have you got a nose?",
+  "speed": 0.9,
+  "heard": [
+   "Have you got a nose?",
+   "Have you got a nose?"
+  ],
+  "dur": 1.2
+ },
+ "e|Monty, have you got a nose?": {
+  "text": "Monty, have you got a nose?",
+  "file": "dream/audio/e/monty_have_you_got_a_nose.mp3",
+  "score": 0.0,
+  "used": "Monty, have you got a nose?",
+  "speed": 0.9,
+  "heard": [
+   "Monty, have you got a nose?",
+   "Monty, have you got a nose?"
+  ],
+  "dur": 1.76
+ },
+ "e|Have you got a hat?": {
+  "text": "Have you got a hat?",
+  "file": "dream/audio/e/have_you_got_a_hat.mp3",
+  "score": 0.0,
+  "used": "Have you got a hat?",
+  "speed": 0.9,
+  "heard": [
+   "Have you got a hat?",
+   "Have you got a hat?"
+  ],
+  "dur": 1.13
+ },
+ "e|Monty, have you got a hat?": {
+  "text": "Monty, have you got a hat?",
+  "file": "dream/audio/e/monty_have_you_got_a_hat.mp3",
+  "score": 0.0,
+  "used": "Monty, have you got a hat?",
+  "speed": 0.9,
+  "heard": [
+   "Monty, have you got a hat?",
+   "Monty, have you got a hat?"
+  ],
+  "dur": 1.77
+ },
+ "e|Good try! Monty says yes.": {
+  "text": "Good try! Monty says yes.",
+  "file": "dream/audio/e/good_try_monty_says_yes.mp3",
+  "score": 0.0,
+  "used": "Good try! Monty says yes.",
+  "speed": 0.85,
+  "heard": [
+   "Good try, Monty says yes.",
+   "Good try. Monty says yes."
+  ],
+  "dur": 1.97
+ },
+ "e|Good try! Monty says no.": {
+  "text": "Good try! Monty says no.",
+  "file": "dream/audio/e/good_try_monty_says_no.mp3",
+  "score": 0.0,
+  "used": "Good try! Monty says no.",
+  "speed": 0.9,
+  "heard": [
+   "Good try, Monty says no.",
+   "Good try, Monty says no."
+  ],
+  "dur": 1.84
+ },
+ "e|Yes! A pencil! It's not a body part.": {
+  "text": "Yes! A pencil! It's not a body part.",
+  "file": "dream/audio/e/yes_a_pencil_its_not_a_body_part.mp3",
+  "score": 0.0,
+  "used": "Yes! A pencil! It's not a body part.",
+  "speed": 0.9,
+  "heard": [
+   "Yes, a pencil. It's not a body part.",
+   "Yes, a pencil. It's not a body part."
+  ],
+  "dur": 2.48
+ },
+ "e|That's a head. It's a body part.": {
+  "text": "That's a head. It's a body part.",
+  "file": "dream/audio/e/thats_a_head_its_a_body_part.mp3",
+  "score": 0.0,
+  "used": "That's a head. It's a body part.",
+  "speed": 0.9,
+  "heard": [
+   "That's a head, it's a body part.",
+   "That's a head. It's a body part."
+  ],
+  "dur": 2.07
+ },
+ "e|That's an ear. It's a body part.": {
+  "text": "That's an ear. It's a body part.",
+  "file": "dream/audio/e/thats_an_ear_its_a_body_part.mp3",
+  "score": 0.0,
+  "used": "That's an ear. It's a body part.",
+  "speed": 0.9,
+  "heard": [
+   "That's an ear, it's a body part.",
+   "That's an ear. It's a body part."
+  ],
+  "dur": 2.15
+ },
+ "e|That's a nose. It's a body part.": {
+  "text": "That's a nose. It's a body part.",
+  "file": "dream/audio/e/thats_a_nose_its_a_body_part.mp3",
+  "score": 0.0,
+  "used": "That's a nose. It's a body part.",
+  "speed": 0.9,
+  "heard": [
+   "That's a nose, it's a body part.",
+   "That's a nose. It's a body part."
+  ],
+  "dur": 2.24
+ },
+ "e|Yes! A rubber! It's not a body part.": {
+  "text": "Yes! A rubber! It's not a body part.",
+  "file": "dream/audio/e/yes_a_rubber_its_not_a_body_part.mp3",
+  "score": 0.0,
+  "used": "Yes! A rubber! It's not a body part.",
+  "speed": 0.9,
+  "heard": [
+   "Yes, a rubber. It's not a body part.",
+   "Yes, a rubber. It's not a body part."
+  ],
+  "dur": 2.54
+ },
+ "e|That's an eye. It's a body part.": {
+  "text": "That's an eye. It's a body part.",
+  "file": "dream/audio/e/thats_an_eye_its_a_body_part.mp3",
+  "score": 0.0,
+  "used": "That's an eye. It's a body part.",
+  "speed": 0.9,
+  "heard": [
+   "That's an eye, it's a body part.",
+   "That's an eye. It's a body part."
+  ],
+  "dur": 2.1
+ },
+ "e|That's an arm. It's a body part.": {
+  "text": "That's an arm. It's a body part.",
+  "file": "dream/audio/e/thats_an_arm_its_a_body_part.mp3",
+  "score": 0.0,
+  "used": "That's an arm. It's a body part.",
+  "speed": 0.9,
+  "heard": [
+   "That's an arm. It's a body part.",
+   "That's an arm. It's a body part."
+  ],
+  "dur": 2.2
+ },
+ "e|That's a hand. It's a body part.": {
+  "text": "That's a hand. It's a body part.",
+  "file": "dream/audio/e/thats_a_hand_its_a_body_part.mp3",
+  "score": 0.0,
+  "used": "That's a hand. It's a body part.",
+  "speed": 0.9,
+  "heard": [
+   "That's a hand. It's a body part.",
+   "That's a hand. It's a body part."
+  ],
+  "dur": 2.06
+ },
+ "e|Yes! A bag! It's not a body part.": {
+  "text": "Yes! A bag! It's not a body part.",
+  "file": "dream/audio/e/yes_a_bag_its_not_a_body_part.mp3",
+  "score": 0.0,
+  "used": "Yes! A bag! It's not a body part.",
+  "speed": 0.9,
+  "heard": [
+   "Yes, a bag. It's not a body part.",
+   "Yes, a bag. It's not a body part."
+  ],
+  "dur": 2.41
+ },
+ "e|That's a leg. It's a body part.": {
+  "text": "That's a leg. It's a body part.",
+  "file": "dream/audio/e/thats_a_leg_its_a_body_part.mp3",
+  "score": 0.0,
+  "used": "That's a leg. It's a body part.",
+  "speed": 0.9,
+  "heard": [
+   "That's a leg. It's a body part.",
+   "That's a leg. It's a body part."
+  ],
+  "dur": 2.11
+ },
+ "e|That's fingers. It's a body part.": {
+  "text": "That's fingers. It's a body part.",
+  "file": "dream/audio/e/thats_fingers_its_a_body_part.mp3",
+  "score": 0.0,
+  "used": "That's fingers. It's a body part.",
+  "speed": 0.9,
+  "heard": [
+   "That's fingers, it's a body part.",
+   "That's fingers. It's a body part."
+  ],
+  "dur": 2.14
+ },
+ "e|That's a mouth. It's a body part.": {
+  "text": "That's a mouth. It's a body part.",
+  "file": "dream/audio/e/thats_a_mouth_its_a_body_part.mp3",
+  "score": 0.0,
+  "used": "That's a mouth. It's a body part.",
+  "speed": 0.9,
+  "heard": [
+   "That's a mouth, it's a body part.",
+   "That's a mouth. It's a body part."
+  ],
+  "dur": 2.24
+ },
+ "e|Yes! A book! It's not a body part.": {
+  "text": "Yes! A book! It's not a body part.",
+  "file": "dream/audio/e/yes_a_book_its_not_a_body_part.mp3",
+  "score": 0.0,
+  "used": "Yes! A book! It's not a body part.",
+  "speed": 0.9,
+  "heard": [
+   "Yes, a book. It's not a body part.",
+   "Yes, a book. It's not a body part."
+  ],
+  "dur": 2.45
+ },
+ "e|Yes! A ruler! It's not a body part.": {
+  "text": "Yes! A ruler! It's not a body part.",
+  "file": "dream/audio/e/yes_a_ruler_its_not_a_body_part.mp3",
+  "score": 0.0,
+  "used": "Yes! A ruler! It's not a body part.",
+  "speed": 0.9,
+  "heard": [
+   "Yes, a ruler. It's not a body part.",
+   "Yes, a ruler. It's not a body part."
+  ],
+  "dur": 2.67
+ },
+ "e|Yes! A crayon! It's not a body part.": {
+  "text": "Yes! A crayon! It's not a body part.",
+  "file": "dream/audio/e/yes_a_crayon_its_not_a_body_part.mp3",
+  "score": 0.0,
+  "used": "Yes! A crayon! It's not a body part.",
+  "speed": 0.9,
+  "heard": [
+   "Yes, a crayon. It's not a body part.",
+   "Yes, a crayon. It's not a body part."
+  ],
+  "dur": 2.61
+ },
+ "e|Touch your nose!": {
+  "text": "Touch your nose!",
+  "file": "dream/audio/e/touch_your_nose.mp3",
+  "score": 0.0,
+  "used": "Touch your nose!",
+  "speed": 0.9,
+  "heard": [
+   "Touch your nose.",
+   "Touch your nose."
+  ],
+  "dur": 0.99
+ },
+ "e|Clap your hands!": {
+  "text": "Clap your hands!",
+  "file": "dream/audio/e/clap_your_hands.mp3",
+  "score": 0.0,
+  "used": "Clap your hands!",
+  "speed": 0.9,
+  "heard": [
+   "Clap your hands.",
+   "Clap your hands."
+  ],
+  "dur": 1.09
+ },
+ "e|Clap your hands! Clap, clap, clap!": {
+  "text": "Clap your hands! Clap, clap, clap!",
+  "file": "dream/audio/e/clap_your_hands_clap_clap_clap.mp3",
+  "score": 0.0,
+  "used": "Clap your hands! Clap, clap, clap!",
+  "speed": 0.9,
+  "heard": [
+   "Clap your hands, clap clap clap.",
+   "Clap your hands clap clap clap"
+  ],
+  "dur": 2.27
+ },
+ "e|Stamp your feet!": {
+  "text": "Stamp your feet!",
+  "file": "dream/audio/e/stamp_your_feet.mp3",
+  "score": 0.0,
+  "used": "Stamp your feet!",
+  "speed": 0.9,
+  "heard": [
+   "Stamp your feet.",
+   "Stamp your feet."
+  ],
+  "dur": 1.04
+ },
+ "e|Wave your arms!": {
+  "text": "Wave your arms!",
+  "file": "dream/audio/e/wave_your_arms.mp3",
+  "score": 0.0,
+  "used": "Wave your arms!",
+  "speed": 0.9,
+  "heard": [
+   "Wave your arms.",
+   "Wave your arms."
+  ],
+  "dur": 1.09
+ },
+ "e|Touch your ears!": {
+  "text": "Touch your ears!",
+  "file": "dream/audio/e/touch_your_ears.mp3",
+  "score": 0.0,
+  "used": "Touch your ears!",
+  "speed": 0.9,
+  "heard": [
+   "Touch your ears.",
+   "Touch your ears."
+  ],
+  "dur": 0.94
+ },
+ "e|Shake your head!": {
+  "text": "Shake your head!",
+  "file": "dream/audio/e/shake_your_head.mp3",
+  "score": 0.0,
+  "used": "Shake your head!",
+  "speed": 0.9,
+  "heard": [
+   "Shake your head.",
+   "Shake your head."
+  ],
+  "dur": 0.97
+ },
+ "e|Wiggle your fingers!": {
+  "text": "Wiggle your fingers!",
+  "file": "dream/audio/e/wiggle_your_fingers.mp3",
+  "score": 0.0,
+  "used": "Wiggle your fingers!",
+  "speed": 0.9,
+  "heard": [
+   "Wiggle your fingers.",
+   "Wiggle your fingers."
+  ],
+  "dur": 1.07
+ },
+ "e|Open your mouth!": {
+  "text": "Open your mouth!",
+  "file": "dream/audio/e/open_your_mouth.mp3",
+  "score": 0.3333333333333333,
+  "used": "Open your mouth!",
+  "speed": 0.8,
+  "heard": [
+   "Open your mouth.",
+   "Open your mouse."
+  ],
+  "dur": 1.26
+ },
+ "e|Jump! Jump! Jump!": {
+  "text": "Jump! Jump! Jump!",
+  "file": "dream/audio/e/jump_jump_jump.mp3",
+  "score": 0.0,
+  "used": "Jump! Jump! Jump!",
+  "speed": 0.9,
+  "heard": [
+   "Jump, jump, jump.",
+   "Jump, jump, jump."
+  ],
+  "dur": 1.59
+ },
+ "e|Pink! Say it!": {
+  "text": "Pink! Say it!",
+  "file": "dream/audio/e/pink_say_it.mp3",
+  "score": 0.0,
+  "used": "Pink! Say it!",
+  "speed": 0.9,
+  "heard": [
+   "Pink say it.",
+   "Pink, say it."
+  ],
+  "dur": 1.0
+ },
+ "e|Pink! Touch an envelope!": {
+  "text": "Pink! Touch an envelope!",
+  "file": "dream/audio/e/pink_touch_an_envelope.mp3",
+  "score": 0.0,
+  "used": "Pink! Touch an envelope!",
+  "speed": 0.9,
+  "heard": [
+   "Pink, touch an envelope.",
+   "Pink, touch an envelope."
+  ],
+  "dur": 1.77
+ },
+ "e|Pop the pink balloons!": {
+  "text": "Pop the pink balloons!",
+  "file": "dream/audio/e/pop_the_pink_balloons.mp3",
+  "score": 0.0,
+  "used": "Pop the pink balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Pop the pink balloons.",
+   "Pop the pink balloons."
+  ],
+  "dur": 1.47
+ },
+ "e|That's pink!": {
+  "text": "That's pink!",
+  "file": "dream/audio/e/thats_pink.mp3",
+  "score": 0.0,
+  "used": "That's pink!",
+  "speed": 0.9,
+  "heard": [
+   "That's pink.",
+   "That's pink."
+  ],
+  "dur": 0.82
+ },
+ "e|Pink!": {
+  "text": "Pink!",
+  "file": "dream/audio/e/pink.mp3",
+  "score": 0.0,
+  "used": "Pink!",
+  "speed": 0.9,
+  "heard": [
+   "Pink.",
+   "pink"
+  ],
+  "dur": 0.7
+ },
+ "e|Blue! Find it!": {
+  "text": "Blue! Find it!",
+  "file": "dream/audio/e/blue_find_it.mp3",
+  "score": 0.0,
+  "used": "Blue! Find it!",
+  "speed": 0.9,
+  "heard": [
+   "Blue, find it.",
+   "Blue, find it."
+  ],
+  "dur": 1.16
+ },
+ "e|Blue! Touch an envelope!": {
+  "text": "Blue! Touch an envelope!",
+  "file": "dream/audio/e/blue_touch_an_envelope.mp3",
+  "score": 0.0,
+  "used": "Blue! Touch an envelope!",
+  "speed": 0.9,
+  "heard": [
+   "Blue, touch an envelope.",
+   "Blue, touch an envelope."
+  ],
+  "dur": 1.71
+ },
+ "e|Pop the blue balloons!": {
+  "text": "Pop the blue balloons!",
+  "file": "dream/audio/e/pop_the_blue_balloons.mp3",
+  "score": 0.0,
+  "used": "Pop the blue balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Pop the blue balloons.",
+   "Pop the blue balloons."
+  ],
+  "dur": 1.43
+ },
+ "e|That's blue!": {
+  "text": "That's blue!",
+  "file": "dream/audio/e/thats_blue.mp3",
+  "score": 0.0,
+  "used": "That's blue!",
+  "speed": 0.9,
+  "heard": [
+   "That's blue.",
+   "That's blue."
+  ],
+  "dur": 0.87
+ },
+ "e|Blue!": {
+  "text": "Blue!",
+  "file": "dream/audio/e/blue.mp3",
+  "score": 0.0,
+  "used": "Blue!",
+  "speed": 0.9,
+  "heard": [
+   "Blue.",
+   "Blue."
+  ],
+  "dur": 0.66
+ },
+ "e|Yellow! What's missing?": {
+  "text": "Yellow! What's missing?",
+  "file": "dream/audio/e/yellow_whats_missing.mp3",
+  "score": 0.0,
+  "used": "Yellow! What's missing?",
+  "speed": 0.9,
+  "heard": [
+   "Yellow, what's missing?",
+   "Yellow, what's missing?"
+  ],
+  "dur": 1.47
+ },
+ "e|Yellow! Touch an envelope!": {
+  "text": "Yellow! Touch an envelope!",
+  "file": "dream/audio/e/yellow_touch_an_envelope.mp3",
+  "score": 0.0,
+  "used": "Yellow! Touch an envelope!",
+  "speed": 0.9,
+  "heard": [
+   "Yellow, touch an envelope.",
+   "Yellow, touch an envelope."
+  ],
+  "dur": 1.76
+ },
+ "e|Pop the yellow balloons!": {
+  "text": "Pop the yellow balloons!",
+  "file": "dream/audio/e/pop_the_yellow_balloons.mp3",
+  "score": 0.0,
+  "used": "Pop the yellow balloons!",
+  "speed": 0.85,
+  "heard": [
+   "Pop the yellow balloons.",
+   "Pop the yellow balloons."
+  ],
+  "dur": 1.5
+ },
+ "e|That's yellow!": {
+  "text": "That's yellow!",
+  "file": "dream/audio/e/thats_yellow.mp3",
+  "score": 0.0,
+  "used": "That's yellow!",
+  "speed": 0.9,
+  "heard": [
+   "That's yellow.",
+   "That's yellow."
+  ],
+  "dur": 0.92
+ },
+ "e|Yellow!": {
+  "text": "Yellow!",
+  "file": "dream/audio/e/yellow.mp3",
+  "score": 0.0,
+  "used": "Yellow!",
+  "speed": 0.9,
+  "heard": [
+   "Yellow.",
+   "Yellow"
+  ],
+  "dur": 0.75
+ },
+ "e|Green! Move!": {
+  "text": "Green! Move!",
+  "file": "dream/audio/e/green_move.mp3",
+  "score": 0.5,
+  "used": "Green! Move!",
+  "speed": 0.9,
+  "heard": [
+   "Green, move.",
+   "Green moves."
+  ],
+  "dur": 1.16
+ },
+ "e|Green! Touch an envelope!": {
+  "text": "Green! Touch an envelope!",
+  "file": "dream/audio/e/green_touch_an_envelope.mp3",
+  "score": 0.0,
+  "used": "Green! Touch an envelope!",
+  "speed": 0.9,
+  "heard": [
+   "Green, touch an envelope.",
+   "Green, touch an envelope."
+  ],
+  "dur": 1.9
+ },
+ "e|Pop the green balloons!": {
+  "text": "Pop the green balloons!",
+  "file": "dream/audio/e/pop_the_green_balloons.mp3",
+  "score": 0.0,
+  "used": "Pop the green balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Pop the green balloons.",
+   "Pop the green balloons."
+  ],
+  "dur": 1.41
+ },
+ "e|That's green!": {
+  "text": "That's green!",
+  "file": "dream/audio/e/thats_green.mp3",
+  "score": 0.0,
+  "used": "That's green!",
+  "speed": 0.9,
+  "heard": [
+   "That's green.",
+   "That's green."
+  ],
+  "dur": 0.92
+ },
+ "e|Green!": {
+  "text": "Green!",
+  "file": "dream/audio/e/green.mp3",
+  "score": 0.0,
+  "used": "Green!",
+  "speed": 0.9,
+  "heard": [
+   "Green.",
+   "green"
+  ],
+  "dur": 0.65
+ },
+ "e|Wow! 1 balloons!": {
+  "text": "Wow! 1 balloons!",
+  "file": "dream/audio/e/wow_1_balloons.mp3",
+  "score": 0.0,
+  "used": "Wow! 1 balloons.",
+  "speed": 0.8,
+  "heard": [
+   "Wow, one balloons.",
+   "Wow, one balloons."
+  ],
+  "dur": 1.54
+ },
+ "e|Wow! 2 balloons!": {
+  "text": "Wow! 2 balloons!",
+  "file": "dream/audio/e/wow_2_balloons.mp3",
+  "score": 0.0,
+  "used": "Wow! 2 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow, two balloons.",
+   "Wow, two balloons."
+  ],
+  "dur": 1.34
+ },
+ "e|Wow! 3 balloons!": {
+  "text": "Wow! 3 balloons!",
+  "file": "dream/audio/e/wow_3_balloons.mp3",
+  "score": 0.0,
+  "used": "Wow! 3 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow, three balloons.",
+   "Wow, three balloons."
+  ],
+  "dur": 1.43
+ },
+ "e|Wow! 4 balloons!": {
+  "text": "Wow! 4 balloons!",
+  "file": "dream/audio/e/wow_4_balloons.mp3",
+  "score": 0.0,
+  "used": "Wow! 4 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow, four balloons.",
+   "Wow for balloons"
+  ],
+  "dur": 1.51
+ },
+ "e|Wow! 5 balloons!": {
+  "text": "Wow! 5 balloons!",
+  "file": "dream/audio/e/wow_5_balloons.mp3",
+  "score": 0.0,
+  "used": "Wow! 5 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow, five balloons.",
+   "Wow, five balloons."
+  ],
+  "dur": 1.41
+ },
+ "e|Wow! 6 balloons!": {
+  "text": "Wow! 6 balloons!",
+  "file": "dream/audio/e/wow_6_balloons.mp3",
+  "score": 0.0,
+  "used": "Wow! 6 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow, six balloons",
+   "Wow, six balloons."
+  ],
+  "dur": 1.51
+ },
+ "e|Wow! 7 balloons!": {
+  "text": "Wow! 7 balloons!",
+  "file": "dream/audio/e/wow_7_balloons.mp3",
+  "score": 0.0,
+  "used": "Wow! 7 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow seven balloons",
+   "Wow, seven balloons."
+  ],
+  "dur": 1.63
+ },
+ "e|Wow! 8 balloons!": {
+  "text": "Wow! 8 balloons!",
+  "file": "dream/audio/e/wow_8_balloons.mp3",
+  "score": 0.0,
+  "used": "Wow! 8 balloons!",
+  "speed": 0.85,
+  "heard": [
+   "Wow, eight balloons.",
+   "Wow, eight balloons."
+  ],
+  "dur": 1.6
+ },
+ "e|Wow! 9 balloons!": {
+  "text": "Wow! 9 balloons!",
+  "file": "dream/audio/e/wow_9_balloons.mp3",
+  "score": 0.0,
+  "used": "Wow! 9 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow, nine balloons.",
+   "Wow, nine balloons."
+  ],
+  "dur": 1.43
+ },
+ "e|Wow! 10 balloons!": {
+  "text": "Wow! 10 balloons!",
+  "file": "dream/audio/e/wow_10_balloons.mp3",
+  "score": 0.0,
+  "used": "Wow! 10 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow, ten balloons.",
+   "Wow, 10 balloons."
+  ],
+  "dur": 1.47
+ },
+ "e|Wow! 11 balloons!": {
+  "text": "Wow! 11 balloons!",
+  "file": "dream/audio/e/wow_11_balloons.mp3",
+  "score": 0.0,
+  "used": "Wow! 11 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow, eleven balloons.",
+   "Wow, 11 balloons."
+  ],
+  "dur": 1.86
+ },
+ "e|Wow! 12 balloons!": {
+  "text": "Wow! 12 balloons!",
+  "file": "dream/audio/e/wow_12_balloons.mp3",
+  "score": 0.0,
+  "used": "Wow! 12 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow twelve balloons",
+   "Wow 12 balloons"
+  ],
+  "dur": 1.6
+ },
+ "e|Wow! 13 balloons!": {
+  "text": "Wow! 13 balloons!",
+  "file": "dream/audio/e/wow_13_balloons.mp3",
+  "score": 0.0,
+  "used": "Wow! 13 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow thirteen balloons",
+   "Wow 13 balloons"
+  ],
+  "dur": 1.77
+ },
+ "e|Wow! 14 balloons!": {
+  "text": "Wow! 14 balloons!",
+  "file": "dream/audio/e/wow_14_balloons.mp3",
+  "score": 0.0,
+  "used": "Wow! 14 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow, fourteen balloons.",
+   "Wow 14 balloons"
+  ],
+  "dur": 1.77
+ },
+ "e|Wow! 15 balloons!": {
+  "text": "Wow! 15 balloons!",
+  "file": "dream/audio/e/wow_15_balloons.mp3",
+  "score": 0.0,
+  "used": "Wow! 15 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow, fifteen balloons",
+   "Wow, 15 balloons."
+  ],
+  "dur": 1.77
+ },
+ "e|Wow! 16 balloons!": {
+  "text": "Wow! 16 balloons!",
+  "file": "dream/audio/e/wow_16_balloons.mp3",
+  "score": 0.0,
+  "used": "Wow! 16 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow, sixteen balloons",
+   "Wow, 16 balloons."
+  ],
+  "dur": 1.86
+ },
+ "e|Wow! 17 balloons!": {
+  "text": "Wow! 17 balloons!",
+  "file": "dream/audio/e/wow_17_balloons.mp3",
+  "score": 0.0,
+  "used": "Wow! 17 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow, seventeen balloons.",
+   "Wow 17 balloons"
+  ],
+  "dur": 1.9
+ },
+ "e|Wow! 18 balloons!": {
+  "text": "Wow! 18 balloons!",
+  "file": "dream/audio/e/wow_18_balloons.mp3",
+  "score": 0.0,
+  "used": "Wow! 18 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow, eighteen balloons.",
+   "Wow 18 balloons"
+  ],
+  "dur": 1.81
+ },
+ "e|Wow! 19 balloons!": {
+  "text": "Wow! 19 balloons!",
+  "file": "dream/audio/e/wow_19_balloons.mp3",
+  "score": 0.0,
+  "used": "Wow! 19 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow, nineteen balloons",
+   "Wow 19 balloons"
+  ],
+  "dur": 1.69
+ },
+ "e|Wow! 20 balloons!": {
+  "text": "Wow! 20 balloons!",
+  "file": "dream/audio/e/wow_20_balloons.mp3",
+  "score": 0.0,
+  "used": "Wow! 20 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow Twenty balloons",
+   "Wow, 20 balloons."
+  ],
+  "dur": 1.73
+ },
+ "e|Wow! 21 balloons!": {
+  "text": "Wow! 21 balloons!",
+  "file": "dream/audio/e/wow_21_balloons.mp3",
+  "score": 0.6666666666666666,
+  "used": "Wow! 21 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow Twenty one balloons",
+   "Wow 21 balloons"
+  ],
+  "dur": 1.86
+ },
+ "e|Wow! 22 balloons!": {
+  "text": "Wow! 22 balloons!",
+  "file": "dream/audio/e/wow_22_balloons.mp3",
+  "score": 0.6666666666666666,
+  "used": "Wow! 22 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow twenty two balloons",
+   "Wow, 22 balloons."
+  ],
+  "dur": 1.8
+ },
+ "e|Wow! 23 balloons!": {
+  "text": "Wow! 23 balloons!",
+  "file": "dream/audio/e/wow_23_balloons.mp3",
+  "score": 0.6666666666666666,
+  "used": "Wow! 23 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow twenty three balloons",
+   "Wow 23 balloons"
+  ],
+  "dur": 1.84
+ },
+ "e|Wow! 24 balloons!": {
+  "text": "Wow! 24 balloons!",
+  "file": "dream/audio/e/wow_24_balloons.mp3",
+  "score": 0.6666666666666666,
+  "used": "Wow! 24 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow twenty four balloons",
+   "Wow 24 balloons"
+  ],
+  "dur": 1.84
+ },
+ "e|Wow! 25 balloons!": {
+  "text": "Wow! 25 balloons!",
+  "file": "dream/audio/e/wow_25_balloons.mp3",
+  "score": 0.6666666666666666,
+  "used": "Wow! 25 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow, twenty-five balloons",
+   "Wow 25 balloons"
+  ],
+  "dur": 2.03
+ },
+ "e|Wow! 26 balloons!": {
+  "text": "Wow! 26 balloons!",
+  "file": "dream/audio/e/wow_26_balloons.mp3",
+  "score": 0.6666666666666666,
+  "used": "Wow! 26 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow Twenty six balloons",
+   "Wow, 26 balloons."
+  ],
+  "dur": 1.98
+ },
+ "e|Wow! 27 balloons!": {
+  "text": "Wow! 27 balloons!",
+  "file": "dream/audio/e/wow_27_balloons.mp3",
+  "score": 0.6666666666666666,
+  "used": "Wow! 27 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow twenty seven balloons",
+   "Wow 27 balloons"
+  ],
+  "dur": 2.03
+ },
+ "e|Wow! 28 balloons!": {
+  "text": "Wow! 28 balloons!",
+  "file": "dream/audio/e/wow_28_balloons.mp3",
+  "score": 0.6666666666666666,
+  "used": "Wow! 28 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow Twenty eight balloons",
+   "Wow 28 balloons"
+  ],
+  "dur": 1.86
+ },
+ "e|Wow! 29 balloons!": {
+  "text": "Wow! 29 balloons!",
+  "file": "dream/audio/e/wow_29_balloons.mp3",
+  "score": 0.6666666666666666,
+  "used": "Wow! 29 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow, twenty-nine balloons",
+   "Wow 29 balloons"
+  ],
+  "dur": 1.9
+ },
+ "e|Wow! 30 balloons!": {
+  "text": "Wow! 30 balloons!",
+  "file": "dream/audio/e/wow_30_balloons.mp3",
+  "score": 0.3333333333333333,
+  "used": "Wow! 30 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow, thirty balloons.",
+   "Wow 30 balloons"
+  ],
+  "dur": 1.5
+ },
+ "e|Wow! 31 balloons!": {
+  "text": "Wow! 31 balloons!",
+  "file": "dream/audio/e/wow_31_balloons.mp3",
+  "score": 0.6666666666666666,
+  "used": "Wow! 31 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow, thirty-one balloons.",
+   "Wow 31 balloons"
+  ],
+  "dur": 1.73
+ },
+ "e|Wow! 32 balloons!": {
+  "text": "Wow! 32 balloons!",
+  "file": "dream/audio/e/wow_32_balloons.mp3",
+  "score": 0.6666666666666666,
+  "used": "Wow! 32 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow, thirty-two balloons.",
+   "Wow, 32 balloons."
+  ],
+  "dur": 1.63
+ },
+ "e|Wow! 33 balloons!": {
+  "text": "Wow! 33 balloons!",
+  "file": "dream/audio/e/wow_33_balloons.mp3",
+  "score": 0.6666666666666666,
+  "used": "Wow! 33 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow, thirty three balloons",
+   "Wow 33 balloons"
+  ],
+  "dur": 1.77
+ },
+ "e|Wow! 34 balloons!": {
+  "text": "Wow! 34 balloons!",
+  "file": "dream/audio/e/wow_34_balloons.mp3",
+  "score": 0.6666666666666666,
+  "used": "Wow! 34 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow, thirty four balloons",
+   "Wow 34 balloons"
+  ],
+  "dur": 1.71
+ },
+ "e|Wow! 35 balloons!": {
+  "text": "Wow! 35 balloons!",
+  "file": "dream/audio/e/wow_35_balloons.mp3",
+  "score": 0.6666666666666666,
+  "used": "Wow! 35 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow thirty five balloons",
+   "Wow 35 balloons"
+  ],
+  "dur": 1.8
+ },
+ "e|Wow! 36 balloons!": {
+  "text": "Wow! 36 balloons!",
+  "file": "dream/audio/e/wow_36_balloons.mp3",
+  "score": 0.6666666666666666,
+  "used": "Wow! 36 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow, thirty-six balloons",
+   "Wow 36 balloons"
+  ],
+  "dur": 1.9
+ },
+ "e|Wow! 37 balloons!": {
+  "text": "Wow! 37 balloons!",
+  "file": "dream/audio/e/wow_37_balloons.mp3",
+  "score": 0.6666666666666666,
+  "used": "Wow! 37 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow thirty-seven balloons",
+   "Wow 37 balloons"
+  ],
+  "dur": 1.98
+ },
+ "e|Wow! 38 balloons!": {
+  "text": "Wow! 38 balloons!",
+  "file": "dream/audio/e/wow_38_balloons.mp3",
+  "score": 0.6666666666666666,
+  "used": "Wow! 38 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow, thirty-eight balloons.",
+   "Wow 38 balloons"
+  ],
+  "dur": 1.73
+ },
+ "e|Wow! 39 balloons!": {
+  "text": "Wow! 39 balloons!",
+  "file": "dream/audio/e/wow_39_balloons.mp3",
+  "score": 0.6666666666666666,
+  "used": "Wow! 39 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow, thirty-nine balloons.",
+   "Wow 39 balloons"
+  ],
+  "dur": 1.8
+ },
+ "e|Wow! 40 balloons!": {
+  "text": "Wow! 40 balloons!",
+  "file": "dream/audio/e/wow_40_balloons.mp3",
+  "score": 0.3333333333333333,
+  "used": "Wow! 40 balloons!",
+  "speed": 0.9,
+  "heard": [
+   "Wow, forty balloons.",
+   "Wow, 40 balloons."
+  ],
+  "dur": 1.54
+ },
+ "e|Dance!": {
+  "text": "Dance!",
+  "file": "dream/audio/e/dance.mp3",
+  "score": 0.0,
+  "used": "Dance!",
+  "speed": 0.9,
+  "heard": [
+   "Dance.",
+   "dance"
+  ],
+  "dur": 0.56
+ },
+ "e|Copy Errol! Dance!": {
+  "text": "Copy Errol! Dance!",
+  "file": "dream/audio/e/copy_errol_dance.mp3",
+  "score": 0.6666666666666666,
+  "used": "Copy Errel! Dance!",
+  "speed": 0.9,
+  "heard": [
+   "Copy Arrow, Dance.",
+   "Copy aryl dance"
+  ],
+  "dur": 1.59
+ },
+ "e|Dance like Errol!": {
+  "text": "Dance like Errol!",
+  "file": "dream/audio/e/dance_like_errol.mp3",
+  "score": 0.0,
+  "used": "Dance like Errel!",
+  "speed": 0.9,
+  "heard": [
+   "Dance like Errol.",
+   "Dance like Errol!"
+  ],
+  "dur": 1.22
+ },
+ "e|Copy Errol! Dance like Errol!": {
+  "text": "Copy Errol! Dance like Errol!",
+  "file": "dream/audio/e/copy_errol_dance_like_errol.mp3",
+  "score": 0.4,
+  "used": "Copy Errel! Dance like Errel!",
+  "speed": 0.9,
+  "heard": [
+   "Copy Errol, dance like Errol.",
+   "Copy aryl dance like aryl"
+  ],
+  "dur": 1.93
+ },
+ "e|Jump and dance!": {
+  "text": "Jump and dance!",
+  "file": "dream/audio/e/jump_and_dance.mp3",
+  "score": 0.0,
+  "used": "Jump and dance!",
+  "speed": 0.9,
+  "heard": [
+   "Jump and dance.",
+   "Jump and dance."
+  ],
+  "dur": 1.13
+ },
+ "e|Copy Errol! Jump and dance!": {
+  "text": "Copy Errol! Jump and dance!",
+  "file": "dream/audio/e/copy_errol_jump_and_dance.mp3",
+  "score": 0.2,
+  "used": "Copy Errel! Jump and dance!",
+  "speed": 0.9,
+  "heard": [
+   "Copy Errol, Jump and Dance.",
+   "Copy aural, jump and dance."
+  ],
+  "dur": 1.94
+ },
+ "e|Spin around!": {
+  "text": "Spin around!",
+  "file": "dream/audio/e/spin_around.mp3",
+  "score": 0.0,
+  "used": "Spin around!",
+  "speed": 0.9,
+  "heard": [
+   "Spin around.",
+   "Spin around"
+  ],
+  "dur": 1.07
+ },
+ "e|Copy Errol! Spin around!": {
+  "text": "Copy Errol! Spin around!",
+  "file": "dream/audio/e/copy_errol_spin_around.mp3",
+  "score": 0.5,
+  "used": "Copy Errel! Spin around!",
+  "speed": 0.9,
+  "heard": [
+   "Copy Arrow, spin around.",
+   "Copy arrow spin around"
+  ],
+  "dur": 1.81
+ },
+ "e|Dance fast!": {
+  "text": "Dance fast!",
+  "file": "dream/audio/e/dance_fast.mp3",
+  "score": 0.0,
+  "used": "Dance fast!",
+  "speed": 0.9,
+  "heard": [
+   "Dance fast.",
+   "Dance fast!"
+  ],
+  "dur": 0.86
+ },
+ "e|Copy Errol! Dance fast!": {
+  "text": "Copy Errol! Dance fast!",
+  "file": "dream/audio/e/copy_errol_dance_fast.mp3",
+  "score": 0.25,
+  "used": "Copy Errel! Dance fast!",
+  "speed": 0.9,
+  "heard": [
+   "Copy Errol, Dance Fast.",
+   "Copy aryl dance fast"
+  ],
+  "dur": 1.9
+ },
+ "e|Dance slow!": {
+  "text": "Dance slow!",
+  "file": "dream/audio/e/dance_slow.mp3",
+  "score": 0.0,
+  "used": "Dance slow!",
+  "speed": 0.9,
+  "heard": [
+   "Dance slow.",
+   "Dance slow."
+  ],
+  "dur": 1.0
+ },
+ "e|Copy Errol! Dance slow!": {
+  "text": "Copy Errol! Dance slow!",
+  "file": "dream/audio/e/copy_errol_dance_slow.mp3",
+  "score": 0.25,
+  "used": "Copy Errel! Dance slow!",
+  "speed": 0.9,
+  "heard": [
+   "Copy Errol, dance slow.",
+   "Copy aryl dance slow"
+  ],
+  "dur": 1.94
+ },
+ "e|Wiggle, wiggle!": {
+  "text": "Wiggle, wiggle!",
+  "file": "dream/audio/e/wiggle_wiggle.mp3",
+  "score": 0.0,
+  "used": "Wiggle, wiggle!",
+  "speed": 0.9,
+  "heard": [
+   "Wiggle, wiggle.",
+   "Wiggle, wiggle."
+  ],
+  "dur": 0.99
+ },
+ "e|Copy Errol! Wiggle, wiggle!": {
+  "text": "Copy Errol! Wiggle, wiggle!",
+  "file": "dream/audio/e/copy_errol_wiggle_wiggle.mp3",
+  "score": 0.5,
+  "used": "Copy Errel! Wiggle, wiggle!",
+  "speed": 0.9,
+  "heard": [
+   "Copy arrow, wiggle wiggle.",
+   "Copy arrow, wiggle wiggle"
+  ],
+  "dur": 1.86
+ },
+ "e|Hands up and dance!": {
+  "text": "Hands up and dance!",
+  "file": "dream/audio/e/hands_up_and_dance.mp3",
+  "score": 0.0,
+  "used": "Hands up and dance!",
+  "speed": 0.9,
+  "heard": [
+   "Hands up and dance.",
+   "hands up and dance"
+  ],
+  "dur": 1.26
+ },
+ "e|Copy Errol! Hands up and dance!": {
+  "text": "Copy Errol! Hands up and dance!",
+  "file": "dream/audio/e/copy_errol_hands_up_and_dance.mp3",
+  "score": 0.0,
+  "used": "Copy Errel! Hands up and dance!",
+  "speed": 0.8,
+  "heard": [
+   "Copy Errol, hands up and dance.",
+   "Copy, Errol. Hands up and dance."
+  ],
+  "dur": 2.58
+ },
+ "e|Freeze! Touch your nose!": {
+  "text": "Freeze! Touch your nose!",
+  "file": "dream/audio/e/freeze_touch_your_nose.mp3",
+  "score": 0.0,
+  "used": "Freeze! Touch your nose!",
+  "speed": 0.9,
+  "heard": [
+   "Freeze, touch your nose.",
+   "Freeze, touch your nose."
+  ],
+  "dur": 1.76
+ },
+ "e|Freeze! Hands on your head!": {
+  "text": "Freeze! Hands on your head!",
+  "file": "dream/audio/e/freeze_hands_on_your_head.mp3",
+  "score": 0.0,
+  "used": "Freeze! Hands on your head!",
+  "speed": 0.9,
+  "heard": [
+   "Freeze, hands on your head.",
+   "Freeze, hands on your head."
+  ],
+  "dur": 1.9
+ },
+ "e|Freeze like a statue!": {
+  "text": "Freeze like a statue!",
+  "file": "dream/audio/e/freeze_like_a_statue.mp3",
+  "score": 0.0,
+  "used": "Freeze like a statue!",
+  "speed": 0.9,
+  "heard": [
+   "Freeze like a statue.",
+   "Freeze like a statue."
+  ],
+  "dur": 1.34
+ },
+ "e|Freeze on one leg!": {
+  "text": "Freeze on one leg!",
+  "file": "dream/audio/e/freeze_on_one_leg.mp3",
+  "score": 0.0,
+  "used": "Freeze on one leg!",
+  "speed": 0.9,
+  "heard": [
+   "Freeze on one leg.",
+   "Freeze on one leg."
+  ],
+  "dur": 1.16
+ },
+ "e|Freeze! Touch your ears!": {
+  "text": "Freeze! Touch your ears!",
+  "file": "dream/audio/e/freeze_touch_your_ears.mp3",
+  "score": 0.0,
+  "used": "Freeze! Touch your ears!",
+  "speed": 0.9,
+  "heard": [
+   "Freeze, touch your ears.",
+   "Freeze, touch your ears."
+  ],
+  "dur": 1.71
+ },
+ "e|Freeze! Show me your hands!": {
+  "text": "Freeze! Show me your hands!",
+  "file": "dream/audio/e/freeze_show_me_your_hands.mp3",
+  "score": 0.0,
+  "used": "Freeze! Show me your hands!",
+  "speed": 0.9,
+  "heard": [
+   "Freeze, show me your hands.",
+   "Freeze, show me your hands."
+  ],
+  "dur": 1.84
+ },
+ "e|Freeze! Close your eyes!": {
+  "text": "Freeze! Close your eyes!",
+  "file": "dream/audio/e/freeze_close_your_eyes.mp3",
+  "score": 0.0,
+  "used": "Freeze! Close your eyes!",
+  "speed": 0.9,
+  "heard": [
+   "Freeze, close your eyes.",
+   "Freeze, close your eyes."
+  ],
+  "dur": 1.67
+ },
+ "e|Freeze! Open your mouth!": {
+  "text": "Freeze! Open your mouth!",
+  "file": "dream/audio/e/freeze_open_your_mouth.mp3",
+  "score": 0.0,
+  "used": "Freeze! Open your mouth!",
+  "speed": 0.9,
+  "heard": [
+   "Freeze. Open your mouth.",
+   "Freeze, open your mouth."
+  ],
+  "dur": 1.77
+ },
+ "e|Freeze! Wiggle your fingers!": {
+  "text": "Freeze! Wiggle your fingers!",
+  "file": "dream/audio/e/freeze_wiggle_your_fingers.mp3",
+  "score": 0.0,
+  "used": "Freeze! Wiggle your fingers!",
+  "speed": 0.9,
+  "heard": [
+   "Freeze. Wiggle your fingers.",
+   "Freeze, wiggle your fingers."
+  ],
+  "dur": 1.9
+ },
+ "e|Freeze! Touch your legs!": {
+  "text": "Freeze! Touch your legs!",
+  "file": "dream/audio/e/freeze_touch_your_legs.mp3",
+  "score": 0.0,
+  "used": "Freeze! Touch your legs!",
+  "speed": 0.9,
+  "heard": [
+   "Freeze, touch your legs.",
+   "Freeze, touch your legs."
+  ],
+  "dur": 1.76
+ },
+ "e|Jump, jump, jump!": {
+  "text": "Jump, jump, jump!",
+  "file": "dream/audio/e/jump_jump_jump_2.mp3",
+  "score": 0.0,
+  "used": "Jump, jump, jump!",
+  "speed": 0.95,
+  "heard": [
+   "Jump, jump, jump.",
+   "Jump, jump, jump."
+  ],
+  "dur": 1.43
+ },
+ "e|Fly like Errol!": {
+  "text": "Fly like Errol!",
+  "file": "dream/audio/e/fly_like_errol.mp3",
+  "score": 0.0,
+  "used": "Fly like Errel!",
+  "speed": 0.9,
+  "heard": [
+   "Fly like Errol.",
+   "Fly like Errol"
+  ],
+  "dur": 1.22
+ },
+ "e|Touch your toes!": {
+  "text": "Touch your toes!",
+  "file": "dream/audio/e/touch_your_toes.mp3",
+  "score": 0.0,
+  "used": "Touch your toes!",
+  "speed": 0.9,
+  "heard": [
+   "Touch your toes.",
+   "Touch your toes."
+  ],
+  "dur": 1.03
+ },
+ "e|Run on the spot!": {
+  "text": "Run on the spot!",
+  "file": "dream/audio/e/run_on_the_spot.mp3",
+  "score": 0.0,
+  "used": "Run on the spot!",
+  "speed": 0.9,
+  "heard": [
+   "Run on the spot.",
+   "Run on the spot."
+  ],
+  "dur": 1.13
+ },
+ "e|Star jumps!": {
+  "text": "Star jumps!",
+  "file": "dream/audio/e/star_jumps.mp3",
+  "score": 0.0,
+  "used": "Star jumps!",
+  "speed": 0.9,
+  "heard": [
+   "Star jumps.",
+   "Star Jumps"
+  ],
+  "dur": 1.13
+ },
+ "e|Level 1! Clap your hands!": {
+  "text": "Level 1! Clap your hands!",
+  "file": "dream/audio/e/level_1_clap_your_hands.mp3",
+  "score": 0.0,
+  "used": "Level 1! Clap your hands!",
+  "speed": 0.9,
+  "heard": [
+   "Level 1. Clap your hands.",
+   "Level 1, Clap Your Hands"
+  ],
+  "dur": 2.03
+ },
+ "e|Level 2! Stamp your feet!": {
+  "text": "Level 2! Stamp your feet!",
+  "file": "dream/audio/e/level_2_stamp_your_feet.mp3",
+  "score": 0.0,
+  "used": "Level 2! Stamp your feet!",
+  "speed": 0.9,
+  "heard": [
+   "Level 2. Stamp your feet.",
+   "Level 2 - Stamp Your Feet"
+  ],
+  "dur": 1.93
+ },
+ "e|Level 3! Jump, jump, jump!": {
+  "text": "Level 3! Jump, jump, jump!",
+  "file": "dream/audio/e/level_3_jump_jump_jump.mp3",
+  "score": 0.0,
+  "used": "Level 3! Jump, jump, jump!",
+  "speed": 0.9,
+  "heard": [
+   "Level 3. Jump jump jump.",
+   "Level 3, jump, jump, jump."
+  ],
+  "dur": 2.35
+ },
+ "e|Level 4! Fly like Errol!": {
+  "text": "Level 4! Fly like Errol!",
+  "file": "dream/audio/e/level_4_fly_like_errol.mp3",
+  "score": 0.2,
+  "used": "Level 4! Fly like Errel!",
+  "speed": 0.9,
+  "heard": [
+   "Level 4. Fly like Arrow.",
+   "Level 4, Fly like Errol"
+  ],
+  "dur": 2.03
+ },
+ "e|Level 5! Touch your toes!": {
+  "text": "Level 5! Touch your toes!",
+  "file": "dream/audio/e/level_5_touch_your_toes.mp3",
+  "score": 0.0,
+  "used": "Level 5! Touch your toes!",
+  "speed": 0.9,
+  "heard": [
+   "Level 5. Touch your toes.",
+   "Level 5, touch your toes."
+  ],
+  "dur": 2.06
+ },
+ "e|Level 6! Spin around!": {
+  "text": "Level 6! Spin around!",
+  "file": "dream/audio/e/level_6_spin_around.mp3",
+  "score": 0.0,
+  "used": "Level 6! Spin around!",
+  "speed": 0.9,
+  "heard": [
+   "Level 6, spin around.",
+   "Level 6, spin around."
+  ],
+  "dur": 1.84
+ },
+ "e|Level 7! Run on the spot!": {
+  "text": "Level 7! Run on the spot!",
+  "file": "dream/audio/e/level_7_run_on_the_spot.mp3",
+  "score": 0.0,
+  "used": "Level 7! Run on the spot!",
+  "speed": 0.9,
+  "heard": [
+   "Level 7. Run on the spot.",
+   "Level 7, Run on the spot"
+  ],
+  "dur": 2.15
+ },
+ "e|Level 8! Star jumps!": {
+  "text": "Level 8! Star jumps!",
+  "file": "dream/audio/e/level_8_star_jumps.mp3",
+  "score": 0.0,
+  "used": "Level 8! Star jumps!",
+  "speed": 0.9,
+  "heard": [
+   "Level 8, Star Jumps.",
+   "Level 8, Star Jumps"
+  ],
+  "dur": 1.8
+ },
+ "m|Hello! My name is Monty!": {
+  "text": "Hello! My name is Monty!",
+  "file": "dream/audio/m/hello_my_name_is_monty.mp3",
+  "score": 0.0,
+  "used": "Hello! My name is Monty!",
+  "speed": 0.9,
+  "heard": [
+   "Hello, my name is Monty.",
+   "Hello, my name is Monty."
+  ],
+  "dur": 1.47
+ },
+ "m|Yes, I have! I've got two legs.": {
+  "text": "Yes, I have! I've got two legs.",
+  "file": "dream/audio/m/yes_i_have_ive_got_two_legs.mp3",
+  "score": 0.0,
+  "used": "Yes, I have! I've got two legs.",
+  "speed": 0.9,
+  "heard": [
+   "Yes, I have. I've got two legs.",
+   "Yes I have I've got two legs."
+  ],
+  "dur": 1.86
+ },
+ "m|Yes, I have! I've got three eyes.": {
+  "text": "Yes, I have! I've got three eyes.",
+  "file": "dream/audio/m/yes_i_have_ive_got_three_eyes.mp3",
+  "score": 0.0,
+  "used": "Yes, I have! I've got three eyes.",
+  "speed": 0.9,
+  "heard": [
+   "Yes I have, I've got three eyes.",
+   "Yes, I have. I've got three eyes."
+  ],
+  "dur": 1.86
+ },
+ "m|No, I haven't! I haven't got a bag.": {
+  "text": "No, I haven't! I haven't got a bag.",
+  "file": "dream/audio/m/no_i_havent_i_havent_got_a_bag.mp3",
+  "score": 0.0,
+  "used": "No, I haven't! I haven't got a bag.",
+  "speed": 0.9,
+  "heard": [
+   "No, I haven't. I haven't got a bag.",
+   "No, I haven't. I haven't got a bag."
+  ],
+  "dur": 2.13
+ },
+ "m|Yes, I have! I've got four arms.": {
+  "text": "Yes, I have! I've got four arms.",
+  "file": "dream/audio/m/yes_i_have_ive_got_four_arms.mp3",
+  "score": 0.0,
+  "used": "Yes, I have! I've got four arms.",
+  "speed": 0.9,
+  "heard": [
+   "Yes, I have. I've got four arms.",
+   "Yes I have I've got four arms."
+  ],
+  "dur": 1.96
+ },
+ "m|No, I haven't! Errol has got wings.": {
+  "text": "No, I haven't! Errol has got wings.",
+  "file": "dream/audio/m/no_i_havent_errol_has_got_wings.mp3",
+  "score": 0.0,
+  "used": "No, I haven't! Errel has got wings.",
+  "speed": 0.9,
+  "heard": [
+   "No I haven't Errol has got wings.",
+   "No, I haven't. Errol has got wings."
+  ],
+  "dur": 2.15
+ },
+ "m|Yes, I have! I've got two ears.": {
+  "text": "Yes, I have! I've got two ears.",
+  "file": "dream/audio/m/yes_i_have_ive_got_two_ears.mp3",
+  "score": 0.0,
+  "used": "Yes, I have! I've got two ears.",
+  "speed": 0.9,
+  "heard": [
+   "Yes, I have. I've got two ears.",
+   "Yes I have I've got two ears"
+  ],
+  "dur": 1.79
+ },
+ "m|Yes, I have! I've got one nose.": {
+  "text": "Yes, I have! I've got one nose.",
+  "file": "dream/audio/m/yes_i_have_ive_got_one_nose.mp3",
+  "score": 0.0,
+  "used": "Yes, I have! I've got one nose.",
+  "speed": 0.9,
+  "heard": [
+   "Yes, I have, I've got one nose.",
+   "Yes, I have. I've got one nose."
+  ],
+  "dur": 1.86
+ },
+ "m|No, I haven't! I haven't got a hat.": {
+  "text": "No, I haven't! I haven't got a hat.",
+  "file": "dream/audio/m/no_i_havent_i_havent_got_a_hat.mp3",
+  "score": 0.0,
+  "used": "No, I haven't! I haven't got a hat.",
+  "speed": 0.9,
+  "heard": [
+   "No, I haven't. I haven't got a hat.",
+   "No, I haven't. I haven't got a hat."
+  ],
+  "dur": 1.98
+ }
+}

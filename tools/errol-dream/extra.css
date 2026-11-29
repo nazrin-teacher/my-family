@@ -1,0 +1,109 @@
+
+/* ================= Dream Adventure (Lessons 7–9) additions ================= */
+.bp{display:block;width:100%;height:100%;object-fit:contain;pointer-events:none;-webkit-user-drag:none}
+.bp.flip{transform:scaleX(-1)}
+.pair{display:flex;align-items:center;justify-content:center;gap:5%;width:100%;height:100%}
+.pair .bp{width:47%}
+.sil .bp{filter:brightness(0);opacity:.85;transition:filter .7s,opacity .7s}
+.sil.show .bp{filter:none;opacity:1}
+.tile .th{position:relative}
+.tile .th .thbox{position:absolute;inset:7%}
+.tile .th .thbox img{width:100%;height:100%;object-fit:contain}
+.tile .th .thbox.sil img{filter:brightness(0);opacity:.85}
+.home-top h1{font-size:38px}
+.home-top a.tbtn{white-space:nowrap}
+/* grid boxes holding pictures: give the single cell a definite size so the picture scales down */
+.mcard .f,.wordpic,.aic,.move .mic,.sayit .big{grid-template:100%/100%}
+.dwc .wordpic{width:600px;height:320px;padding:20px}
+.dwc .word{line-height:1}
+.monty-img{display:block;width:100%;height:100%;object-fit:contain;pointer-events:none;-webkit-user-drag:none}
+#title .lnk{font-family:var(--body);font-size:17px;font-weight:800;text-decoration:none;color:var(--blue-d);background:var(--blue-l);border:3px solid var(--line);padding:6px 12px;border-radius:12px;white-space:nowrap}
+.home-top a.tbtn{text-decoration:none;color:var(--ink)}
+
+/* hello */
+.tiles{grid-auto-rows:1fr}
+.hello2{grid-template-columns:560px 320px 1fr;gap:30px;padding:40px 40px}
+.hello2 .monty-wrap{height:470px;display:block;transition:transform .15s}
+.hello2 .bubble{font-size:50px}
+.hello2 .line-btn{font-size:46px}
+.hello2 .line-btn .spk{width:70px;height:70px}
+.line-btn.m-line{border-color:#3CC7D0;background:#E3FAFB}
+
+/* rapid reaction */
+.rapid{display:flex;flex-direction:column;align-items:center;gap:34px}
+.drum{width:320px;height:320px;border-radius:50%;background:var(--pink);display:grid;place-items:center;box-shadow:0 12px 0 var(--pink-d)}
+.drum svg{width:170px;height:170px;fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.drum.bump{animation:bump .3s}
+.rp-card{display:flex;align-items:center;gap:40px;background:#fff;border:6px solid var(--line);border-radius:44px;padding:16px 56px}
+.rp-card .bp{width:300px;height:300px}
+.rp-w{font-size:120px;font-weight:700}
+.rp-card.pop{animation:pop .45s}
+.rp-ctl{display:flex;gap:18px;align-items:center}
+
+/* point to Lucy / Dan */
+.pointbox{display:flex;align-items:center;gap:80px}
+.kid{display:flex;flex-direction:column;align-items:center}
+.kid img{height:470px;display:block}
+.kname{font-size:50px;font-weight:700;background:#fff;border:4px solid var(--line);border-radius:30px;padding:0 34px;margin-top:-6px}
+.pt-side{display:flex;flex-direction:column;gap:40px;align-items:center;width:680px}
+.pt-q{font-size:58px;font-weight:600;text-align:center;min-height:70px;text-wrap:balance}
+.pt-opts{display:flex;gap:36px}
+.numbtn{width:180px;height:180px;border-radius:44px;background:#fff;border:6px solid var(--line);font-size:120px;font-weight:700;color:var(--blue-d);box-shadow:0 8px 0 var(--line);transition:transform .15s}
+.numbtn:active{transform:scale(.94)}
+.numbtn.right{border-color:var(--green);background:var(--green-l);color:var(--green-d)}
+
+/* what's next */
+.seqrow{display:flex;gap:26px}
+.ob.sq{--s:230px;padding:22px}
+.qbox{display:grid;place-items:center;font-size:150px;font-weight:700;color:var(--pink);border-style:dashed;border-color:var(--pink)}
+.qbox.right{border-style:solid}
+
+/* make a monster */
+.monster{display:flex;align-items:center;gap:80px}
+.mstage{position:relative;width:400px;height:420px;flex:none}
+.mbody{position:absolute;inset:0;width:100%;height:100%}
+.mparts{position:absolute;inset:0}
+.mpart{position:absolute;animation:pop .35s}
+.mside{width:760px;display:flex;flex-direction:column;align-items:center;gap:24px}
+.mtask{font-size:74px;font-weight:700;text-align:center;line-height:1.05}
+.mbtns{display:flex;flex-wrap:wrap;gap:18px;justify-content:center}
+.mbtns .ob{padding:14px}
+.mcount{font-size:96px;font-weight:700;color:var(--pink-d);min-height:100px;line-height:1}
+
+/* memory */
+.memgrid{display:grid;grid-template-columns:repeat(8,170px);gap:22px 18px}
+.mcard.mem{width:170px;height:170px}
+.mcard.mem .f{padding:14px}
+.mcard.mem .b img{width:76%}
+.mcard.mem.done .f{border-color:var(--green);background:var(--green-l)}
+.numcard{font-size:110px;font-weight:700;color:var(--blue-d);line-height:1}
+
+/* ask Monty */
+.askbox{display:flex;align-items:center;gap:60px}
+.askmonty{height:520px;width:520px;flex:none}
+.askside{width:780px;display:flex;flex-direction:column;gap:30px;align-items:center}
+.askq{display:flex;align-items:center;gap:26px;background:#fff;border:5px solid var(--ink);border-radius:44px;padding:14px 36px 14px 18px;font-size:58px;font-weight:600}
+.aic{width:150px;height:150px;flex:none;display:grid;place-items:center}
+.aic img{width:100%;height:100%;object-fit:contain;border-radius:20px}
+.aic svg.obj{width:100%;height:100%}
+.ask-yn{display:flex;gap:34px}
+.ask-yn .no{background:var(--pink);box-shadow:0 8px 0 var(--pink-d)}
+.ask-yn .sel{outline:8px solid var(--yellow);outline-offset:4px}
+.aska{font-size:50px;font-weight:700;color:#0E6E77;background:#E3FAFB;border:5px solid #3CC7D0;border-radius:36px;padding:14px 32px;text-align:center}
+
+/* tower game */
+.tower{position:absolute;inset:0;display:grid;grid-template-columns:330px 1fr 330px;padding:18px 30px}
+.team{display:flex;flex-direction:column;align-items:center;border-radius:40px;padding:14px;border:5px solid transparent;min-height:0}
+.team.now{border-color:var(--errol);background:#FFF4E6}
+.tname{font-size:44px;font-weight:700}
+.stack{flex:1;min-height:0;display:flex;flex-direction:column-reverse;align-items:center;width:100%;overflow:hidden;padding-top:10px}
+.cup{width:140px;height:105px;margin-top:-12px;animation:pop .4s;flex:none}
+.tcount{font-size:64px;font-weight:700}
+.tmid{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;position:relative}
+.tq{font-size:60px;font-weight:600}
+.tcard{width:320px;height:320px;background:#fff;border:6px solid var(--line);border-radius:40px;padding:24px}
+.tturn{font-size:46px;font-weight:700;color:var(--errol)}
+.tbtns{display:flex;gap:16px;flex-wrap:wrap;justify-content:center}
+.tbtns .bigbtn{height:86px;font-size:36px;padding:0 30px}
+.tbtns .bigbtn svg{width:38px;height:38px}
+.tmid .finish{position:static}
