@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="description" content="English Corner: interactive English games for young learners (Ready Steady 2A units) with a speaking step, magic name picker and star rewards."><link rel="icon" href="favicon.svg" type="image/svg+xml"><style>[hidden]{display:none!important}</style><title>English Corner for Teachers</title>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="description" content="English Corner: interactive English games for young learners with a speaking step, magic name picker and star rewards."><link rel="icon" href="favicon.svg" type="image/svg+xml"><style>[hidden]{display:none!important}</style><title>English Corner for Teachers</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@600;700;800&display=swap">
@@ -1505,7 +1505,7 @@ const UNITS=[
  {n:6,t:'Be Healthy',ic:'healthy',col:'green'},
  {n:7,t:'At Home',ic:'home',col:'orange'},
  {n:8,t:'The Seasons!',ic:'seasons',col:'purple'}];
-function unitScreen(){clearTimers();hush();cur=-4;const a=$('#area');a.innerHTML='';setTitle('Ready Steady 2A','purple');$('#board').classList.remove('alt');paintStars();paintBar();
+function unitScreen(){clearTimers();hush();cur=-4;const a=$('#area');a.innerHTML='';setTitle('English Corner','purple');$('#board').classList.remove('alt');paintStars();paintBar();
   ['bPrev','bNext','bAgain','bTip'].forEach(id=>$('#'+id).classList.add('off'));
   const v=h(`<div class="unscreen"><h1>Units</h1><div class="ungrid">${UNITS.map(u=>`<button class="unbtn ${u.ready?'':'soon'}" data-n="${u.n}" style="--c:${COLV[u.col]}">
     <div class="unic">${u.img?`<img src="${IMG[u.img]}" alt="">`:UNIT_IC[u.ic]}</div>
