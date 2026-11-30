@@ -35,7 +35,7 @@ function thumb(t){
   if(t.tower)return `<svg viewBox="0 0 120 120" style="height:84%"><g stroke="${INK}" stroke-width="4" stroke-linejoin="round">${[0,1,2,3].map(k=>`<path d="M30 ${100-k*24} h60 l-6 -22 h-48z" fill="${['#FFD43B','#FF7EB6','#4A90FF','#3FCB6E'][k]}"/>`).join('')}</g></svg>`;
   return `<span style="font-size:90px">${t.e}</span>`}
 function home(area){
-  const v=h(`<div class="home"><div class="home-top"><h1>Errol the Eagle in a Dream Adventure<small>Lessons 7–9 · Body parts & numbers · ${ACTS.length} etkinlik</small></h1><span class="sp"></span>
+  const v=h(`<div class="home"><div class="home-top"><h1>Dream Adventure<small>Lessons 7–9 · Body parts & numbers · ${ACTS.length} etkinlik</small></h1><span class="sp"></span>
     <a class="tbtn" href="./">Lesson 10</a>
     <div class="seg" role="group" aria-label="Breaks"><span>Mola</span><button data-b="1">Açık</button><button data-b="0">Kapalı</button></div><button class="tbtn warn" id="bReset">Sıfırla</button><button class="bigbtn orange" style="height:76px;font-size:34px;padding:0 30px">Start ${ic('right')}</button></div><div class="tiles"></div></div>`);
   const T=v.querySelector('.tiles');T.style.setProperty('--cols',ACTS.length>15?(ACTS.length>18?7:6):5);if(ACTS.length>15)T.style.setProperty('font-size','14px');

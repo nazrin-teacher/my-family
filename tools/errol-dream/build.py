@@ -9,7 +9,8 @@ def cut(s,a,b,new,incl_b=False):
 def rep(s,a,b,n=1):
     assert s.count(a)==n,(a[:80],s.count(a)); return s.replace(a,b)
 s=src
-s=rep(s,'<title>Errol the Eagle · Lesson 10</title>','<title>Errol the Eagle · Dream Adventure</title>')
+s=rep(s,'<title>Lesson 10 · School things & colours</title>','<title>Dream Adventure · Lessons 7–9</title>')
+s=rep(s,"textContent=a?a.en:'Lesson 10';","textContent=a?a.en:'Dream Adventure';")
 s=rep(s,'</style>',rd('extra.css')+'</style>')
 # IMG: keep only what this section uses
 m=re.search(r"const IMG=\{(.*?)\};",s,re.S)
