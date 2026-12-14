@@ -16,26 +16,36 @@ const HABITS=[
 const HB=Object.fromEntries(HABITS.map(x=>[x.id,x]));
 const MOVES=[
  {id:'tall',t:"Let's stand up tall."},{id:'reach',t:"Let's reach up high."},{id:'clap',t:"Let's clap our hands."},
- {id:'turn',t:"Let's turn around."},{id:'star',t:"Let's star jump."},{id:'hop',t:"Now, let's hop."},{id:'stop',t:"Now, let's stop."}];
-const READY="Let's get ready to exercise!",GOOD="Exercise is good for us.",COUNT='One, two, three.';
+ {id:'turn',t:"Let's turn around."},{id:'star',t:"Let's star jump."},{id:'hop',t:"Now, let's hop.",x:'Hop, hop, hop!'},{id:'stop',t:"Now, let's stop.",x:'Stop, stop, stop!'}];
+const READY="Let's get ready to exercise.",GOOD="Exercise is good for us.",COUNT='One, two, three.';
 const FOODS=[{id:'apple',t:'An apple!'},{id:'banana',t:'A banana!'},{id:'carrot',t:'A carrot!'},{id:'broccoli',t:'Broccoli!'},{id:'cucumber',t:'A cucumber!'},{id:'egg',t:'An egg!'}];
 const PRAISE=['Great job!','Well done!'];
+/* Book chunks (Ready Steady, p. 60). Track 23: the commands above + "Exercise! – We exercise! Exercise is good for us."
+   Track 25: "I exercise and sleep well."  Track 26 (Keeping Clean): Mum / Sam.
+   Our own supporting sentences: "I exercise.", "I am healthy.", "My hands are dirty.", "My hands are clean." */
+const WE='We exercise!',COMBO='I exercise and sleep well.';
+const T26={mum1:'Sam, your hands are dirty.',mum2:'Wash your hands, please!',sam:'OK, Mum!',mum3:'Good! Your hands are clean now.'};
+const DIRTY='My hands are dirty.',CLEAN='My hands are clean.';
 /* Optional: an authorised recording of the book song can be added later.
    Put the file in healthy/audio/ and fill in, e.g. SONG.audio='audio/be-healthy-song.mp3',
    SONG.cues=[{t:4.2,move:'tall'},{t:8.0,move:'reach'}, …] (seconds from the start). A "Song" tab then appears in station 7. */
 const SONG={audio:null,cues:[]};
 
 const STATIONS=[
- {id:'s1',name:'Healthy Habits',thumb:'img/hero.webp',pos:'50% 30%',run:st1},
- {id:'s2',name:'Brush Your Teeth',thumb:'img/brush.webp',pos:'50% 30%',run:st2},
- {id:'s3',name:'Wash Your Hands',thumb:'img/hands-dirty.webp',pos:'50% 50%',run:st3},
- {id:'s4',name:'Healthy Food',thumb:'img/food.webp',pos:'62% 60%',run:st4},
- {id:'s5',name:'Sleep Well',thumb:'img/sleep4.webp',pos:'55% 50%',run:st5},
- {id:'s6',name:"Let's Exercise!",thumb:'img/exercise.webp',pos:'50% 35%',run:st6},
- {id:'s7',name:'Listen, Say & Move!',thumb:null,run:st7},
- {id:'s8',name:'Healthy Adventure',thumb:'img/sleep1.webp',pos:'40% 30%',run:st8},
- {id:'s9',name:'Mystery Cards',thumb:null,run:st9},
- {id:'s10',name:'Healthy Hero',thumb:'img/badge.webp',pos:'50% 50%',run:st10}];
+ {id:'meet',name:'Healthy Habits',thumb:'img/hero.webp',pos:'50% 30%',run:st1},
+ {id:'find',name:'Listen and Find',thumb:'img/wash.webp',pos:'45% 40%',run:stFind},
+ {id:'play',name:'Habits Playground',thumb:'img/brush.webp',pos:'50% 30%',run:stPlay},
+ {id:'do',name:'Listen and Do',thumb:'img/exercise.webp',pos:'50% 35%',run:stDo},
+ {id:'clean',name:'Clean or Dirty?',thumb:'img/hands-dirty.webp',pos:'50% 50%',run:stClean},
+ {id:'talk',name:"Let's Talk",thumb:'img/hands-clean.webp',pos:'50% 50%',run:stTalk},
+ {id:'lsm',name:'Listen, Say & Move!',thumb:null,run:st7},
+ {id:'memory',name:'Memory Match',thumb:'img/food.webp',pos:'62% 60%',run:stMemory},
+ {id:'missing',name:"What's Missing?",thumb:'img/sleep4.webp',pos:'55% 50%',run:stMissing},
+ {id:'adv',name:'Healthy Adventure',thumb:'img/sleep1.webp',pos:'40% 30%',run:st8},
+ {id:'cards',name:'Mystery Cards',thumb:null,run:st9},
+ {id:'hero',name:'Healthy Hero',thumb:'img/badge.webp',pos:'50% 50%',run:st10}];
+/* the five habit games of the old stations 2–6 now live inside "Habits Playground" */
+const PLAY=[{id:'brush',name:'Brush Your Teeth',run:st2},{id:'wash',name:'Wash Your Hands',run:st3},{id:'food',name:'Eat Healthy Food',run:st4},{id:'sleep',name:'Sleep Well',run:st5},{id:'exercise',name:"Let's Exercise",run:st6}];
 
 /* ---------------- helpers ---------------- */
 const $=s=>document.querySelector(s);
@@ -69,11 +79,15 @@ const ic=(k,vb='0 0 24 24')=>`<svg viewBox="${vb}" aria-hidden="true">${IC[k]}</
 
 /* ---------------- state ---------------- */
 const KEY='healthy-town:v1';
-function load(){try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&typeof s==='object')return Object.assign(fresh(),s)}catch(e){}return fresh()}
-function fresh(){return {done:{},stars:0,badge:false,sound:true,seated:false,unlockAll:false,s7:{},hero:null}}
+function load(){try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&typeof s==='object')return migrate(Object.assign(fresh(),s,{v:s.v||1}))}catch(e){}return fresh()}
+function fresh(){return {v:2,done:{},stars:0,badge:false,sound:true,seated:false,unlockAll:false,s7:{},play:{},cards:{},talk:{},hero:null}}
+/* version 1 had ten stations s1…s10; keep stars and finished work */
+function migrate(s){if(s.v>=2)return s;const d=s.done||{},n={};const m={s1:'meet',s7:'lsm',s8:'adv',s9:'cards',s10:'hero'};
+  for(const k in m)if(d[k])n[m[k]]=true;s.play=s.play||{};['brush','wash','food','sleep','exercise'].forEach((x,i)=>{if(d['s'+(i+2)])s.play[x]=1});
+  if(Object.keys(s.play).length===5)n.play=true;s.done=n;s.v=2;try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}return s}
 let S=load();
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
-function unlocked(i){return S.unlockAll||i===0||!!S.done[STATIONS[i-1].id]}
+function unlocked(i){return S.unlockAll||i===0||!!S.done[STATIONS[i-1].id]||!!S.done[STATIONS[i].id]}
 
 /* ---------------- sound: one voice at a time ---------------- */
 const VOICE=window.VOICE||{};
@@ -82,20 +96,20 @@ function pickVoice(){try{const vs=speechSynthesis.getVoices();enVoice=vs.find(v=
 try{pickVoice();speechSynthesis.onvoiceschanged=pickVoice}catch(e){}
 function hush(){sayTok++;try{speechSynthesis.cancel()}catch(e){}if(curA){try{curA.onended=curA.onerror=null;curA.pause()}catch(e){}curA=null}duck(false)}
 /* say(text) → Promise that resolves when the line has finished (or at once when sound is off) */
-function say(t){return new Promise(res=>{
+function say(t,who){return new Promise(res=>{
   hush();const my=sayTok;let done=false;const end=()=>{if(done)return;done=true;if(my===sayTok)duck(false);res()};
   if(!S.sound||!t){setTimeout(end,350);return}
   duck(true);
-  const f=VOICE[t];
-  const tts=()=>{try{if(!('speechSynthesis' in window)){setTimeout(end,900);return}const u=new SpeechSynthesisUtterance(t);if(enVoice)u.voice=enVoice;u.lang=enVoice?enVoice.lang:'en-GB';u.rate=.85;u.pitch=1.1;u.onend=end;u.onerror=end;speechSynthesis.speak(u);setTimeout(end,8000)}catch(e){setTimeout(end,900)}};
+  const f=(who==='kid'&&VOICE['k|'+t])||VOICE[t];
+  const tts=()=>{try{if(!('speechSynthesis' in window)){setTimeout(end,900);return}const u=new SpeechSynthesisUtterance(t);if(enVoice)u.voice=enVoice;u.lang=enVoice?enVoice.lang:'en-GB';u.rate=.8;u.pitch=who==='kid'?1.45:1.1;u.onend=end;u.onerror=end;speechSynthesis.speak(u);setTimeout(end,8000)}catch(e){setTimeout(end,900)}};
   if(f){try{const a=new Audio(f);curA=a;a.onended=end;a.onerror=()=>{if(curA===a){curA=null;tts()}};const p=a.play();if(p&&p.catch)p.catch(()=>{if(curA===a){curA=null;tts()}});setTimeout(end,9000);return}catch(e){}}
   tts();
 })}
-async function sayAll(list,gap=250){const r=RUN;for(const t of list){if(!alive(r))return;await say(t);await wait(gap)}}
+async function sayAll(list,gap=250,who){const r=RUN;for(const t of list){if(!alive(r))return;await say(t,who);await wait(gap)}}
 
 let ac=null,master=null,drumBus=null;
 function actx(){if(!ac){try{ac=new (window.AudioContext||window.webkitAudioContext)();master=ac.createGain();master.gain.value=.8;master.connect(ac.destination);drumBus=ac.createGain();drumBus.gain.value=1;drumBus.connect(master)}catch(e){ac=null}}if(ac&&ac.state==='suspended'&&!R.paused)ac.resume();return ac}
-function duck(on){if(!drumBus)return;try{drumBus.gain.setTargetAtTime(on?.3:1,ac.currentTime,.05)}catch(e){}}
+function duck(on){if(!drumBus)return;try{drumBus.gain.setTargetAtTime(on?(R.on?.12:.3):1,ac.currentTime,.04)}catch(e){}}
 function tone(f,d=.15,type='sine',g=.18,t0=0,bus){const a=actx();if(!a||!S.sound)return;const t=a.currentTime+t0;const o=a.createOscillator(),v=a.createGain();o.type=type;o.frequency.setValueAtTime(f,t);v.gain.setValueAtTime(0,t);v.gain.linearRampToValueAtTime(g,t+.01);v.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(v);v.connect(bus||master);o.start(t);o.stop(t+d+.05)}
 const sfx={ding(){tone(784,.15,'sine',.2);tone(1175,.3,'sine',.16,.1)},pop(){tone(520,.08,'triangle',.2)},soft(){tone(330,.18,'sine',.12)},whoosh(){tone(300,.25,'sawtooth',.05);tone(600,.2,'sine',.08,.05)},tada(){[523,659,784,1047].forEach((f,i)=>tone(f,.35,'triangle',.16,i*.09))}};
 function noiseBuf(){const a=ac;const b=a.createBuffer(1,a.sampleRate*.3,a.sampleRate);const d=b.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;return b}
@@ -108,7 +122,7 @@ function drum(kind,t){const a=actx();if(!a||!S.sound)return;
   s.connect(f);f.connect(g);g.connect(drumBus);s.start(t);s.stop(t+.2)}
 
 /* ---------------- stage scaling ---------------- */
-function fit(){const s=Math.min(innerWidth/1600,innerHeight/900);$('#stage').style.transform=`scale(${s})`}
+function fit(){const s=Math.min(innerWidth/1600,innerHeight/900);$("#stage").style.transform=`translate(-50%,-50%) scale(${s})`}
 addEventListener('resize',fit);fit();
 function local(ev,el){const r=el.getBoundingClientRect(),k=r.width/el.offsetWidth;return {x:(ev.clientX-r.left)/k,y:(ev.clientY-r.top)/k}}
 
@@ -129,10 +143,10 @@ function speak(o){return new Promise(res=>{
   const r=RUN;const secs=o.secs||7;let usedHint=false,ready=false;
   const pic=o.img?`<img src="${o.img}" alt="">`:o.kid?kidSVG(o.kid,true):(o.html||'');
   const v=h(`<div class="spov"><div class="spbox"><div class="sppic">${pic}</div><div class="spside">
-    <div class="sphead">${o.own?'Look and say!':'Your turn!'}</div>
+    <div class="sphead">${o.head||(o.own?'Look and say!':'Your turn!')}</div>
     <div class="mic"><span class="wave"></span><span class="wave w2"></span><svg class="ring" viewBox="0 0 236 236"><circle cx="118" cy="118" r="108" stroke="#FFD6E1"/><circle class="rg" cx="118" cy="118" r="108" stroke="#fff" stroke-dasharray="679" stroke-dashoffset="0"/></svg><svg class="mi" viewBox="0 0 24 24">${IC.mic}</svg></div>
     <div class="sptxt ${o.own?'hide':''}">${o.model||''}</div>
-    <div class="sprow"><button class="btn blue sl">${ic(o.own?'bulb':'spk')} ${o.own?'Help':'Listen'}</button><button class="btn sd" disabled>${ic('check')} I said it!</button></div>
+    <div class="sprow"><button class="btn blue sl" ${o.helpAfter?'style="visibility:hidden"':''}>${ic(o.own?'bulb':'spk')} ${o.own?'Help':'Listen'}</button><button class="btn sd" disabled>${ic('check')} I said it!</button></div>
     </div><button class="spx" aria-label="Close">×</button><div class="spnote">${o.own?'No model first: the child tries alone. "Help" plays the sentence.':'Listen, then say it out loud.'} Nothing is recorded.</div></div></div>`);
   $('#stage').append(v);
   const mic=v.querySelector('.mic'),rg=v.querySelector('.rg'),sd=v.querySelector('.sd'),sl=v.querySelector('.sl'),tx=v.querySelector('.sptxt');
@@ -140,9 +154,10 @@ function speak(o){return new Promise(res=>{
   let tStart=0,raf=0;
   const go=()=>{if(!alive(r))return;mic.classList.add('live');tStart=performance.now();ready=true;later(()=>{sd.disabled=false},1200);
     const step=t=>{const p=Math.min(1,(t-tStart)/(secs*1000));rg.style.strokeDashoffset=679*p;if(p<1&&document.body.contains(v))raf=requestAnimationFrame(step);else mic.classList.remove('live')};raf=requestAnimationFrame(step)};
-  (async()=>{if(!o.own&&o.model){await say(o.model);await wait(250)}if(!alive(r))return;await say(o.own?'Look and say!':'Your turn!');go()})();
-  sl.onclick=async()=>{if(o.own){usedHint=true;tx.classList.remove('hide')}await say(o.model);if(ready){tStart=performance.now();mic.classList.add('live');cancelAnimationFrame(raf);const step=t=>{const p=Math.min(1,(t-tStart)/(secs*1000));rg.style.strokeDashoffset=679*p;if(p<1&&document.body.contains(v))raf=requestAnimationFrame(step);else mic.classList.remove('live')};raf=requestAnimationFrame(step)}};
-  sd.onclick=()=>{cancelAnimationFrame(raf);v.remove();hush();burst(pick(PRAISE)).then(()=>res({hint:usedHint}))};
+  (async()=>{if(!o.own&&o.model){await say(o.model,o.who);await wait(250)}if(!alive(r))return;await say(o.cue||(o.own?'Look and say!':'Your turn!'));go();if(o.helpAfter)later(()=>{sl.style.visibility=''},o.helpAfter)})();
+  sl.onclick=async()=>{if(o.own){usedHint=true;tx.classList.remove('hide')}await say(o.model,o.who);if(ready){tStart=performance.now();mic.classList.add('live');cancelAnimationFrame(raf);const step=t=>{const p=Math.min(1,(t-tStart)/(secs*1000));rg.style.strokeDashoffset=679*p;if(p<1&&document.body.contains(v))raf=requestAnimationFrame(step);else mic.classList.remove('live')};raf=requestAnimationFrame(step)}};
+  /* own: after "I said it!" the model is played so the child can check (no judgement is made) */
+  sd.onclick=async()=>{cancelAnimationFrame(raf);sd.disabled=true;sl.disabled=true;if(o.own&&o.model&&!o.noCheck){tx.classList.remove('hide');mic.classList.remove('live');await say(o.model,o.who);await wait(200)}if(!alive(r))return;v.remove();hush();burst(pick(PRAISE)).then(()=>res({hint:usedHint}))};
   v.querySelector('.spx').onclick=()=>{cancelAnimationFrame(raf);v.remove();hush();res({hint:true,skipped:true})};
 })}
 
@@ -173,16 +188,38 @@ function finish(i){const id=STATIONS[i].id;const first=!S.done[id];S.done[id]=tr
   v.querySelector('.again').onclick=()=>openStation(i);v.querySelector('.orange').onclick=map}
 
 /* ---------------- MAP: Healthy Town ---------------- */
-const SPOTS=[[170,640],[470,650],[770,620],[1070,650],[1390,600],[1300,330],[1010,300],[720,330],[430,300],[160,340]];
+/* three rows, snake-like: 1–4 bottom (left→right), 5–8 middle (right→left), 9–12 top (left→right) */
+const SPOTS=[[230,665],[570,665],[910,665],[1250,665],[1370,440],[1030,440],[690,440],[350,440],[230,215],[570,215],[910,215],[1250,215]];
+const ROAD='M230 665 L1250 665 C1490 665 1490 440 1370 440 L350 440 C110 440 110 215 230 215 L1250 215';
+/* simple vector scenery for the empty spaces (drawn once, no images needed) */
+function deco(){
+  const tree=(x,y,k=1,c='#3FB66B')=>`<g transform="translate(${x} ${y}) scale(${k})"><rect x="-7" y="-6" width="14" height="34" rx="5" fill="#9A6332"/><circle cx="0" cy="-30" r="30" fill="${c}"/><circle cx="-20" cy="-14" r="20" fill="${c}"/><circle cx="20" cy="-14" r="20" fill="${c}"/><circle cx="-8" cy="-40" r="12" fill="#fff" opacity=".18"/></g>`;
+  const pine=(x,y,k=1)=>`<g transform="translate(${x} ${y}) scale(${k})"><rect x="-6" y="0" width="12" height="22" rx="4" fill="#8A5A2B"/><path d="M0-70 32-20H18L38 6H-38L-18-20H-32z" fill="#2E9C5B"/></g>`;
+  const house=(x,y,wall,roof,k=1)=>`<g transform="translate(${x} ${y}) scale(${k})"><rect x="-42" y="-50" width="84" height="56" rx="6" fill="${wall}" stroke="rgba(0,0,0,.12)" stroke-width="2"/><path d="M-52-48 0-90 52-48z" fill="${roof}" stroke-linejoin="round" stroke="${roof}" stroke-width="6"/><rect x="-12" y="-26" width="24" height="32" rx="5" fill="#8A5A2B"/><rect x="-34" y="-38" width="16" height="16" rx="3" fill="#BFE8FF"/><rect x="18" y="-38" width="16" height="16" rx="3" fill="#BFE8FF"/></g>`;
+  const flower=(x,y,c)=>`<g transform="translate(${x} ${y})"><path d="M0 0v14" stroke="#2E9C5B" stroke-width="3"/>${[0,72,144,216,288].map(a=>`<circle cx="${(7*Math.cos(a*Math.PI/180)).toFixed(1)}" cy="${(7*Math.sin(a*Math.PI/180)).toFixed(1)}" r="6" fill="${c}"/>`).join('')}<circle r="4.5" fill="#FFC93C"/></g>`;
+  const bed=(x,y)=>[['#F2668B',-26,4],['#fff',-8,-4],['#8B6BE0',10,3],['#F2668B',28,-3]].map(([c,dx,dy])=>flower(x+dx,y+dy,c)).join('');
+  const bush=(x,y)=>`<g transform="translate(${x} ${y})"><ellipse cx="0" cy="0" rx="34" ry="20" fill="#5CC46F"/><ellipse cx="-16" cy="-8" rx="18" ry="14" fill="#6FD07F"/><circle cx="10" cy="-6" r="4" fill="#F2668B"/><circle cx="-6" cy="2" r="4" fill="#fff"/></g>`;
+  const cloud=(x,y,k)=>`<g transform="translate(${x} ${y}) scale(${k})" fill="#fff"><ellipse cx="0" cy="0" rx="46" ry="20"/><circle cx="-18" cy="-12" r="20"/><circle cx="14" cy="-18" r="24"/></g>`;
+  return `<g opacity=".95">${cloud(700,40,1)}${cloud(1080,60,.8)}${cloud(560,82,.6)}
+   <circle cx="1310" cy="52" r="34" fill="#FFD95A"/>
+   ${house(400,170,'#FFF3D6','#F2668B',.95)}${house(740,170,'#E7F7FF','#3E9BE8',.95)}${house(1080,170,'#FFE9F0','#8B6BE0',.95)}
+   ${tree(1545,330,.9)}${pine(1560,560,1)}${tree(1540,770,.85,'#4CBF6A')}
+   ${tree(70,560,.9,'#4CBF6A')}${pine(60,330,.9)}${bed(80,770)}
+   <ellipse cx="1470" cy="268" rx="78" ry="34" fill="#7CC8F2"/><ellipse cx="1450" cy="260" rx="40" ry="12" fill="#fff" opacity=".35"/>
+   <g transform="translate(1440 210)"><rect x="-26" y="-6" width="52" height="8" rx="3" fill="#B7793F"/><rect x="-26" y="-18" width="52" height="7" rx="3" fill="#B7793F"/><rect x="-22" y="2" width="5" height="12" fill="#8A5A2B"/><rect x="17" y="2" width="5" height="12" fill="#8A5A2B"/></g>
+   ${tree(1370,305,.7)}${bed(1520,215)}
+   ${bed(400,725)}${bed(740,725)}${bed(1080,725)}
+   ${bush(520,505)}${bush(860,505)}${bush(1200,505)}
+   ${tree(520,392,.65)}${tree(860,392,.65,'#4CBF6A')}${tree(1200,392,.65)}
+   ${bed(400,275)}${bed(740,275)}${bed(1080,275)}</g>`}
 function map(){const s=screen('Healthy Town','map');
-  s.append(h(`<div class="hill" style="left:-120px;top:230px;width:700px;height:260px"></div>`));s.append(h(`<div class="hill" style="left:900px;top:250px;width:900px;height:240px"></div>`));
-  const d='M'+SPOTS.map(p=>p.join(' ')).join(' L ');
-  s.append(h(`<svg class="road" viewBox="0 0 1600 808"><path d="${d}" fill="none" stroke="#F3E2B8" stroke-width="64" stroke-linecap="round" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="#fff" stroke-width="6" stroke-dasharray="18 22" stroke-linecap="round" stroke-linejoin="round"/></svg>`));
+  const d=ROAD;
+  s.append(h(`<svg class="road" viewBox="0 0 1600 808"><path d="M-20 130 Q300 70 640 118 T1240 104 T1620 120 V140 H-20z" fill="#94D27C"/><path d="${d}" fill="none" stroke="#E8D3A0" stroke-width="72" stroke-linecap="round" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="#F3E2B8" stroke-width="62" stroke-linecap="round" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="#fff" stroke-width="6" stroke-dasharray="18 22" stroke-linecap="round" stroke-linejoin="round"/>${deco()}</svg>`));
   s.append(h(`<div class="maptitle">Healthy Town</div>`));
   s.append(h(`<img class="mapbadge ${S.badge?'':'off'}" src="img/badge.webp" alt="Healthy Hero badge">`));
   const nowI=STATIONS.findIndex(x=>!S.done[x.id]);
   STATIONS.forEach((st,i)=>{const [x,y]=SPOTS[i];const lk=!unlocked(i);
-    const ph=st.thumb?`<span class="ph" style="background-image:url(${st.thumb});background-position:${st.pos||'center'}"></span>`:st.id==='s7'?`<span class="ph" style="background:#E7F7FF;display:grid;place-items:center">${kidSVG('star')}</span>`:`<span class="ph" style="background:radial-gradient(circle at 30% 30%,#9BE38A,#3FB66B);display:grid;place-items:center"><svg viewBox="0 0 24 24" style="width:70px">${IC.heart}</svg></span>`;
+    const ph=st.thumb?`<span class="ph" style="background-image:url(${st.thumb});background-position:${st.pos||'center'}"></span>`:st.id==='lsm'?`<span class="ph" style="background:#E7F7FF;display:grid;place-items:center">${kidSVG('star')}</span>`:`<span class="ph" style="background:radial-gradient(circle at 30% 30%,#9BE38A,#3FB66B);display:grid;place-items:center"><svg viewBox="0 0 24 24" style="width:70px">${IC.heart}</svg></span>`;
     const b=h(`<button class="st ${lk?'locked':''} ${i===nowI&&!lk?'now':''}" style="left:${x}px;top:${y}px" aria-label="${i+1}. ${st.name}">${ph}<span class="num">${i+1}</span>${S.done[st.id]?`<span class="ok">${ic('star')}</span>`:''}${lk?`<span class="lock">${ic('lock')}</span>`:''}<span class="lab">${st.name}</span></button>`);
     b.onclick=()=>{if(lk){b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake');sfx.soft();return}openStation(i)};s.append(b)});
   if(!map.greeted){map.greeted=true;later(()=>say('Welcome to Healthy Town!'),300)}
@@ -284,12 +321,12 @@ async function st3(s,done){const r=RUN;
   await burst('Great job!');if(!alive(r))return;
   await speak({img:'img/wash.webp',model:'I wash my hands.'});if(!alive(r))return;
   await speak({img:'img/hands-clean.webp',model:'My hands are clean.'});if(!alive(r))return;
-  /* role play (Keeping Clean): the grown-up asks, the child answers "OK!" */
+  /* role play (Track 26, Keeping Clean): Mum asks, the child answers as Sam "OK, Mum!" */
   s.innerHTML='';const sc=h(`<div class="scene" style="left:300px;top:30px;width:1000px;height:563px"><img class="full" src="img/hands-dirty.webp" alt="" style="object-fit:contain;background:#BFE6FF"></div>`);s.append(sc);
-  const b=sayBox('Your hands are dirty. Wash your hands, please!','cmd',260,610);s.append(b);
-  await say('Your hands are dirty. Wash your hands, please!');if(!alive(r))return;
-  await speak({img:'img/hands-dirty.webp',model:'OK!'});if(!alive(r))return;
-  s.innerHTML='';await washGame(s,r,false);if(!alive(r))return;
+  const b=sayBox(`${T26.mum1} ${T26.mum2}`,'cmd',220,610);b.onclick=()=>sayAll([T26.mum1,T26.mum2]);s.append(b);
+  await sayAll([T26.mum1,T26.mum2]);if(!alive(r))return;
+  await speak({img:'img/hands-dirty.webp',model:T26.sam,who:'kid',head:'You are Sam!'});if(!alive(r))return;
+  s.innerHTML='';await washGame(s,r,false);if(!alive(r))return;await say(T26.mum3);if(!alive(r))return;
   await speak({img:'img/hands-clean.webp',model:'My hands are clean.',own:true});if(alive(r))done()}
 
 /* ---------------- STATION 4: Healthy Food (drag or tap) ---------------- */
@@ -338,11 +375,12 @@ async function st6(s,done){const r=RUN;const ms=moveScene(s);const head=h(`<div 
   for(let ri=0;ri<3;ri++){const [title,list]=rounds[ri];if(!alive(r))return;
     ms.side.innerHTML='';ms.side.append(head);head.textContent=title;ms.show('ready');await say(title);
     for(const m of list){if(!alive(r))return;ms.side.innerHTML='';ms.side.append(head);
-      if(ri===0){ms.show(m.id);ms.side.append(sayBox(m.t,'cmd',0,0));ms.side.lastChild.style.position='relative';await say(m.t);await doneBtn(ms.side)}
+      if(ri===0){ms.show(m.id);ms.side.append(sayBox(m.t,'cmd',0,0));ms.side.lastChild.style.position='relative';await say(m.t);if(m.x){await wait(150);await say(m.x)}await doneBtn(ms.side)}
       else if(ri===1){ms.show(m.id);await say(m.t);if(!alive(r))return;await speak({kid:m.id,model:m.t});if(!alive(r))return;await say('Now do it!');await doneBtn(ms.side)}
       else{ms.show(m.id);await wait(400);await speak({kid:m.id,model:m.t,own:true});if(!alive(r))return;ms.show(m.id);await say(m.t);await doneBtn(ms.side)}}}
   if(!alive(r))return;ms.show('good');ms.side.innerHTML='';
   await speak({kid:'good',model:'I exercise.'});if(!alive(r))return;
+  await say('Exercise!');if(!alive(r))return;await speak({img:'img/exercise.webp',model:WE,head:'We exercise!'});if(!alive(r))return;
   await speak({img:'img/exercise.webp',model:GOOD});if(alive(r))done()}
 
 /* ---------------- STATION 7: Listen, Say & Move! (no song file needed) ---------------- */
@@ -358,6 +396,8 @@ function runRhythm(seq,bpm,onBar,onEnd){const a=actx();stopRhythm();R.seq=seq;R.
       const delay=Math.max(0,(t-a.currentTime)*1000);const b=seq[bi];const ib=inBar;
       setTimeout(()=>{if(!alive(r)||!R.on)return;onBar(b,bi,ib)},delay);
       beat++;t+=spb}},25)}
+function sayR(t){const go=()=>setTimeout(()=>{if(R.on&&!R.paused)say(t)},90);
+  if(curA&&!curA.paused&&!curA.ended){const a=curA,prev=a.onended;a.onended=e=>{prev&&prev(e);go()}}else go()}
 function pauseRhythm(p){R.paused=p;try{if(ac){p?ac.suspend():ac.resume()}}catch(e){}if(curA){try{p?curA.pause():curA.play()}catch(e){}}document.querySelector('#area .screen')?.classList.toggle('paused',p)}
 function chant(kind){/* original chant built only from the target expressions */
   const B=[];const add=(o)=>B.push(o);
@@ -382,7 +422,7 @@ function rhythmUI(s,seq,bpm,onEnd){
     k.style.animationPlayState='';k.querySelectorAll('*').forEach(e=>e.style.animationPlayState=b.still?'paused':'');
     mic.style.opacity=(b.kind==='echo'||b.kind==='look')?1:.25;mic.classList.toggle('live',b.kind==='echo'||b.kind==='look');
     cue.textContent=b.kind==='echo'?'Your turn!':b.kind==='look'?'Look and say!':b.kind==='do'?'Move!':'Listen!';
-    if(b.line){lastLine=b.line;say(b.line)}else if(b.echo)lastLine=b.echo};
+    if(b.line){lastLine=b.line;sayR(b.line)}else if(b.echo)lastLine=b.echo};
   const pp=ctl.querySelector('.pp');
   pp.onclick=()=>{if(!started){started=true;pp.innerHTML=ic('pause');runRhythm(seq,bpm,onBar,()=>{pp.innerHTML=ic('play');started=false;mic.style.opacity=.25;cue.textContent='';onEnd&&onEnd()});return}
     const p=!R.paused;pauseRhythm(p);pp.innerHTML=ic(p?'play':'pause')};
@@ -402,11 +442,11 @@ async function stA(P,ok){const r=RUN;const list=[{id:'ready',t:READY},...MOVES,{
     const row=h(`<div class="ctl"><button class="btn white pv" ${i===0?'disabled':''}>◀</button><button class="btn pink yt">${ic('mic')} Your turn!</button><button class="btn nx">${ic('next')} Next</button></div>`);ms.side.append(row);
     row.querySelector('.pv').onclick=()=>{i--;show()};row.querySelector('.nx').onclick=()=>{if(i<list.length-1){i++;show()}else ok()};
     row.querySelector('.yt').onclick=async()=>{await speak({kid:m.id,model:m.t});if(!alive(r))return;await say('Now do it!');ms.show(m.id)};
-    await say(m.t)};
+    await say(m.t);if(m.x){await wait(150);await say(m.x)}};
   later(show,200)}
 async function stB(P,ok){const r=RUN;const ms=moveScene(P);ms.kb.style.top='0';ms.side.style.top='0';
   for(const m of MOVES){if(!alive(r))return;ms.side.innerHTML='';ms.show(m.id);await say(m.t);if(!alive(r))return;
-    await speak({kid:m.id,model:m.t});if(!alive(r))return;ms.show(m.id);await say('Now do it!');await doneBtn(ms.side,'Done!')}
+    await speak({kid:m.id,model:m.t});if(!alive(r))return;ms.show(m.id);await say('Now do it!');if(m.x)await say(m.x);await doneBtn(ms.side,'Done!')}
   if(alive(r)){ok();burst('Great job!')}}
 function stC(P,ok){rhythmUI(P,chant('C'),96,ok);const n=h(`<div style="position:absolute;left:740px;top:560px;width:780px;font-size:24px;color:var(--muted);font-weight:700">An original chant (not the book song): listen on beat 1, say it back when the microphone glows, then move. Drums are made in the browser.</div>`);P.append(n)}
 async function stD(P,ok){const r=RUN;const ms=moveScene(P);ms.kb.style.top='0';ms.side.style.top='0';const list=shuffle(MOVES).slice(0,5);
@@ -451,26 +491,190 @@ async function st8(s,done){const r=RUN;
   await new Promise(res=>{const e=h(`<button class="hot" style="position:absolute;left:42px;top:228px;width:264px;height:285px" aria-label="lamp"></button>`);s.append(e);e.onclick=()=>{e.remove();sfx.ding();res()}});if(!alive(r))return;
   img.src='img/sleep4.webp';await say('Good night!');
   await speak({img:'img/sleep4.webp',model:'I sleep well.',own:true});if(!alive(r))return;
-  img.src='img/hero.webp';await speak({img:'img/hero.webp',model:'I am healthy.'});if(alive(r))done()}
+  img.src='img/hero.webp';await speak({img:'img/hero.webp',model:COMBO});if(!alive(r))return;
+  await speak({img:'img/hero.webp',model:'I am healthy.'});if(alive(r))done()}
 
-/* ---------------- STATION 9: Mystery Cards ---------------- */
-function st9(s,done){const r=RUN;
-  const cards=shuffle([...HABITS.map(x=>({img:x.img,t:x.me})),{img:'img/hands-dirty.webp',t:'My hands are dirty.'},{img:'img/hands-clean.webp',t:'My hands are clean.'}]);
-  const g=h(`<div class="cgrid"></div>`);s.append(g);let left=cards.length,busy=false;
-  cards.forEach(c=>{const e=h(`<button class="mcard"><div class="in"><div class="b"><svg viewBox="0 0 24 24">${IC.heart}</svg></div><div class="f"><img src="${c.img}" alt=""></div></div></button>`);
-    e.onclick=async()=>{if(busy||e.classList.contains('open'))return;busy=true;e.classList.add('open');sfx.whoosh();await wait(700);if(!alive(r))return;
-      await speak({img:c.img,model:c.t,own:true});busy=false;e.classList.add('done');if(--left===0&&alive(r))done()};g.append(e)});
-  later(()=>say('Choose a card!'),300)}
+/* ---------------- shared bits for the new stations ---------------- */
+function hub(s,items,doneMap,onPick,title){/* big picture tiles + progress, used by Playground / Mystery Cards / Let's Talk */
+  const n=items.filter(x=>doneMap[x.id]).length;
+  s.append(h(`<div class="hubh"><span>${title}</span><span class="hubp">${items.map(x=>`<i class="${doneMap[x.id]?'on':''}"></i>`).join('')}<b>${n}/${items.length}</b></span></div>`));
+  const g=h(`<div class="hubg" style="grid-template-columns:repeat(${Math.min(items.length,items.length===4?4:5)},1fr)"></div>`);s.append(g);
+  items.forEach(x=>{const b=h(`<button class="hubt ${doneMap[x.id]?'done':''}"><span class="hi">${x.pic}</span><b>${x.name}</b>${doneMap[x.id]?`<span class="hok">${ic('check')}</span>`:''}</button>`);b.onclick=()=>onPick(x);g.append(b)})}
+const habitPic=x=>`<img src="${x.img}" alt="">`;
+function actPic(x){/* the habit picture "comes alive" (gentle zoom + sparkles) */return `<div class="actpic"><img src="${x.img}" alt=""><i></i><i></i><i></i></div>`}
 
-/* ---------------- STATION 10: Healthy Hero Speaking Challenge ---------------- */
+/* ---------------- STATION: Habits Playground (the five habit games) ---------------- */
+function stPlay(s,done,idx){
+  const items=PLAY.map(g=>({id:g.id,name:g.name,pic:habitPic(HB[g.id]),g}));
+  hub(s,items,S.play,x=>{const sub=screen(`${idx+1} · ${x.name}`);x.g.run(sub,()=>{const first=!S.play[x.id];S.play[x.id]=1;if(first){S.stars++;paintStars(true)}save();
+      const all=PLAY.every(q=>S.play[q.id]);burst(pick(PRAISE)).then(()=>{if(all&&!S.done.play){openStation(idx);later(done,300)}else openStation(idx)})},idx)},'Habits Playground');
+  later(()=>say('Choose a game!'),300)}
+
+/* ---------------- STATION: Listen and Find (commands, then "I …" sentences) ---------------- */
+async function stFind(s,done){const r=RUN;
+  const head=h(`<div class="hubh"><span>Listen and find!</span><span class="hubp"></span></div>`);s.append(head);const prog=head.querySelector('.hubp');
+  const row=h(`<div class="findrow"></div>`);s.append(row);
+  const rounds=[...shuffle(HABITS).map(x=>({x,t:x.cmd})),...shuffle(HABITS).map(x=>({x,t:x.me}))];
+  await say('Listen and find!');
+  for(let k=0;k<rounds.length;k++){if(!alive(r))return;const {x,t}=rounds[k];
+    prog.innerHTML=rounds.map((_,j)=>`<i class="${j<k?'on':''}"></i>`).join('');
+    const opts=shuffle([x,...shuffle(HABITS.filter(o=>o!==x)).slice(0,2)]);row.innerHTML='';
+    const rep=h(`<button class="btn blue round" aria-label="Listen again" style="position:absolute;left:40px;top:120px">${ic('spk')}</button>`);rep.onclick=()=>say(t);row.append(rep);
+    await new Promise(res=>{opts.forEach(o=>{const b=h(`<button class="findc">${habitPic(o)}</button>`);
+      b.onclick=async()=>{if(row.classList.contains('locked'))return;if(o===x){row.classList.add('locked');b.classList.add('good');sfx.ding();await wait(500);if(!alive(r))return;await speak({img:x.img,model:t,secs:5});row.classList.remove('locked');res()}
+        else{b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake');sfx.soft();await say('Listen!');await say(t)}};row.append(b)});
+      later(()=>say(t),300)})}
+  if(alive(r))done()}
+
+/* ---------------- STATION: Listen and Do + Be the Teacher (TPR with the habits) ---------------- */
+async function stDo(s,done){const r=RUN;
+  const stage=h(`<div class="dostage"></div>`),side=h(`<div class="doside"></div>`);s.append(stage,side);
+  const head=t=>{side.innerHTML=`<div class="sphead" style="color:var(--purple-d)">${t}</div>`};
+  /* part 1: Mum/teacher gives the command – the child does it and says "I …" (less help as we go) */
+  head('Listen and do!');await say('Listen and do!');
+  const list=shuffle(HABITS);
+  for(let k=0;k<list.length;k++){if(!alive(r))return;const x=list[k];stage.innerHTML=actPic(x);head('Listen and do!');
+    const b=sayBox(x.cmd,'cmd',0,0);b.style.position='relative';side.append(b);await say(x.cmd);if(!alive(r))return;
+    await doneBtn(side,'We did it!');if(!alive(r))return;
+    await speak(k<2?{img:x.img,model:x.me}:{img:x.img,model:x.me,own:true})}
+  /* part 2: Be the teacher – the child gives the command, the picture comes alive, a pupil answers */
+  if(!alive(r))return;head('Be the teacher!');await say('Be the teacher!');
+  for(const x of shuffle(HABITS).slice(0,3)){if(!alive(r))return;stage.innerHTML=`<div class="actpic wait"><img src="${x.img}" alt=""></div>`;
+    await speak({img:x.img,model:x.cmd,own:true,head:'Be the teacher!',cue:'Be the teacher!',noCheck:true});if(!alive(r))return;
+    stage.innerHTML=actPic(x);await say(x.cmd);if(!alive(r))return;await wait(200);await say(x.me,'kid');await wait(600)}
+  if(alive(r))done()}
+
+/* ---------------- STATION: Clean or Dirty? (sort, then wash and talk) ---------------- */
+async function stClean(s,done){const r=RUN;
+  const head=h(`<div class="hubh"><span>Clean or dirty?</span></div>`);s.append(head);
+  const bins={dirty:h(`<button class="bin dirty" aria-label="dirty"><img src="img/hands-dirty.webp" alt=""><b>dirty</b></button>`),clean:h(`<button class="bin clean" aria-label="clean"><img src="img/hands-clean.webp" alt=""><b>clean</b></button>`)};
+  s.append(bins.dirty,bins.clean);
+  const cards=shuffle([['dirty','img/hands-dirty-l.webp'],['dirty','img/hands-dirty-r.webp'],['dirty','img/hands-dirty.webp'],['clean','img/hands-clean-l.webp'],['clean','img/hands-clean-r.webp'],['clean','img/hands-clean.webp']]);
+  const tray=h(`<div class="tray"></div>`);s.append(tray);let sel=null,left=cards.length;
+  await say('Clean or dirty?');
+  await new Promise(res=>{
+    const drop=(e,kind)=>{if(e.dataset.k===kind){e.remove();sfx.ding();say(kind==='dirty'?DIRTY:CLEAN);bins[kind].classList.add('bump');setTimeout(()=>bins[kind].classList.remove('bump'),500);sel=null;if(--left===0)later(res,1600)}
+      else{e.classList.remove('shake','sel');void e.offsetWidth;e.classList.add('shake');sfx.soft();sel=null}};
+    cards.forEach(([k,src])=>{const e=h(`<div class="hcard" role="button" data-k="${k}"><img src="${src}" alt=""></div>`);tray.append(e);
+      let st=null;
+      e.addEventListener('pointerdown',ev=>{ev.preventDefault();const L=local(ev,s),b=e.getBoundingClientRect(),sb=s.getBoundingClientRect(),kk=sb.width/s.offsetWidth;st={x:L.x,y:L.y,moved:false};try{e.setPointerCapture(ev.pointerId)}catch(_){}});
+      e.addEventListener('pointermove',ev=>{if(!st)return;const L=local(ev,s);const dx=L.x-st.x,dy=L.y-st.y;if(Math.hypot(dx,dy)>12)st.moved=true;if(st.moved){e.style.transform=`translate(${dx}px,${dy}px)`;e.style.zIndex=9}});
+      e.addEventListener('pointerup',ev=>{if(!st)return;const s0=st;st=null;e.style.transform='';e.style.zIndex='';
+        if(!s0.moved){tray.querySelectorAll('.hcard').forEach(c=>c.classList.remove('sel'));e.classList.add('sel');sel=e;say(e.dataset.k==='dirty'?'Clean or dirty?':'Clean or dirty?');return}
+        const L=local(ev,s);const hit=Object.entries(bins).find(([k,b])=>{const x=b.offsetLeft,y=b.offsetTop;return L.x>x&&L.x<x+b.offsetWidth&&L.y>y&&L.y<y+b.offsetHeight});if(hit)drop(e,hit[0])});
+      e.addEventListener('pointercancel',()=>{st=null;e.style.transform=''})});
+    Object.entries(bins).forEach(([k,b])=>b.onclick=()=>{if(sel)drop(sel,k);else say(k==='dirty'?DIRTY:CLEAN)})});
+  if(!alive(r))return;
+  /* two short scenes: after playing in the park, before eating */
+  for(const scene of ['img/exercise.webp','img/food.webp']){if(!alive(r))return;s.innerHTML='';
+    const sc=h(`<div class="scene" style="left:60px;top:40px;width:640px;height:360px"><img class="full" src="${scene}" alt=""></div>`);s.append(sc);
+    const hb=h(`<div class="hands" style="left:760px;top:40px;width:560px;height:560px"><img class="dirty" src="img/hands-dirty.webp" alt=""></div>`);s.append(hb);await wait(500);
+    await speak({img:'img/hands-dirty.webp',model:DIRTY,own:true});if(!alive(r))return;
+    await say(T26.mum2);if(!alive(r))return;s.innerHTML='';
+    await washGame(s,r,false);if(!alive(r))return;
+    await speak({img:'img/wash.webp',model:'I wash my hands.',own:true});if(!alive(r))return;
+    await speak({img:'img/hands-clean.webp',model:CLEAN,own:true})}
+  if(alive(r))done()}
+
+/* ---------------- STATION: Let's Talk (Track 23 and Track 26 as role-plays) ----------------
+   level 1: model + repeat · level 2: picture cue, no model (Help) · level 3: roles change, the child leads. Nothing moves on by itself. */
+function stTalk(s,done,idx){
+  const items=[{id:'t23',name:'Commands',pic:`<div class="talkpic">${HABITS.slice(0,4).map(habitPic).join('')}</div>`,run:talk23},{id:'t26',name:'Keeping Clean',pic:habitPic({img:'img/hands-dirty.webp'}),run:talk26}];
+  hub(s,items,S.talk,x=>{const sub=screen(`${idx+1} · ${x.name}`);x.run(sub,()=>{S.talk[x.id]=1;save();const all=items.every(q=>S.talk[q.id]);burst(pick(PRAISE)).then(()=>{if(all&&!S.done.talk){openStation(idx);later(done,300)}else openStation(idx)})})},"Let's Talk");
+  later(()=>say("Let's talk!"),300)}
+function bubbleRow(s){const box=h(`<div class="dlg"></div>`);s.append(box);return {box,add(who,text,side,pic){const b=h(`<div class="bub2 ${side}">${pic?`<span class="bp">${pic}</span>`:''}<span class="bn">${who}</span><span class="bt">${text}</span></div>`);box.append(b);b.scrollIntoView({block:'end'});while(box.children.length>4)box.firstChild.remove();return b}}}
+async function talk23(s,ok){const r=RUN;const D=bubbleRow(s);
+  const lines=[...HABITS.slice(0,4).map(x=>({cmd:x.cmd,re:x.me,x})),{cmd:'Exercise!',re:WE,x:HB.exercise}];
+  for(let lvl=1;lvl<=3;lvl++){if(!alive(r))return;D.box.innerHTML='';
+    if(lvl===3){await say('Now you are the teacher!')}
+    for(const l of lines){if(!alive(r))return;
+      if(lvl<3){D.add('Teacher',l.cmd,'l');await say(l.cmd);if(!alive(r))return;
+        await speak(lvl===1?{img:l.x.img,model:l.re}:{img:l.x.img,model:l.re,own:true,head:'Your turn!',cue:'Your turn!'});if(!alive(r))return;D.add('You',l.re,'r')}
+      else{await speak({img:l.x.img,model:l.cmd,own:true,head:'Now you are the teacher!',cue:'Your turn!',helpAfter:4000,noCheck:true});if(!alive(r))return;
+        D.add('You',l.cmd,'l');D.add('Pupil',l.re,'r');await say(l.re,'kid');await wait(300)}}
+    if(lvl<3){D.add('Teacher',GOOD,'l');await say(GOOD)}else{await speak({img:'img/exercise.webp',model:GOOD,own:true,head:'Now you are the teacher!',cue:'Your turn!',helpAfter:4000,noCheck:true})}}
+  if(alive(r))ok()}
+async function talk26(s,ok){const r=RUN;const D=bubbleRow(s);const mumPic='<img src="img/hands-dirty.webp" alt="">';
+  for(let lvl=1;lvl<=3;lvl++){if(!alive(r))return;D.box.innerHTML='';
+    if(lvl<3){D.add('Mum',`${T26.mum1} ${T26.mum2}`,'l');await sayAll([T26.mum1,T26.mum2]);if(!alive(r))return;
+      await speak(lvl===1?{img:'img/hands-dirty.webp',model:T26.sam,who:'kid',head:'You are Sam!'}:{img:'img/hands-dirty.webp',model:T26.sam,who:'kid',own:true,head:'You are Sam!',cue:'Your turn!'});if(!alive(r))return;
+      D.add('Sam',T26.sam,'r');sfx.whoosh();await wait(400);
+      if(lvl===1){const t=s.querySelector('.dlg');t.style.visibility='hidden';await washGame(s,r,false);if(!alive(r))return;s.querySelectorAll('.hands').forEach(e=>e.remove());t.style.visibility=''}
+      D.add('Mum',T26.mum3,'l');await say(T26.mum3);await wait(300)}
+    else{await say('Now you are Mum!');if(!alive(r))return;
+      await speak({img:'img/hands-dirty.webp',model:`${T26.mum1} ${T26.mum2}`,own:true,head:'Now you are Mum!',cue:'Your turn!',helpAfter:4000,noCheck:true});if(!alive(r))return;
+      D.add('You',`${T26.mum1} ${T26.mum2}`,'l');D.add('Sam',T26.sam,'r');await say(T26.sam,'kid');if(!alive(r))return;
+      await speak({img:'img/hands-clean.webp',model:T26.mum3,own:true,head:'Now you are Mum!',cue:'Your turn!',helpAfter:4000,noCheck:true});if(!alive(r))return;D.add('You',T26.mum3,'l')}}
+  if(alive(r))ok()}
+
+/* ---------------- STATION: Memory Match (6 or 10 cards) ---------------- */
+function stMemory(s,done){
+  const pickLvl=h(`<div class="lvl"><div class="sphead" style="color:var(--purple-d)">Find a pair!</div><div class="sprow"><button class="btn blue e">6 cards</button><button class="btn purple d">10 cards</button></div></div>`);s.append(pickLvl);
+  say('Find a pair!');pickLvl.querySelector('.e').onclick=()=>play(3);pickLvl.querySelector('.d').onclick=()=>play(5);
+  function play(n){const r=RUN;pickLvl.remove();const set=shuffle(HABITS).slice(0,n);const deck=shuffle([...set,...set]);
+    const g=h(`<div class="cgrid" style="grid-template-columns:repeat(${n===3?3:5},${n===3?300:250}px)"></div>`);s.append(g);
+    const tip=h(`<div class="memtip"><span class="mic" style="width:110px;height:110px"><span class="wave"></span><svg class="mi" viewBox="0 0 24 24">${IC.mic}</svg></span><b>Say it!</b></div>`);s.append(tip);
+    let open=[],busy=false,pairs=0;
+    deck.forEach(x=>{const e=h(`<button class="mcard" style="width:${n===3?300:250}px;height:${n===3?230:190}px"><div class="in"><div class="b"><svg viewBox="0 0 24 24">${IC.heart}</svg></div><div class="f"><img src="${x.img}" alt=""></div></div></button>`);e.dataset.id=x.id;
+      e.onclick=async()=>{if(busy||e.classList.contains('open'))return;e.classList.add('open');sfx.whoosh();open.push(e);
+        /* a quick chance to say it – no waiting, no judgement */
+        const m=tip.querySelector('.mic');m.classList.add('live');tip.classList.add('on');later(()=>{m.classList.remove('live');tip.classList.remove('on')},2200);
+        if(open.length<2)return;busy=true;const [a,b]=open;open=[];
+        if(a.dataset.id===b.dataset.id){await wait(700);if(!alive(r))return;a.classList.add('done');b.classList.add('done');sfx.ding();
+          await speak({img:HB[a.dataset.id].img,model:HB[a.dataset.id].me,own:true});if(!alive(r))return;busy=false;if(++pairs===n)done()}
+        else{await wait(1300);if(!alive(r))return;a.classList.remove('open');b.classList.remove('open');busy=false}};g.append(e)})}}
+
+/* ---------------- STATION: What's Missing? (3 pictures, then 5) ---------------- */
+async function stMissing(s,done){const r=RUN;
+  const head=h(`<div class="hubh"><span>What's missing?</span><span class="hubp"></span></div>`);s.append(head);
+  const row=h(`<div class="misrow"></div>`);s.append(row);const bar=h(`<div class="meter" style="left:400px;top:640px;width:800px"><i></i></div>`);s.append(bar);
+  const rounds=[3,3,5,5];
+  for(let k=0;k<rounds.length;k++){if(!alive(r))return;head.querySelector('.hubp').innerHTML=rounds.map((_,j)=>`<i class="${j<k?'on':''}"></i>`).join('');
+    const set=shuffle(HABITS).slice(0,rounds[k]);const miss=pick(set);row.innerHTML='';
+    const cards=set.map(x=>{const e=h(`<div class="mis" style="width:${rounds[k]===3?380:270}px;height:${rounds[k]===3?290:210}px"><img src="${x.img}" alt=""><span class="cov"><svg viewBox="0 0 24 24">${IC.heart}</svg></span></div>`);row.append(e);return {x,e}});
+    await say('Look!');if(!alive(r))return;
+    const secs=rounds[k]===3?5:7;bar.firstChild.style.transition='none';bar.firstChild.style.width='100%';void bar.offsetWidth;bar.firstChild.style.transition=`width ${secs}s linear`;bar.firstChild.style.width='0';
+    await wait(secs*1000);if(!alive(r))return;
+    cards.forEach(c=>c.e.classList.add('hid'));sfx.whoosh();await wait(900);
+    cards.forEach(c=>{if(c.x===miss){c.e.classList.add('q');c.e.querySelector('img').style.visibility='hidden'}c.e.classList.remove('hid')});
+    await wait(500);await say("What's missing?");if(!alive(r))return;
+    await speak({html:`<div class="qbig">?</div>`,model:miss.me,own:true,head:"What's missing?",cue:"What's missing?"});if(!alive(r))return;
+    const m=cards.find(c=>c.x===miss);m.e.classList.remove('q');m.e.querySelector('img').style.visibility='';m.e.classList.add('found');sfx.ding();await wait(1200)}
+  if(alive(r))done()}
+
+/* ---------------- STATION: Mystery Cards (four kinds of cards; the child tries first, then can check) ---------------- */
+function st9(s,done,idx){
+  const cats=[
+    {id:'habits',name:'Healthy habits',pic:habitPic(HB.brush),cards:()=>HABITS.map(x=>({img:x.img,t:x.me}))},
+    {id:'commands',name:'Commands',pic:habitPic(HB.wash),cards:()=>HABITS.map(x=>({img:x.img,t:x.cmd,head:'Be the teacher!'}))},
+    {id:'clean',name:'Clean and dirty',pic:habitPic({img:'img/hands-clean.webp'}),cards:()=>[{img:'img/hands-dirty.webp',t:DIRTY},{img:'img/hands-clean.webp',t:CLEAN},{img:'img/hands-dirty-l.webp',t:DIRTY},{img:'img/hands-clean-r.webp',t:CLEAN},{img:'img/wash.webp',t:'I wash my hands.'}]},
+    {id:'moves',name:'Exercise moves',pic:`<span style="display:grid;place-items:center;height:100%;background:#E7F7FF">${kidSVG('star')}</span>`,cards:()=>shuffle(MOVES).slice(0,6).map(m=>({kid:m.id,t:m.t,head:'Be the teacher!'}))}];
+  hub(s,cats,S.cards,c=>{const sub=screen(`${idx+1} · ${c.name}`);deal(sub,c)},'Mystery Cards');later(()=>say('Choose a card!'),300);
+  function deal(s2,c){const r=RUN;const cards=shuffle(c.cards());const g=h(`<div class="cgrid" style="grid-template-columns:repeat(${cards.length>4?3:4},300px)"></div>`);s2.append(g);let left=cards.length,busy=false;
+    cards.forEach(x=>{const front=x.kid?`<span style="display:grid;place-items:center;height:100%;background:#E7F7FF">${kidSVG(x.kid)}</span>`:`<img src="${x.img}" alt="">`;
+      const e=h(`<button class="mcard"><div class="in"><div class="b"><svg viewBox="0 0 24 24">${IC.heart}</svg></div><div class="f">${front}</div></div></button>`);
+      e.onclick=async()=>{if(busy||e.classList.contains('open'))return;busy=true;e.classList.add('open');sfx.whoosh();await wait(700);if(!alive(r))return;
+        await speak(x.kid?{kid:x.kid,model:x.t,own:true,head:x.head}:{img:x.img,model:x.t,own:true,head:x.head});busy=false;e.classList.add('done');
+        if(--left===0&&alive(r)){const first=!S.cards[c.id];S.cards[c.id]=1;if(first){S.stars++;paintStars(true)}save();burst(pick(PRAISE)).then(()=>{if(!S.done.cards){openStation(idx);later(done,300)}else openStation(idx)})}};g.append(e)});
+    later(()=>say('Choose a card!'),300)}}
+
+/* ---------------- STATION: Healthy Hero (final speaking challenge, self-reported) ---------------- */
 async function st10(s,done){const r=RUN;const res=[];
   s.append(h(`<img src="img/hero.webp" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.35">`));
   await wait(300);await say('Look and say!');
-  for(const x of shuffle(HABITS)){if(!alive(r))return;const o=await speak({img:x.img,model:x.me,own:true,secs:8});res.push({img:x.img,hint:o.hint})}
+  const tasks=[
+    ...shuffle(HABITS).map(x=>({img:x.img,o:{img:x.img,model:x.me,own:true,secs:8}})),
+    ...shuffle(HABITS).slice(0,2).map(x=>({img:x.img,o:{img:x.img,model:x.cmd,own:true,secs:8,head:'Be the teacher!'}})),
+    {img:'img/hands-dirty.webp',o:{img:'img/hands-dirty.webp',model:DIRTY,own:true,secs:8}},
+    {img:'img/hands-clean.webp',o:{img:'img/hands-clean.webp',model:CLEAN,own:true,secs:8}},
+    {img:'img/hands-dirty.webp',pre:[T26.mum1,T26.mum2],o:{img:'img/hands-dirty.webp',model:T26.sam,who:'kid',own:true,secs:8,head:'You are Sam!',cue:'Your turn!'}},
+    ...shuffle(MOVES).slice(0,2).map(m=>({kid:m.id,o:{kid:m.id,model:m.t,own:true,secs:8,head:'Be the teacher!'}}))];
+  for(const t of tasks){if(!alive(r))return;if(t.pre){await sayAll(t.pre);if(!alive(r))return}const o=await speak(t.o);res.push({img:t.img,kid:t.kid,hint:o.hint})}
   if(!alive(r))return;S.badge=true;S.hero=res.map(x=>x.hint?1:0);save();
-  const e=h(`<div class="heroend"><div style="display:flex;flex-direction:column;align-items:center;gap:14px"><img class="bd" src="img/badge.webp" alt="Healthy Hero badge"><div class="ht">Healthy Hero!</div>
-    <div class="sum">${res.map(x=>`<div><img src="${x.img}" alt=""><span>${x.hint?'with help':'on my own'}</span></div>`).join('')}</div>
-    <button class="btn orange" style="margin-top:14px">${ic('next')} OK</button></div></div>`);
+  const e=h(`<div class="heroend"><div style="display:flex;flex-direction:column;align-items:center;gap:12px"><img class="bd" src="img/badge.webp" alt="Healthy Hero badge"><div class="ht">Healthy Hero!</div>
+    <div class="sum">${res.map(x=>`<div>${x.kid?`<span style="display:grid;place-items:center;height:100%;background:#E7F7FF">${kidSVG(x.kid)}</span>`:`<img src="${x.img}" alt="">`}<em class="lb">${x.hint?'with help':'on my own'}</em></div>`).join('')}</div>
+    <div style="font-size:20px;font-weight:700;color:var(--muted)">"on my own" = the child did not press Help. The site cannot hear or check speech.</div>
+    <button class="btn orange" style="margin-top:8px">${ic('next')} OK</button></div></div>`);
   s.append(e);sfx.tada();burst('You are a Healthy Hero!');e.querySelector('.btn').onclick=()=>{e.remove();done()}}
 
 /* ---------------- grown-ups ---------------- */
