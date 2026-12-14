@@ -1,11 +1,13 @@
 # English Corner for Teachers
 
 Interactive English games for young learners (ages 5–6), organised by the units of *Ready Steady 2A*.
-The first screen shows the units; **Unit 2 – I Love My Family!**, **Unit 3 – Farm Animals**, **Unit 4 – The Restaurant** and **Unit 5 – My Hobbies!** are ready, the others are coming soon.
+The first screen shows the units; **Unit 2 – I Love My Family!**, **Unit 3 – Farm Animals**, **Unit 4 – The Restaurant**, **Unit 5 – My Hobbies!** and **Unit 6 – Be Healthy!** are ready, the others are coming soon.
 
 **Unit 4** opens *Momo's Little Restaurant* (folder [`restaurant/`](restaurant/)): twelve speaking missions with Chef Momo – food words, "What do you want? I want …, please.", "Here you are. / Thank you!", ten–twelve, sweet / delicious / tasty, table manners, the Little Red Hen and a Little Chef certificate.
 
 **Unit 5** (inside `index.html`, pictures in `assets/u5/`, voices in `assets/audio/u5/`): eight class games for hobbies, "Do you like …? Yes, I do. / No, I don't.", thirteen–fifteen and circle / square / rectangle – Look & Listen, Listen & Touch, Act it out!, Mystery Door, Class Survey, We Share!, Shapes & Numbers, Spin & Act!.
+
+**Unit 6** opens *Healthy Town* (folder [`healthy/`](healthy/)): ten stations on a map – the five healthy habits ("I brush my teeth." …), brushing, hand-washing, a healthy plate, bedtime, movement (TPR), *Listen, Say & Move!* (an original chant with browser-made drums instead of the book song), a story, mystery cards and the Healthy Hero speaking challenge. Every station ends with the child saying the sentence without a model. No microphone, nothing recorded; progress in localStorage.
 
 **Unit 3** opens *The Enchanted Farm* (folder [`farm/`](farm/), link: https://nazrin-teacher.github.io/my-family/farm/): fourteen speaking missions with Pip the chick (from Meet the Animals to the Farm Festival). In Classroom mode Pip calls one child at a time by name, using the class list from this site's Settings → Names; the microphone button appears only in Home mode.
 
