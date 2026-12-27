@@ -89,7 +89,7 @@ function hotspot(chE, id) {
 }
 
 /* ---------------- stage scaling ---------------- */
-function fit() { const s = Math.min(innerWidth / 1600, innerHeight / 900); $('#stage').style.transform = `translate(-50%,-50%) scale(${s})`; }
+function fit() { const bh = $('#bar').offsetHeight; document.documentElement.style.setProperty('--barh', bh + 'px'); const s = Math.min(innerWidth / 1600, (innerHeight - bh) / 900); $('#stage').style.transform = `translate(-50%,-50%) scale(${s})`; }
 addEventListener('resize', fit);
 
 /* ---------------- effects (original, made in the browser) ---------------- */
@@ -185,7 +185,7 @@ function teardown() {
   RUN++; stopAudio(); TIMERS.forEach(clearTimeout); TIMERS = [];
   capShow(null); $('#area').innerHTML = ''; $('#area').className = '';
   ['.panel', '.fail', '.pause'].forEach(s => document.querySelectorAll(s).forEach(e => { if (!e.classList.contains('keep')) e.remove(); }));
-  const n = $('#bNext'); n.className = 'big'; n.onclick = null; n.style.opacity = '';
+  const n = $('#bNext'); n.className = 'big'; n.onclick = null; n.style.opacity = ''; $('#bNext2').classList.remove('ready');
   $('#curtain').classList.remove('shut');
 }
 async function curtain() {
@@ -230,7 +230,7 @@ function runRound() {
       star(id + '|' + JSON.stringify(items[i]) + '|' + (key || ''));
       if (!quiet) await praise(ctx);
       if (r !== RUN) return;
-      next.style.opacity = 1; next.classList.add('ready');
+      next.style.opacity = 1; next.classList.add('ready'); $('#bNext2').classList.add('ready');
       if (i === items.length - 1) next.innerHTML = svg('check');
     }
   };
@@ -381,7 +381,7 @@ function panel() {
    <h4>Jump to a role</h4><div class="seg jr"></div>
    <h4>Jump to a show line</h4><div class="cuelist"></div>
    <h4>About the voices</h4><p class="note">All voice clips are synthetic (Kokoro TTS, US English) and are not yet reviewed by a proficient speaker.</p></div>`);
-  $('#stage').append(p);
+  document.body.append(p);
   p.querySelector('.x').onclick = closePanels;
   const paint = () => {
     p.querySelectorAll('.seg[data-k]').forEach(sg => sg.querySelectorAll('button').forEach(b => b.classList.toggle('on', String(S[sg.dataset.k]) === b.dataset.v)));
@@ -411,7 +411,7 @@ function tips() {
   const p = h(`<div class="panel tt keep" role="dialog" aria-label="Teacher tips"><button class="x" aria-label="Close">${svg('x')}</button><h3>Teacher tips${g ? ': ' + g.title : ''}</h3>
     <dl class="tips"><dt>Say to the class</dt><dd>${t.prompt}</dd><dt>Gesture</dt><dd>${t.gesture === 'role' && r ? r.g : t.gesture}</dd><dt>Prop</dt><dd>${t.prop === 'role' && r ? (r.prop || '—') : t.prop}</dd><dt>Non-speaking turn that counts</dt><dd>${t.nonverbal}</dd></dl>
     ${r ? `<h4>Current role: ${r.name}</h4><p class="note">Gesture: ${r.g}</p>` : ''}</div>`);
-  $('#stage').append(p); p.querySelector('.x').onclick = closePanels;
+  document.body.append(p); p.querySelector('.x').onclick = closePanels;
 }
 function seatChip() {
   let c = document.querySelector('.seatchip');
@@ -429,6 +429,8 @@ function boot() {
   [['#bHome', 'home'], ['#bPrev', 'prev'], ['#bReplay', 'replay'], ['#bStop', 'stop'], ['#bFull', 'full'], ['#bTips', 'tips'], ['#bPanel', 'gear']].forEach(([s, n]) => $(s).innerHTML = svg(n));
   $('#bHome').onclick = home;
   $('#bPrev').onclick = goPrev;
+  $('#bNext2').innerHTML = svg('next'); $('#bNext2').onclick = () => { const n = $('#bNext'); if (n.onclick) n.onclick(); };
+  $('#rotate').innerHTML = svg('replay').replace('<svg', '<svg style="width:34px;height:34px;fill:none;stroke:#1D1838;stroke-width:2.4"') + ' Turn the tablet or phone sideways';
   $('#bReplay').onclick = () => { if (CUR && CUR.ctx && CUR.ctx.replay) CUR.ctx.replay(); else if (A.last) play(A.last.base, A.last.o); };
   $('#bStop').onclick = stopAudio;
   $('#bPace').onclick = () => { S.pace = S.pace === 'L' ? 'N' : 'L'; save(); paintBar(); };

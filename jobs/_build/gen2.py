@@ -8,7 +8,9 @@ V={'f':'af_bella','m':'am_michael','t':'af_sarah','s':'am_puck','all':'af_kore',
 FIX={'lˈɔɪɚ':'lˈɔːjɚ'}
 TAKE={'L':(0.58,0.30,0.75),'N':(0.70,0.12,0.35)}  # speed, comma pause, sentence pause (s)
 def twice(w,v,sp):
-    k=vox.K();a,sr=k.create(w+' '+w,voice=v,speed=sp,lang='en-us',sentence_pause=0.8)
+    k=vox.K();ph=k.tokenizer.phonemize(w+' '+w,'en-us')
+    for x,y in FIX.items():ph=ph.replace(x,y)
+    a,sr=k.create(ph,voice=v,speed=sp,lang='en-us',is_phonemes=True,sentence_pause=0.8)
     a=np.asarray(a,np.float32);env=np.convolve(np.abs(a),np.ones(480)/480,'same');q=env<0.01*env.max()
     n=len(a);best=(0,0);i=int(.2*n)
     while i<int(.85*n):
@@ -28,11 +30,10 @@ def job(cid,role,text,voice,take=None,display=None):
     tries=[]
     if short:
         sp0=0.8 if voice=='af_heart' else 0.74
-        for sp in (sp0,sp0-0.08):
-            tries+= [('twice',sp),('direct',sp)]
+        tries=[('direct',sp0),('direct',sp0-0.06)] if os.environ.get('NOTWICE') else [('twice',sp0),('direct',sp0),('twice',sp0-0.08)]
     else:
         sp0,cp,spp=TAKE[take]
-        tries=[('line',sp0),('line',sp0-0.04),('line',sp0+0.04)]
+        tries=[('line',sp0),('line',sp0-0.04),('line',sp0+0.03)]
     best=None
     for meth,sp in tries:
         if meth=='twice':

@@ -59,8 +59,9 @@ def render2(text,voice,speed,clause=0.12,sentence=0.35,fix=None):
     k=K();ph=k.tokenizer.phonemize(text,'en-us')
     for a,b in (fix or {}).items():ph=ph.replace(a,b)
     a,sr=k.create(ph,voice=voice,speed=speed,lang='en-us',is_phonemes=True,clause_pause=clause,sentence_pause=sentence)
-    a=np.asarray(a,np.float32);th=0.02*np.max(np.abs(a));idx=np.where(np.abs(a)>th)[0]
-    return a[max(0,idx[0]-int(.03*sr)):idx[-1]+int(.2*sr)],sr
+    a=np.asarray(a,np.float32)
+    env=np.convolve(np.abs(a),np.ones(240)/240,'same');th=0.06*np.max(env);idx=np.where(env>th)[0]
+    return a[max(0,idx[0]-int(.04*sr)):idx[-1]+int(.2*sr)],sr
 def render_short(text,voice,speed,carrier='Okay,'):
     """short items: render after a carrier word + pause, then keep only the part after the pause (avoids Kokoro's onset vowel on very short inputs)"""
     k=K();a,sr=k.create(carrier+' '+text,voice=voice,speed=speed,lang='en-us',clause_pause=0.6)

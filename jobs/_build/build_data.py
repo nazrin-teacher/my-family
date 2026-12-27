@@ -1,6 +1,6 @@
 import sys,json
 sys.path.insert(0,'/home/claude/wigu/data');import script as S
-cues=json.load(open('/home/claude/wigu/data/cues.json'))
+cues=json.load(open('/home/claude/wigu/data/cues2.json'))
 C={k:[v['file'],v['dur'],v['display']] for k,v in cues.items()}
 def role(r,kind='job'):
     d={k:r.get(k) for k in ('id','name','a','v','l','c','h','h_alt','prop','act','cost','g','box','extra')}
