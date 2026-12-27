@@ -1,0 +1,562 @@
+{
+ "g.listen": {
+  "cue": "g.listen",
+  "take": "chunk",
+  "role": "guide",
+  "display": "Listen.",
+  "spoken": "Listen.",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_listen.mp3",
+  "dur": 1.05,
+  "wpm": 57,
+  "asr_wer": 1.0,
+  "heard": [
+   "I listen.",
+   "I listen."
+  ],
+  "lufs": -19.6,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "g.who_is_it": {
+  "cue": "g.who_is_it",
+  "take": "chunk",
+  "role": "guide",
+  "display": "Who is it?",
+  "spoken": "Who is it?",
+  "voice": "af_heart",
+  "speed": 0.76,
+  "file": "g_who_is_it.mp3",
+  "dur": 1.16,
+  "wpm": 155,
+  "asr_wer": 0.0,
+  "heard": [
+   "Who is it?",
+   "Who is it?"
+  ],
+  "lufs": -16.4,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "g.find_it": {
+  "cue": "g.find_it",
+  "take": "chunk",
+  "role": "guide",
+  "display": "Find it!",
+  "spoken": "Find it!",
+  "voice": "af_heart",
+  "speed": 0.76,
+  "file": "g_find_it.mp3",
+  "dur": 1.02,
+  "wpm": 117,
+  "asr_wer": 0.0,
+  "heard": [
+   "find it",
+   "Find it."
+  ],
+  "lufs": -16.9,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "g.you_found_it": {
+  "cue": "g.you_found_it",
+  "take": "chunk",
+  "role": "guide",
+  "display": "You found it!",
+  "spoken": "You found it!",
+  "voice": "af_heart",
+  "speed": 0.76,
+  "file": "g_you_found_it.mp3",
+  "dur": 1.28,
+  "wpm": 140,
+  "asr_wer": 0.0,
+  "heard": [
+   "You found it.",
+   "You found it."
+  ],
+  "lufs": -20.4,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "g.look": {
+  "cue": "g.look",
+  "take": "chunk",
+  "role": "guide",
+  "display": "Look!",
+  "spoken": "Look!",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_look.mp3",
+  "dur": 0.89,
+  "wpm": 68,
+  "asr_wer": 1.0,
+  "heard": [
+   "A look",
+   "A look."
+  ],
+  "lufs": -16.4,
+  "peak": -2.2,
+  "review": "unreviewed"
+ },
+ "g.your_turn": {
+  "cue": "g.your_turn",
+  "take": "chunk",
+  "role": "guide",
+  "display": "Your turn!",
+  "spoken": "Your turn!",
+  "voice": "af_heart",
+  "speed": 0.76,
+  "file": "g_your_turn.mp3",
+  "dur": 1.09,
+  "wpm": 110,
+  "asr_wer": 0.0,
+  "heard": [
+   "your turn",
+   "Your turn."
+  ],
+  "lufs": -19.0,
+  "peak": -2.4,
+  "review": "unreviewed"
+ },
+ "g.well_done": {
+  "cue": "g.well_done",
+  "take": "chunk",
+  "role": "guide",
+  "display": "Well done!",
+  "spoken": "Well done!",
+  "voice": "af_heart",
+  "speed": 0.76,
+  "file": "g_well_done.mp3",
+  "dur": 1.14,
+  "wpm": 105,
+  "asr_wer": 0.0,
+  "heard": [
+   "Well done.",
+   "Well done."
+  ],
+  "lufs": -17.6,
+  "peak": -1.7,
+  "review": "unreviewed"
+ },
+ "g.great_job": {
+  "cue": "g.great_job",
+  "take": "chunk",
+  "role": "guide",
+  "display": "Great job!",
+  "spoken": "Great job!",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_great_job.mp3",
+  "dur": 1.37,
+  "wpm": 88,
+  "asr_wer": 0.5,
+  "heard": [
+   "A great job.",
+   "A great job."
+  ],
+  "lufs": -17.4,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "g.listen_again": {
+  "cue": "g.listen_again",
+  "take": "chunk",
+  "role": "guide",
+  "display": "Listen again.",
+  "spoken": "Listen again.",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_listen_again.mp3",
+  "dur": 1.3,
+  "wpm": 92,
+  "asr_wer": 0.5,
+  "heard": [
+   "A listen again.",
+   "A listen again."
+  ],
+  "lufs": -17.4,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "g.show_me": {
+  "cue": "g.show_me",
+  "take": "chunk",
+  "role": "guide",
+  "display": "Show me!",
+  "spoken": "Show me!",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_show_me.mp3",
+  "dur": 1.1,
+  "wpm": 109,
+  "asr_wer": 0.5,
+  "heard": [
+   "a show me",
+   "Esho me."
+  ],
+  "lufs": -16.5,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "g.act_it_out": {
+  "cue": "g.act_it_out",
+  "take": "chunk",
+  "role": "guide",
+  "display": "Act it out!",
+  "spoken": "Act it out!",
+  "voice": "af_heart",
+  "speed": 0.64,
+  "file": "g_act_it_out.mp3",
+  "dur": 1.56,
+  "wpm": 115,
+  "asr_wer": 0.67,
+  "heard": [
+   "and act you're out.",
+   "Enact it out."
+  ],
+  "lufs": -17.2,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "g.whats_missing": {
+  "cue": "g.whats_missing",
+  "take": "chunk",
+  "role": "guide",
+  "display": "What's missing?",
+  "spoken": "What's missing?",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_whats_missing.mp3",
+  "dur": 1.26,
+  "wpm": 95,
+  "asr_wer": 0.0,
+  "heard": [
+   "What's missing?",
+   "What's missing?"
+  ],
+  "lufs": -19.4,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "g.find_a_pair": {
+  "cue": "g.find_a_pair",
+  "take": "chunk",
+  "role": "guide",
+  "display": "Find a pair!",
+  "spoken": "Find a pair!",
+  "voice": "af_heart",
+  "speed": 0.76,
+  "file": "g_find_a_pair.mp3",
+  "dur": 1.2,
+  "wpm": 150,
+  "asr_wer": 0.0,
+  "heard": [
+   "Find a pair.",
+   "Find a pair."
+  ],
+  "lufs": -19.9,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "g.whose_is_it": {
+  "cue": "g.whose_is_it",
+  "take": "chunk",
+  "role": "guide",
+  "display": "Whose is it?",
+  "spoken": "Whose is it?",
+  "voice": "af_heart",
+  "speed": 0.76,
+  "file": "g_whose_is_it.mp3",
+  "dur": 1.22,
+  "wpm": 147,
+  "asr_wer": 0.33,
+  "heard": [
+   "Who is it?",
+   "Why whose is it?"
+  ],
+  "lufs": -19.8,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "g.pack_the_bag": {
+  "cue": "g.pack_the_bag",
+  "take": "chunk",
+  "role": "guide",
+  "display": "Pack the bag!",
+  "spoken": "Pack the bag!",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_pack_the_bag.mp3",
+  "dur": 1.39,
+  "wpm": 129,
+  "asr_wer": 0.33,
+  "heard": [
+   "and pack the bag.",
+   "Unpack the bag."
+  ],
+  "lufs": -17.1,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "g.build_the_line": {
+  "cue": "g.build_the_line",
+  "take": "chunk",
+  "role": "guide",
+  "display": "Build the line!",
+  "spoken": "Build the line!",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_build_the_line.mp3",
+  "dur": 1.41,
+  "wpm": 128,
+  "asr_wer": 0.0,
+  "heard": [
+   "Build the line.",
+   "Build the line."
+  ],
+  "lufs": -16.8,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "g.now_the_whole_line": {
+  "cue": "g.now_the_whole_line",
+  "take": "chunk",
+  "role": "guide",
+  "display": "Now the whole line!",
+  "spoken": "Now the whole line!",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_now_the_whole_line.mp3",
+  "dur": 1.66,
+  "wpm": 145,
+  "asr_wer": 0.0,
+  "heard": [
+   "Now the whole line.",
+   "Now the whole line."
+  ],
+  "lufs": -19.2,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "g.who_is_next": {
+  "cue": "g.who_is_next",
+  "take": "chunk",
+  "role": "guide",
+  "display": "Who is next?",
+  "spoken": "Who is next?",
+  "voice": "af_heart",
+  "speed": 0.76,
+  "file": "g_who_is_next.mp3",
+  "dur": 1.41,
+  "wpm": 128,
+  "asr_wer": 0.0,
+  "heard": [
+   "Who is next?",
+   "Who is next?"
+  ],
+  "lufs": -17.1,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "g.pass_the_turn": {
+  "cue": "g.pass_the_turn",
+  "take": "chunk",
+  "role": "guide",
+  "display": "Pass the turn!",
+  "spoken": "Pass the turn!",
+  "voice": "af_heart",
+  "speed": 0.76,
+  "file": "g_pass_the_turn.mp3",
+  "dur": 1.32,
+  "wpm": 136,
+  "asr_wer": 0.33,
+  "heard": [
+   "and pass the turn.",
+   "Pass the turn."
+  ],
+  "lufs": -17.0,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "g.spin_the_wheel": {
+  "cue": "g.spin_the_wheel",
+  "take": "chunk",
+  "role": "guide",
+  "display": "Spin the wheel!",
+  "spoken": "Spin the wheel!",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_spin_the_wheel.mp3",
+  "dur": 1.41,
+  "wpm": 128,
+  "asr_wer": 0.67,
+  "heard": [
+   "S been the wheel.",
+   "Espin the wheel."
+  ],
+  "lufs": -18.7,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "g.slow_like_a_turtle": {
+  "cue": "g.slow_like_a_turtle",
+  "take": "chunk",
+  "role": "guide",
+  "display": "Slow, like a turtle.",
+  "spoken": "Slow, like a turtle.",
+  "voice": "af_heart",
+  "speed": 0.76,
+  "file": "g_slow_like_a_turtle.mp3",
+  "dur": 1.71,
+  "wpm": 141,
+  "asr_wer": 0.0,
+  "heard": [
+   "Slow like a turtle.",
+   "slow like a turtle."
+  ],
+  "lufs": -16.4,
+  "peak": -2.9,
+  "review": "unreviewed"
+ },
+ "g.fast_like_a_rabbit": {
+  "cue": "g.fast_like_a_rabbit",
+  "take": "chunk",
+  "role": "guide",
+  "display": "Fast, like a rabbit.",
+  "spoken": "Fast, like a rabbit.",
+  "voice": "af_heart",
+  "speed": 0.76,
+  "file": "g_fast_like_a_rabbit.mp3",
+  "dur": 1.77,
+  "wpm": 136,
+  "asr_wer": 0.0,
+  "heard": [
+   "Fast like a rabbit.",
+   "fast like a rabbit,"
+  ],
+  "lufs": -19.1,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "g.lets_go": {
+  "cue": "g.lets_go",
+  "take": "chunk",
+  "role": "guide",
+  "display": "Let's go!",
+  "spoken": "Let's go!",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_lets_go.mp3",
+  "dur": 1.29,
+  "wpm": 93,
+  "asr_wer": 0.5,
+  "heard": [
+   "Let's go.",
+   "Hey let's go."
+  ],
+  "lufs": -17.4,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "g.thank_you": {
+  "cue": "g.thank_you",
+  "take": "chunk",
+  "role": "guide",
+  "display": "Thank you!",
+  "spoken": "Thank you!",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_thank_you.mp3",
+  "dur": 1.09,
+  "wpm": 110,
+  "asr_wer": 0.5,
+  "heard": [
+   "Thank you",
+   "Ah thank you."
+  ],
+  "lufs": -18.0,
+  "peak": -2.2,
+  "review": "unreviewed"
+ },
+ "g.lets_start_the_show": {
+  "cue": "g.lets_start_the_show",
+  "take": "chunk",
+  "role": "guide",
+  "display": "Let's start the show!",
+  "spoken": "Let's start the show!",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_lets_start_the_show.mp3",
+  "dur": 1.75,
+  "wpm": 137,
+  "asr_wer": 0.0,
+  "heard": [
+   "Let's start the show.",
+   "Let's start the show."
+  ],
+  "lufs": -18.6,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "g.use_the_flashlight": {
+  "cue": "g.use_the_flashlight",
+  "take": "chunk",
+  "role": "guide",
+  "display": "Use the flashlight!",
+  "spoken": "Use the flashlight!",
+  "voice": "af_heart",
+  "speed": 0.76,
+  "file": "g_use_the_flashlight.mp3",
+  "dur": 1.62,
+  "wpm": 111,
+  "asr_wer": 0.0,
+  "heard": [
+   "Use the flashlight.",
+   "Use the flashlight."
+  ],
+  "lufs": -18.1,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "g.finish_the_sentence": {
+  "cue": "g.finish_the_sentence",
+  "take": "chunk",
+  "role": "guide",
+  "display": "Finish the sentence!",
+  "spoken": "Finish the sentence!",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_finish_the_sentence.mp3",
+  "dur": 1.62,
+  "wpm": 111,
+  "asr_wer": 0.67,
+  "heard": [
+   "and finish the sentence.",
+   "I finished the sentence."
+  ],
+  "lufs": -19.4,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "g.take_the_microphone": {
+  "cue": "g.take_the_microphone",
+  "take": "chunk",
+  "role": "guide",
+  "display": "Take the microphone!",
+  "spoken": "Take the microphone!",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_take_the_microphone.mp3",
+  "dur": 1.86,
+  "wpm": 97,
+  "asr_wer": 0.0,
+  "heard": [
+   "Take the microphone.",
+   "Take the microphone."
+  ],
+  "lufs": -17.0,
+  "peak": -1.2,
+  "review": "unreviewed"
+ }
+}
