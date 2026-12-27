@@ -558,5 +558,8065 @@
   "lufs": -17.0,
   "peak": -1.2,
   "review": "unreviewed"
+ },
+ "g.try_this_one": {
+  "cue": "g.try_this_one",
+  "take": "chunk",
+  "role": "guide",
+  "display": "Try this one.",
+  "spoken": "Try this one.",
+  "voice": "af_heart",
+  "speed": 0.76,
+  "file": "g_try_this_one.mp3",
+  "dur": 1.33,
+  "wpm": 136,
+  "asr_wer": 0.0,
+  "heard": [
+   "Try this one.",
+   "Try this one."
+  ],
+  "lufs": -16.4,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "g.open_the_box": {
+  "cue": "g.open_the_box",
+  "take": "chunk",
+  "role": "guide",
+  "display": "Open the box!",
+  "spoken": "Open the box!",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_open_the_box.mp3",
+  "dur": 1.51,
+  "wpm": 119,
+  "asr_wer": 0.67,
+  "heard": [
+   "I open the box.",
+   "I opened the box."
+  ],
+  "lufs": -18.2,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "g.put_the_cars_in_order": {
+  "cue": "g.put_the_cars_in_order",
+  "take": "chunk",
+  "role": "guide",
+  "display": "Put the cars in order!",
+  "spoken": "Put the cars in order!",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_put_the_cars_in_order.mp3",
+  "dur": 1.86,
+  "wpm": 161,
+  "asr_wer": 0.0,
+  "heard": [
+   "Put the cars in order.",
+   "Put the cars in order."
+  ],
+  "lufs": -18.9,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "g.here_is_a_hint": {
+  "cue": "g.here_is_a_hint",
+  "take": "chunk",
+  "role": "guide",
+  "display": "Here is a hint.",
+  "spoken": "Here is a hint.",
+  "voice": "af_heart",
+  "speed": 0.76,
+  "file": "g_here_is_a_hint.mp3",
+  "dur": 1.44,
+  "wpm": 166,
+  "asr_wer": 0.0,
+  "heard": [
+   "Here is a hint.",
+   "Here is a hint."
+  ],
+  "lufs": -17.1,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "g.look_at_the_stage": {
+  "cue": "g.look_at_the_stage",
+  "take": "chunk",
+  "role": "guide",
+  "display": "Look at the stage.",
+  "spoken": "Look at the stage.",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_look_at_the_stage.mp3",
+  "dur": 1.56,
+  "wpm": 154,
+  "asr_wer": 0.0,
+  "heard": [
+   "Look at the stage.",
+   "Look at the stage."
+  ],
+  "lufs": -20.0,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "g.close_your_eyes": {
+  "cue": "g.close_your_eyes",
+  "take": "chunk",
+  "role": "guide",
+  "display": "Close your eyes!",
+  "spoken": "Close your eyes!",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_close_your_eyes.mp3",
+  "dur": 1.41,
+  "wpm": 128,
+  "asr_wer": 0.0,
+  "heard": [
+   "Close your eyes.",
+   "Close your eyes."
+  ],
+  "lufs": -17.4,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "g.open_your_eyes": {
+  "cue": "g.open_your_eyes",
+  "take": "chunk",
+  "role": "guide",
+  "display": "Open your eyes!",
+  "spoken": "Open your eyes!",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_open_your_eyes.mp3",
+  "dur": 1.45,
+  "wpm": 124,
+  "asr_wer": 0.0,
+  "heard": [
+   "Open your eyes.",
+   "Open your eyes."
+  ],
+  "lufs": -18.4,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "g.word.doctor": {
+  "cue": "g.word.doctor",
+  "take": "chunk",
+  "role": "guide",
+  "display": "doctor",
+  "spoken": "doctor.",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_word_doctor.mp3",
+  "dur": 1.11,
+  "wpm": 54,
+  "asr_wer": 0.0,
+  "heard": [
+   "doctor",
+   "Doctor"
+  ],
+  "lufs": -17.7,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "g.this.doctor": {
+  "cue": "g.this.doctor",
+  "take": "chunk",
+  "role": "guide",
+  "display": "This is a doctor.",
+  "spoken": "This is a doctor.",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_this_doctor.mp3",
+  "dur": 1.69,
+  "wpm": 142,
+  "asr_wer": 0.0,
+  "heard": [
+   "This is a doctor.",
+   "This is a doctor."
+  ],
+  "lufs": -19.5,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "g.word.chef": {
+  "cue": "g.word.chef",
+  "take": "chunk",
+  "role": "guide",
+  "display": "chef",
+  "spoken": "chef.",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_word_chef.mp3",
+  "dur": 0.94,
+  "wpm": 64,
+  "asr_wer": 1.0,
+  "heard": [
+   "a chef",
+   "HF"
+  ],
+  "lufs": -16.3,
+  "peak": -3.6,
+  "review": "unreviewed"
+ },
+ "g.this.chef": {
+  "cue": "g.this.chef",
+  "take": "chunk",
+  "role": "guide",
+  "display": "This is a chef.",
+  "spoken": "This is a chef.",
+  "voice": "af_heart",
+  "speed": 0.76,
+  "file": "g_this_chef.mp3",
+  "dur": 1.32,
+  "wpm": 181,
+  "asr_wer": 0.0,
+  "heard": [
+   "This is a chef.",
+   "This is a chef."
+  ],
+  "lufs": -19.4,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "g.word.firefighter": {
+  "cue": "g.word.firefighter",
+  "take": "chunk",
+  "role": "guide",
+  "display": "firefighter",
+  "spoken": "firefighter.",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_word_firefighter.mp3",
+  "dur": 1.33,
+  "wpm": 45,
+  "asr_wer": 0.0,
+  "heard": [
+   "Firefighter.",
+   "Firefighter"
+  ],
+  "lufs": -17.2,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "g.this.firefighter": {
+  "cue": "g.this.firefighter",
+  "take": "chunk",
+  "role": "guide",
+  "display": "This is a firefighter.",
+  "spoken": "This is a firefighter.",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_this_firefighter.mp3",
+  "dur": 1.88,
+  "wpm": 128,
+  "asr_wer": 0.5,
+  "heard": [
+   "This is a fire fighter.",
+   "This is a firefighter."
+  ],
+  "lufs": -20.1,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "g.word.police": {
+  "cue": "g.word.police",
+  "take": "chunk",
+  "role": "guide",
+  "display": "police officer",
+  "spoken": "police officer.",
+  "voice": "af_heart",
+  "speed": 0.76,
+  "file": "g_word_police.mp3",
+  "dur": 1.54,
+  "wpm": 78,
+  "asr_wer": 0.0,
+  "heard": [
+   "Police Officer",
+   "Police officer"
+  ],
+  "lufs": -19.2,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "g.this.police": {
+  "cue": "g.this.police",
+  "take": "chunk",
+  "role": "guide",
+  "display": "This is a police officer.",
+  "spoken": "This is a police officer.",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_this_police.mp3",
+  "dur": 2.23,
+  "wpm": 134,
+  "asr_wer": 0.0,
+  "heard": [
+   "This is a police officer.",
+   "This is a police officer."
+  ],
+  "lufs": -21.8,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "g.word.pilot": {
+  "cue": "g.word.pilot",
+  "take": "chunk",
+  "role": "guide",
+  "display": "pilot",
+  "spoken": "pilot.",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_word_pilot.mp3",
+  "dur": 1.08,
+  "wpm": 56,
+  "asr_wer": 1.0,
+  "heard": [
+   "A pilot",
+   "A pilot"
+  ],
+  "lufs": -16.3,
+  "peak": -3.9,
+  "review": "unreviewed"
+ },
+ "g.this.pilot": {
+  "cue": "g.this.pilot",
+  "take": "chunk",
+  "role": "guide",
+  "display": "This is a pilot.",
+  "spoken": "This is a pilot.",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_this_pilot.mp3",
+  "dur": 1.54,
+  "wpm": 156,
+  "asr_wer": 0.0,
+  "heard": [
+   "This is a pilot.",
+   "This is a pilot."
+  ],
+  "lufs": -18.5,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "g.word.lawyer": {
+  "cue": "g.word.lawyer",
+  "take": "chunk",
+  "role": "guide",
+  "display": "lawyer",
+  "spoken": "lawyer.",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_word_lawyer.mp3",
+  "dur": 0.96,
+  "wpm": 62,
+  "asr_wer": 2.0,
+  "heard": [
+   "a liar",
+   "A liar."
+  ],
+  "lufs": -16.4,
+  "peak": -3.0,
+  "review": "unreviewed"
+ },
+ "g.this.lawyer": {
+  "cue": "g.this.lawyer",
+  "take": "chunk",
+  "role": "guide",
+  "display": "This is a lawyer.",
+  "spoken": "This is a lawyer.",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_this_lawyer.mp3",
+  "dur": 1.45,
+  "wpm": 165,
+  "asr_wer": 0.25,
+  "heard": [
+   "This is a liar.",
+   "This is a liar."
+  ],
+  "lufs": -19.8,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "g.word.artist": {
+  "cue": "g.word.artist",
+  "take": "chunk",
+  "role": "guide",
+  "display": "artist",
+  "spoken": "artist.",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_word_artist.mp3",
+  "dur": 1.14,
+  "wpm": 53,
+  "asr_wer": 1.0,
+  "heard": [
+   "an artist",
+   "An artist."
+  ],
+  "lufs": -17.6,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "g.this.artist": {
+  "cue": "g.this.artist",
+  "take": "chunk",
+  "role": "guide",
+  "display": "This is an artist.",
+  "spoken": "This is an artist.",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_this_artist.mp3",
+  "dur": 1.7,
+  "wpm": 141,
+  "asr_wer": 0.0,
+  "heard": [
+   "This is an artist.",
+   "This is an artist."
+  ],
+  "lufs": -20.0,
+  "peak": -1.7,
+  "review": "unreviewed"
+ },
+ "g.word.scientist": {
+  "cue": "g.word.scientist",
+  "take": "chunk",
+  "role": "guide",
+  "display": "scientist",
+  "spoken": "scientist.",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_word_scientist.mp3",
+  "dur": 1.22,
+  "wpm": 49,
+  "asr_wer": 1.0,
+  "heard": [
+   "A scientist.",
+   "A scientist."
+  ],
+  "lufs": -18.0,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "g.this.scientist": {
+  "cue": "g.this.scientist",
+  "take": "chunk",
+  "role": "guide",
+  "display": "This is a scientist.",
+  "spoken": "This is a scientist.",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_this_scientist.mp3",
+  "dur": 1.81,
+  "wpm": 132,
+  "asr_wer": 0.0,
+  "heard": [
+   "This is a scientist.",
+   "This is a scientist."
+  ],
+  "lufs": -20.8,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "g.word.nurse": {
+  "cue": "g.word.nurse",
+  "take": "chunk",
+  "role": "guide",
+  "display": "nurse",
+  "spoken": "nurse.",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_word_nurse.mp3",
+  "dur": 1.02,
+  "wpm": 59,
+  "asr_wer": 1.0,
+  "heard": [
+   "a nurse",
+   "A nurse."
+  ],
+  "lufs": -16.4,
+  "peak": -2.7,
+  "review": "unreviewed"
+ },
+ "g.this.nurse": {
+  "cue": "g.this.nurse",
+  "take": "chunk",
+  "role": "guide",
+  "display": "This is a nurse.",
+  "spoken": "This is a nurse.",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_this_nurse.mp3",
+  "dur": 1.41,
+  "wpm": 170,
+  "asr_wer": 0.0,
+  "heard": [
+   "This is a nurse.",
+   "This is a nurse."
+  ],
+  "lufs": -19.7,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "g.word.engineer": {
+  "cue": "g.word.engineer",
+  "take": "chunk",
+  "role": "guide",
+  "display": "engineer",
+  "spoken": "engineer.",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_word_engineer.mp3",
+  "dur": 1.22,
+  "wpm": 49,
+  "asr_wer": 0.0,
+  "heard": [
+   "Engineer",
+   "Engineer"
+  ],
+  "lufs": -21.4,
+  "peak": -2.2,
+  "review": "unreviewed"
+ },
+ "g.this.engineer": {
+  "cue": "g.this.engineer",
+  "take": "chunk",
+  "role": "guide",
+  "display": "This is an engineer.",
+  "spoken": "This is an engineer.",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_this_engineer.mp3",
+  "dur": 1.94,
+  "wpm": 124,
+  "asr_wer": 0.0,
+  "heard": [
+   "This is an engineer.",
+   "This is an engineer."
+  ],
+  "lufs": -20.0,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "g.word.baker": {
+  "cue": "g.word.baker",
+  "take": "chunk",
+  "role": "guide",
+  "display": "baker",
+  "spoken": "baker.",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_word_baker.mp3",
+  "dur": 1.1,
+  "wpm": 55,
+  "asr_wer": 1.0,
+  "heard": [
+   "A baker",
+   "A baker."
+  ],
+  "lufs": -18.7,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "g.this.baker": {
+  "cue": "g.this.baker",
+  "take": "chunk",
+  "role": "guide",
+  "display": "This is a baker.",
+  "spoken": "This is a baker.",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_this_baker.mp3",
+  "dur": 1.6,
+  "wpm": 150,
+  "asr_wer": 0.0,
+  "heard": [
+   "This is a baker.",
+   "This is a baker."
+  ],
+  "lufs": -20.5,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "g.word.principal": {
+  "cue": "g.word.principal",
+  "take": "chunk",
+  "role": "guide",
+  "display": "principal",
+  "spoken": "principal.",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_word_principal.mp3",
+  "dur": 1.15,
+  "wpm": 52,
+  "asr_wer": 2.0,
+  "heard": [
+   "A principal",
+   "A principle"
+  ],
+  "lufs": -16.9,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "g.this.principal": {
+  "cue": "g.this.principal",
+  "take": "chunk",
+  "role": "guide",
+  "display": "This is a principal.",
+  "spoken": "This is a principal.",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_this_principal.mp3",
+  "dur": 1.75,
+  "wpm": 137,
+  "asr_wer": 0.25,
+  "heard": [
+   "This is a principle.",
+   "This is a principle."
+  ],
+  "lufs": -20.6,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "g.word.astronaut": {
+  "cue": "g.word.astronaut",
+  "take": "chunk",
+  "role": "guide",
+  "display": "astronaut",
+  "spoken": "astronaut.",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_word_astronaut.mp3",
+  "dur": 1.34,
+  "wpm": 45,
+  "asr_wer": 1.0,
+  "heard": [
+   "A astronaut.",
+   "A astronaut"
+  ],
+  "lufs": -20.5,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "g.this.astronaut": {
+  "cue": "g.this.astronaut",
+  "take": "chunk",
+  "role": "guide",
+  "display": "This is an astronaut.",
+  "spoken": "This is an astronaut.",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_this_astronaut.mp3",
+  "dur": 1.98,
+  "wpm": 121,
+  "asr_wer": 0.0,
+  "heard": [
+   "This is an astronaut.",
+   "This is an astronaut."
+  ],
+  "lufs": -22.6,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "g.word.singer": {
+  "cue": "g.word.singer",
+  "take": "chunk",
+  "role": "guide",
+  "display": "singer",
+  "spoken": "singer.",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_word_singer.mp3",
+  "dur": 0.9,
+  "wpm": 66,
+  "asr_wer": 1.0,
+  "heard": [
+   "A singer",
+   "A singer"
+  ],
+  "lufs": -17.3,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "g.this.singer": {
+  "cue": "g.this.singer",
+  "take": "chunk",
+  "role": "guide",
+  "display": "This is a singer.",
+  "spoken": "This is a singer.",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_this_singer.mp3",
+  "dur": 1.47,
+  "wpm": 163,
+  "asr_wer": 0.0,
+  "heard": [
+   "This is a singer.",
+   "This is a singer."
+  ],
+  "lufs": -20.9,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "g.word.vet": {
+  "cue": "g.word.vet",
+  "take": "chunk",
+  "role": "guide",
+  "display": "vet",
+  "spoken": "vet.",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_word_vet.mp3",
+  "dur": 0.88,
+  "wpm": 68,
+  "asr_wer": 1.0,
+  "heard": [
+   "event",
+   "A vet."
+  ],
+  "lufs": -16.3,
+  "peak": -2.7,
+  "review": "unreviewed"
+ },
+ "g.this.vet": {
+  "cue": "g.this.vet",
+  "take": "chunk",
+  "role": "guide",
+  "display": "This is a vet.",
+  "spoken": "This is a vet.",
+  "voice": "af_heart",
+  "speed": 0.76,
+  "file": "g_this_vet.mp3",
+  "dur": 1.3,
+  "wpm": 184,
+  "asr_wer": 0.25,
+  "heard": [
+   "This is a VAT.",
+   "This is a vat."
+  ],
+  "lufs": -18.5,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "g.word.dentist": {
+  "cue": "g.word.dentist",
+  "take": "chunk",
+  "role": "guide",
+  "display": "dentist",
+  "spoken": "dentist.",
+  "voice": "af_heart",
+  "speed": 0.76,
+  "file": "g_word_dentist.mp3",
+  "dur": 1.05,
+  "wpm": 57,
+  "asr_wer": 0.0,
+  "heard": [
+   "dentist",
+   "Dentist"
+  ],
+  "lufs": -17.4,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "g.this.dentist": {
+  "cue": "g.this.dentist",
+  "take": "chunk",
+  "role": "guide",
+  "display": "This is a dentist.",
+  "spoken": "This is a dentist.",
+  "voice": "af_heart",
+  "speed": 0.76,
+  "file": "g_this_dentist.mp3",
+  "dur": 1.66,
+  "wpm": 144,
+  "asr_wer": 0.0,
+  "heard": [
+   "This is a dentist.",
+   "This is a dentist."
+  ],
+  "lufs": -20.6,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "g.word.ballet": {
+  "cue": "g.word.ballet",
+  "take": "chunk",
+  "role": "guide",
+  "display": "ballet dancer",
+  "spoken": "ballet dancer.",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_word_ballet.mp3",
+  "dur": 1.51,
+  "wpm": 79,
+  "asr_wer": 0.5,
+  "heard": [
+   "ballet dancer",
+   "A ballet dancer."
+  ],
+  "lufs": -18.0,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "g.this.ballet": {
+  "cue": "g.this.ballet",
+  "take": "chunk",
+  "role": "guide",
+  "display": "This is a ballet dancer.",
+  "spoken": "This is a ballet dancer.",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_this_ballet.mp3",
+  "dur": 2.11,
+  "wpm": 142,
+  "asr_wer": 0.0,
+  "heard": [
+   "This is a ballet dancer.",
+   "This is a ballet dancer."
+  ],
+  "lufs": -21.6,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "g.word.photographer": {
+  "cue": "g.word.photographer",
+  "take": "chunk",
+  "role": "guide",
+  "display": "photographer",
+  "spoken": "photographer.",
+  "voice": "af_heart",
+  "speed": 0.64,
+  "file": "g_word_photographer.mp3",
+  "dur": 1.57,
+  "wpm": 38,
+  "asr_wer": 1.0,
+  "heard": [
+   "a photographer",
+   "A photographer"
+  ],
+  "lufs": -18.3,
+  "peak": -1.4,
+  "review": "unreviewed"
+ },
+ "g.this.photographer": {
+  "cue": "g.this.photographer",
+  "take": "chunk",
+  "role": "guide",
+  "display": "This is a photographer.",
+  "spoken": "This is a photographer.",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_this_photographer.mp3",
+  "dur": 2.02,
+  "wpm": 119,
+  "asr_wer": 0.0,
+  "heard": [
+   "This is a photographer.",
+   "This is a photographer."
+  ],
+  "lufs": -19.6,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "doctor.a": {
+  "cue": "doctor.a",
+  "take": "chunk",
+  "role": "doctor",
+  "display": "a doctor",
+  "spoken": "a doctor.",
+  "voice": "af_bella",
+  "speed": 0.76,
+  "file": "doctor_a.mp3",
+  "dur": 1.07,
+  "wpm": 112,
+  "asr_wer": 0.0,
+  "heard": [
+   "A doctor.",
+   "A doctor."
+  ],
+  "lufs": -17.8,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "doctor.want": {
+  "cue": "doctor.want",
+  "take": "chunk",
+  "role": "doctor",
+  "display": "I want to be a doctor.",
+  "spoken": "I want to be a doctor.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "doctor_want.mp3",
+  "dur": 1.94,
+  "wpm": 186,
+  "asr_wer": 0.0,
+  "heard": [
+   "I want to be a doctor.",
+   "I want to be a doctor."
+  ],
+  "lufs": -18.1,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "doctor.prop": {
+  "cue": "doctor.prop",
+  "take": "chunk",
+  "role": "doctor",
+  "display": "a stethoscope",
+  "spoken": "a stethoscope.",
+  "voice": "af_bella",
+  "speed": 0.6799999999999999,
+  "file": "doctor_prop.mp3",
+  "dur": 1.51,
+  "wpm": 79,
+  "asr_wer": 0.0,
+  "heard": [
+   "A stethoscope.",
+   "A stethoscope."
+  ],
+  "lufs": -17.8,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "doctor.act": {
+  "cue": "doctor.act",
+  "take": "chunk",
+  "role": "doctor",
+  "display": "help people feel better",
+  "spoken": "help people feel better.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "doctor_act.mp3",
+  "dur": 1.94,
+  "wpm": 124,
+  "asr_wer": 0.0,
+  "heard": [
+   "Help people feel better.",
+   "help people feel better."
+  ],
+  "lufs": -19.5,
+  "peak": -2.3,
+  "review": "unreviewed"
+ },
+ "doctor.cost": {
+  "cue": "doctor.cost",
+  "take": "chunk",
+  "role": "doctor",
+  "display": "a white coat",
+  "spoken": "a white coat.",
+  "voice": "af_bella",
+  "speed": 0.6799999999999999,
+  "file": "doctor_cost.mp3",
+  "dur": 1.37,
+  "wpm": 132,
+  "asr_wer": 0.0,
+  "heard": [
+   "a white coat.",
+   "A white coat."
+  ],
+  "lufs": -17.5,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "doctor.l1_L": {
+  "cue": "doctor.l1",
+  "take": "L",
+  "role": "doctor",
+  "display": "When I grow up, I want to be a doctor.",
+  "spoken": "When I grow up, I want to be a doctor.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "doctor_l1_L.mp3",
+  "dur": 3.29,
+  "wpm": 183,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a doctor.",
+   "When I grow up, I want to be a doctor."
+  ],
+  "lufs": -17.1,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "doctor.l2_L": {
+  "cue": "doctor.l2",
+  "take": "L",
+  "role": "doctor",
+  "display": "I'll have a stethoscope.",
+  "spoken": "I'll have a stethoscope.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "doctor_l2_L.mp3",
+  "dur": 1.8,
+  "wpm": 134,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have a stethoscope.",
+   "I'll have a stethoscope."
+  ],
+  "lufs": -16.7,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "doctor.l3_L": {
+  "cue": "doctor.l3",
+  "take": "L",
+  "role": "doctor",
+  "display": "I'll help people feel better.",
+  "spoken": "I'll help people feel better.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "doctor_l3_L.mp3",
+  "dur": 2.14,
+  "wpm": 140,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll help people feel better.",
+   "I'll help people feel better."
+  ],
+  "lufs": -20.8,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "doctor.intro_L": {
+  "cue": "doctor.intro",
+  "take": "L",
+  "role": "doctor",
+  "display": "When I grow up, I want to be a doctor. I'll have a stethoscope. I'll help people feel better.",
+  "spoken": "When I grow up, I want to be a doctor. I'll have a stethoscope. I'll help people feel better.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "doctor_intro_L.mp3",
+  "dur": 8.62,
+  "wpm": 132,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a doctor. I'll have a stethoscope. I'll help people feel better.",
+   "When I grow up, I want to be a doctor I'll have a stethoscope. I'll help people feel better."
+  ],
+  "lufs": -17.2,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "doctor.c_L": {
+  "cue": "doctor.c",
+  "take": "L",
+  "role": "doctor",
+  "display": "I'm wearing a white coat.",
+  "spoken": "I'm wearing a white coat.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "doctor_c_L.mp3",
+  "dur": 1.9,
+  "wpm": 158,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a white coat.",
+   "I'm wearing a white coat."
+  ],
+  "lufs": -19.4,
+  "peak": -1.5,
+  "review": "unreviewed"
+ },
+ "doctor.h_L": {
+  "cue": "doctor.h",
+  "take": "L",
+  "role": "doctor",
+  "display": "What about you, Chef?",
+  "spoken": "What about you, Chef?",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "doctor_h_L.mp3",
+  "dur": 1.62,
+  "wpm": 148,
+  "asr_wer": 0.0,
+  "heard": [
+   "What about you, Chef?",
+   "What about you, chef?"
+  ],
+  "lufs": -17.3,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "doctor.l1_N": {
+  "cue": "doctor.l1",
+  "take": "N",
+  "role": "doctor",
+  "display": "When I grow up, I want to be a doctor.",
+  "spoken": "When I grow up, I want to be a doctor.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "doctor_l1_N.mp3",
+  "dur": 2.39,
+  "wpm": 251,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a doctor.",
+   "When I grow up, I want to be a doctor."
+  ],
+  "lufs": -18.0,
+  "peak": -1.7,
+  "review": "unreviewed"
+ },
+ "doctor.l2_N": {
+  "cue": "doctor.l2",
+  "take": "N",
+  "role": "doctor",
+  "display": "I'll have a stethoscope.",
+  "spoken": "I'll have a stethoscope.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "doctor_l2_N.mp3",
+  "dur": 1.35,
+  "wpm": 178,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have a stethoscope.",
+   "I'll have a stethoscope."
+  ],
+  "lufs": -17.7,
+  "peak": -1.7,
+  "review": "unreviewed"
+ },
+ "doctor.l3_N": {
+  "cue": "doctor.l3",
+  "take": "N",
+  "role": "doctor",
+  "display": "I'll help people feel better.",
+  "spoken": "I'll help people feel better.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "doctor_l3_N.mp3",
+  "dur": 1.66,
+  "wpm": 180,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll help people feel better.",
+   "I'll help people feel better."
+  ],
+  "lufs": -19.6,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "doctor.intro_N": {
+  "cue": "doctor.intro",
+  "take": "N",
+  "role": "doctor",
+  "display": "When I grow up, I want to be a doctor. I'll have a stethoscope. I'll help people feel better.",
+  "spoken": "When I grow up, I want to be a doctor. I'll have a stethoscope. I'll help people feel better.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "doctor_intro_N.mp3",
+  "dur": 6.12,
+  "wpm": 186,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a doctor. I'll have a stethoscope. I'll help people feel better.",
+   "When I grow up, I want to be a doctor. I'll have a stethoscope. I'll help people feel better."
+  ],
+  "lufs": -17.0,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "doctor.c_N": {
+  "cue": "doctor.c",
+  "take": "N",
+  "role": "doctor",
+  "display": "I'm wearing a white coat.",
+  "spoken": "I'm wearing a white coat.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "doctor_c_N.mp3",
+  "dur": 1.45,
+  "wpm": 207,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a white coat.",
+   "I'm wearing a white coat."
+  ],
+  "lufs": -18.9,
+  "peak": -2.3,
+  "review": "unreviewed"
+ },
+ "doctor.h_N": {
+  "cue": "doctor.h",
+  "take": "N",
+  "role": "doctor",
+  "display": "What about you, Chef?",
+  "spoken": "What about you, Chef?",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "doctor_h_N.mp3",
+  "dur": 1.26,
+  "wpm": 191,
+  "asr_wer": 0.0,
+  "heard": [
+   "What about you, Chef?",
+   "What about you, chef?"
+  ],
+  "lufs": -16.8,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "chef.a": {
+  "cue": "chef.a",
+  "take": "chunk",
+  "role": "chef",
+  "display": "a chef",
+  "spoken": "a chef.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "chef_a.mp3",
+  "dur": 1.17,
+  "wpm": 102,
+  "asr_wer": 0.5,
+  "heard": [
+   "or a chef",
+   "A la chef."
+  ],
+  "lufs": -18.2,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "chef.want": {
+  "cue": "chef.want",
+  "take": "chunk",
+  "role": "chef",
+  "display": "I want to be a chef.",
+  "spoken": "I want to be a chef.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "chef_want.mp3",
+  "dur": 2.02,
+  "wpm": 178,
+  "asr_wer": 0.0,
+  "heard": [
+   "I want to be a chef.",
+   "I want to be a chef."
+  ],
+  "lufs": -19.8,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "chef.prop": {
+  "cue": "chef.prop",
+  "take": "chunk",
+  "role": "chef",
+  "display": "a big spoon",
+  "spoken": "a big spoon.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "chef_prop.mp3",
+  "dur": 1.59,
+  "wpm": 113,
+  "asr_wer": 0.0,
+  "heard": [
+   "A big spoon.",
+   "A big spoon."
+  ],
+  "lufs": -18.5,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "chef.act": {
+  "cue": "chef.act",
+  "take": "chunk",
+  "role": "chef",
+  "display": "make yummy food",
+  "spoken": "make yummy food.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "chef_act.mp3",
+  "dur": 1.86,
+  "wpm": 97,
+  "asr_wer": 0.0,
+  "heard": [
+   "Make yummy food.",
+   "Make yummy food."
+  ],
+  "lufs": -20.6,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "chef.cost": {
+  "cue": "chef.cost",
+  "take": "chunk",
+  "role": "chef",
+  "display": "a big white hat",
+  "spoken": "a big white hat.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "chef_cost.mp3",
+  "dur": 1.78,
+  "wpm": 135,
+  "asr_wer": 0.0,
+  "heard": [
+   "a big white hat.",
+   "a big white hat."
+  ],
+  "lufs": -17.3,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "chef.l1_L": {
+  "cue": "chef.l1",
+  "take": "L",
+  "role": "chef",
+  "display": "When I grow up, I want to be a chef.",
+  "spoken": "When I grow up, I want to be a chef.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "chef_l1_L.mp3",
+  "dur": 3.22,
+  "wpm": 186,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a chef.",
+   "When I grow up I want to be a chef."
+  ],
+  "lufs": -16.2,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "chef.l2_L": {
+  "cue": "chef.l2",
+  "take": "L",
+  "role": "chef",
+  "display": "I'll have a big spoon.",
+  "spoken": "I'll have a big spoon.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "chef_l2_L.mp3",
+  "dur": 2.06,
+  "wpm": 146,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have a big spoon.",
+   "I'll have a big spoon."
+  ],
+  "lufs": -20.6,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "chef.l3_L": {
+  "cue": "chef.l3",
+  "take": "L",
+  "role": "chef",
+  "display": "I'll make yummy food.",
+  "spoken": "I'll make yummy food.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "chef_l3_L.mp3",
+  "dur": 2.08,
+  "wpm": 115,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll make yummy food.",
+   "I'll make yummy food."
+  ],
+  "lufs": -22.3,
+  "peak": -2.3,
+  "review": "unreviewed"
+ },
+ "chef.intro_L": {
+  "cue": "chef.intro",
+  "take": "L",
+  "role": "chef",
+  "display": "When I grow up, I want to be a chef. I'll have a big spoon. I'll make yummy food.",
+  "spoken": "When I grow up, I want to be a chef. I'll have a big spoon. I'll make yummy food.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "chef_intro_L.mp3",
+  "dur": 8.76,
+  "wpm": 130,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a chef. I'll have a big spoon. I'll make yummy food.",
+   "When I grow up, I want to be a chef. I'll have a big spoon. I'll make yummy food."
+  ],
+  "lufs": -16.8,
+  "peak": -1.6,
+  "review": "unreviewed"
+ },
+ "chef.c_L": {
+  "cue": "chef.c",
+  "take": "L",
+  "role": "chef",
+  "display": "I'm wearing a big white hat.",
+  "spoken": "I'm wearing a big white hat.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "chef_c_L.mp3",
+  "dur": 2.41,
+  "wpm": 149,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a big white hat.",
+   "I'm wearing a big white hat."
+  ],
+  "lufs": -22.7,
+  "peak": -1.7,
+  "review": "unreviewed"
+ },
+ "chef.h_L": {
+  "cue": "chef.h",
+  "take": "L",
+  "role": "chef",
+  "display": "What are you wearing, Firefighter?",
+  "spoken": "What are you wearing, Firefighter?",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "chef_h_L.mp3",
+  "dur": 2.52,
+  "wpm": 119,
+  "asr_wer": 0.0,
+  "heard": [
+   "What are you wearing? Firefighter.",
+   "What are you wearing, firefighter?"
+  ],
+  "lufs": -24.3,
+  "peak": -2.3,
+  "review": "unreviewed"
+ },
+ "chef.l1_N": {
+  "cue": "chef.l1",
+  "take": "N",
+  "role": "chef",
+  "display": "When I grow up, I want to be a chef.",
+  "spoken": "When I grow up, I want to be a chef.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "chef_l1_N.mp3",
+  "dur": 2.48,
+  "wpm": 242,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a chef.",
+   "When I grow up, I want to be a chef."
+  ],
+  "lufs": -17.9,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "chef.l2_N": {
+  "cue": "chef.l2",
+  "take": "N",
+  "role": "chef",
+  "display": "I'll have a big spoon.",
+  "spoken": "I'll have a big spoon.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "chef_l2_N.mp3",
+  "dur": 1.6,
+  "wpm": 188,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have a big spoon.",
+   "I'll have a big spoon."
+  ],
+  "lufs": -20.0,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "chef.l3_N": {
+  "cue": "chef.l3",
+  "take": "N",
+  "role": "chef",
+  "display": "I'll make yummy food.",
+  "spoken": "I'll make yummy food.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "chef_l3_N.mp3",
+  "dur": 1.59,
+  "wpm": 151,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll make yummy food.",
+   "I'll make yummy food."
+  ],
+  "lufs": -23.6,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "chef.intro_N": {
+  "cue": "chef.intro",
+  "take": "N",
+  "role": "chef",
+  "display": "When I grow up, I want to be a chef. I'll have a big spoon. I'll make yummy food.",
+  "spoken": "When I grow up, I want to be a chef. I'll have a big spoon. I'll make yummy food.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "chef_intro_N.mp3",
+  "dur": 6.38,
+  "wpm": 179,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a chef. I'll have a big spoon. I'll make yummy food.",
+   "When I grow up, I want to be a chef. I'll have a big spoon. I'll make yummy food."
+  ],
+  "lufs": -16.9,
+  "peak": -1.7,
+  "review": "unreviewed"
+ },
+ "chef.c_N": {
+  "cue": "chef.c",
+  "take": "N",
+  "role": "chef",
+  "display": "I'm wearing a big white hat.",
+  "spoken": "I'm wearing a big white hat.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "chef_c_N.mp3",
+  "dur": 1.97,
+  "wpm": 183,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a big white hat.",
+   "I'm wearing a big white hat."
+  ],
+  "lufs": -22.3,
+  "peak": -2.2,
+  "review": "unreviewed"
+ },
+ "chef.h_N": {
+  "cue": "chef.h",
+  "take": "N",
+  "role": "chef",
+  "display": "What are you wearing, Firefighter?",
+  "spoken": "What are you wearing, Firefighter?",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "chef_h_N.mp3",
+  "dur": 2.0,
+  "wpm": 150,
+  "asr_wer": 0.0,
+  "heard": [
+   "What are you wearing firefighter?",
+   "What are you wearing, Firefighter?"
+  ],
+  "lufs": -20.8,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "firefighter.a": {
+  "cue": "firefighter.a",
+  "take": "chunk",
+  "role": "firefighter",
+  "display": "a firefighter",
+  "spoken": "a firefighter.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "firefighter_a.mp3",
+  "dur": 1.75,
+  "wpm": 69,
+  "asr_wer": 1.0,
+  "heard": [
+   "A fire fighter.",
+   "a firefighter."
+  ],
+  "lufs": -22.9,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "firefighter.want": {
+  "cue": "firefighter.want",
+  "take": "chunk",
+  "role": "firefighter",
+  "display": "I want to be a firefighter.",
+  "spoken": "I want to be a firefighter.",
+  "voice": "am_michael",
+  "speed": 0.64,
+  "file": "firefighter_want.mp3",
+  "dur": 2.89,
+  "wpm": 124,
+  "asr_wer": 0.0,
+  "heard": [
+   "I want to be a firefighter.",
+   "I want to be a firefighter."
+  ],
+  "lufs": -21.4,
+  "peak": -2.2,
+  "review": "unreviewed"
+ },
+ "firefighter.prop": {
+  "cue": "firefighter.prop",
+  "take": "chunk",
+  "role": "firefighter",
+  "display": "boots and a red helmet",
+  "spoken": "boots and a red helmet.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "firefighter_prop.mp3",
+  "dur": 2.16,
+  "wpm": 139,
+  "asr_wer": 0.0,
+  "heard": [
+   "boots and a red helmet.",
+   "boots and a red helmet."
+  ],
+  "lufs": -19.1,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "firefighter.act": {
+  "cue": "firefighter.act",
+  "take": "chunk",
+  "role": "firefighter",
+  "display": "stop fires and help people",
+  "spoken": "stop fires and help people.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "firefighter_act.mp3",
+  "dur": 2.69,
+  "wpm": 111,
+  "asr_wer": 0.0,
+  "heard": [
+   "stop fires and help people.",
+   "stop fires and help people."
+  ],
+  "lufs": -22.1,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "firefighter.cost": {
+  "cue": "firefighter.cost",
+  "take": "chunk",
+  "role": "firefighter",
+  "display": "a red helmet and boots",
+  "spoken": "a red helmet and boots.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "firefighter_cost.mp3",
+  "dur": 2.27,
+  "wpm": 132,
+  "asr_wer": 0.0,
+  "heard": [
+   "a red helmet and boots.",
+   "a red helmet and boots."
+  ],
+  "lufs": -21.1,
+  "peak": -2.2,
+  "review": "unreviewed"
+ },
+ "firefighter.l1_L": {
+  "cue": "firefighter.l1",
+  "take": "L",
+  "role": "firefighter",
+  "display": "When I grow up, I want to be a firefighter.",
+  "spoken": "When I grow up, I want to be a firefighter.",
+  "voice": "am_michael",
+  "speed": 0.76,
+  "file": "firefighter_l1_L.mp3",
+  "dur": 3.74,
+  "wpm": 161,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a firefighter.",
+   "When I grow up, I want to be a firefighter."
+  ],
+  "lufs": -17.4,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "firefighter.l2_L": {
+  "cue": "firefighter.l2",
+  "take": "L",
+  "role": "firefighter",
+  "display": "I'll have boots and a red helmet.",
+  "spoken": "I'll have boots and a red helmet.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "firefighter_l2_L.mp3",
+  "dur": 2.82,
+  "wpm": 149,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have boots and a red helmet.",
+   "I'll have boots and a red helmet."
+  ],
+  "lufs": -22.1,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "firefighter.l3_L": {
+  "cue": "firefighter.l3",
+  "take": "L",
+  "role": "firefighter",
+  "display": "I'll stop fires and help people.",
+  "spoken": "I'll stop fires and help people.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "firefighter_l3_L.mp3",
+  "dur": 3.05,
+  "wpm": 118,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll stop fires and help people.",
+   "I'll stop fires and help people."
+  ],
+  "lufs": -18.0,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "firefighter.intro_L": {
+  "cue": "firefighter.intro",
+  "take": "L",
+  "role": "firefighter",
+  "display": "When I grow up, I want to be a firefighter. I'll have boots and a red helmet. I'll stop fires and help people.",
+  "spoken": "When I grow up, I want to be a firefighter. I'll have boots and a red helmet. I'll stop fires and help people.",
+  "voice": "am_michael",
+  "speed": 0.76,
+  "file": "firefighter_intro_L.mp3",
+  "dur": 10.73,
+  "wpm": 129,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a firefighter. I'll have boots and a red helmet. I'll stop fires and help people.",
+   "When I grow up, I want to be a firefighter. I'll have boots and a red helmet. I'll stop fires and help people."
+  ],
+  "lufs": -17.6,
+  "peak": -1.3,
+  "review": "unreviewed"
+ },
+ "firefighter.c_L": {
+  "cue": "firefighter.c",
+  "take": "L",
+  "role": "firefighter",
+  "display": "I'm wearing a red helmet and boots.",
+  "spoken": "I'm wearing a red helmet and boots.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "firefighter_c_L.mp3",
+  "dur": 2.95,
+  "wpm": 143,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a red helmet and boots.",
+   "I'm wearing a red helmet and boots."
+  ],
+  "lufs": -23.8,
+  "peak": -1.6,
+  "review": "unreviewed"
+ },
+ "firefighter.h_L": {
+  "cue": "firefighter.h",
+  "take": "L",
+  "role": "firefighter",
+  "display": "What are you wearing, Police Officer?",
+  "spoken": "What are you wearing, Police Officer?",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "firefighter_h_L.mp3",
+  "dur": 2.8,
+  "wpm": 128,
+  "asr_wer": 0.0,
+  "heard": [
+   "What are you wearing, police officer?",
+   "What are you wearing, police officer?"
+  ],
+  "lufs": -22.9,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "firefighter.l1_N": {
+  "cue": "firefighter.l1",
+  "take": "N",
+  "role": "firefighter",
+  "display": "When I grow up, I want to be a firefighter.",
+  "spoken": "When I grow up, I want to be a firefighter.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "firefighter_l1_N.mp3",
+  "dur": 2.94,
+  "wpm": 204,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a firefighter.",
+   "When I grow up, I want to be a firefighter."
+  ],
+  "lufs": -22.4,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "firefighter.l2_N": {
+  "cue": "firefighter.l2",
+  "take": "N",
+  "role": "firefighter",
+  "display": "I'll have boots and a red helmet.",
+  "spoken": "I'll have boots and a red helmet.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "firefighter_l2_N.mp3",
+  "dur": 2.11,
+  "wpm": 199,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have boots and a red helmet.",
+   "I'll have boots and a red helmet."
+  ],
+  "lufs": -22.6,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "firefighter.l3_N": {
+  "cue": "firefighter.l3",
+  "take": "N",
+  "role": "firefighter",
+  "display": "I'll stop fires and help people.",
+  "spoken": "I'll stop fires and help people.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "firefighter_l3_N.mp3",
+  "dur": 2.37,
+  "wpm": 152,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll stop fires and help people.",
+   "I'll stop fires and help people."
+  ],
+  "lufs": -21.3,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "firefighter.intro_N": {
+  "cue": "firefighter.intro",
+  "take": "N",
+  "role": "firefighter",
+  "display": "When I grow up, I want to be a firefighter. I'll have boots and a red helmet. I'll stop fires and help people.",
+  "spoken": "When I grow up, I want to be a firefighter. I'll have boots and a red helmet. I'll stop fires and help people.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "firefighter_intro_N.mp3",
+  "dur": 8.14,
+  "wpm": 170,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a firefighter. I'll have boots and a red helmet. I'll stop fires and help people.",
+   "When I grow up, I want to be a firefighter. I'll have boots and a red helmet. I'll stop fires and help people."
+  ],
+  "lufs": -17.6,
+  "peak": -1.7,
+  "review": "unreviewed"
+ },
+ "firefighter.c_N": {
+  "cue": "firefighter.c",
+  "take": "N",
+  "role": "firefighter",
+  "display": "I'm wearing a red helmet and boots.",
+  "spoken": "I'm wearing a red helmet and boots.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "firefighter_c_N.mp3",
+  "dur": 2.36,
+  "wpm": 178,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a red helmet and boots.",
+   "I'm wearing a red helmet and boots."
+  ],
+  "lufs": -23.7,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "firefighter.h_N": {
+  "cue": "firefighter.h",
+  "take": "N",
+  "role": "firefighter",
+  "display": "What are you wearing, Police Officer?",
+  "spoken": "What are you wearing, Police Officer?",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "firefighter_h_N.mp3",
+  "dur": 2.14,
+  "wpm": 168,
+  "asr_wer": 0.0,
+  "heard": [
+   "What are you wearing, police officer?",
+   "What are you wearing, police officer?"
+  ],
+  "lufs": -21.7,
+  "peak": -1.7,
+  "review": "unreviewed"
+ },
+ "police.a": {
+  "cue": "police.a",
+  "take": "chunk",
+  "role": "police",
+  "display": "a police officer",
+  "spoken": "a police officer.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "police_a.mp3",
+  "dur": 1.56,
+  "wpm": 116,
+  "asr_wer": 0.0,
+  "heard": [
+   "A police officer.",
+   "A police officer."
+  ],
+  "lufs": -20.4,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "police.want": {
+  "cue": "police.want",
+  "take": "chunk",
+  "role": "police",
+  "display": "I want to be a police officer.",
+  "spoken": "I want to be a police officer.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "police_want.mp3",
+  "dur": 2.33,
+  "wpm": 180,
+  "asr_wer": 0.0,
+  "heard": [
+   "I want to be a police officer.",
+   "I want to be a police officer."
+  ],
+  "lufs": -21.4,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "police.prop": {
+  "cue": "police.prop",
+  "take": "chunk",
+  "role": "police",
+  "display": "a badge",
+  "spoken": "a badge.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "police_prop.mp3",
+  "dur": 1.07,
+  "wpm": 112,
+  "asr_wer": 0.0,
+  "heard": [
+   "a badge",
+   "A badge."
+  ],
+  "lufs": -18.6,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "police.act": {
+  "cue": "police.act",
+  "take": "chunk",
+  "role": "police",
+  "display": "help keep you safe",
+  "spoken": "help keep you safe.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "police_act.mp3",
+  "dur": 1.58,
+  "wpm": 152,
+  "asr_wer": 0.0,
+  "heard": [
+   "Help keep you safe.",
+   "Help keep you safe."
+  ],
+  "lufs": -17.5,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "police.cost": {
+  "cue": "police.cost",
+  "take": "chunk",
+  "role": "police",
+  "display": "a police officer's uniform",
+  "spoken": "a police officer's uniform.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "police_cost.mp3",
+  "dur": 2.47,
+  "wpm": 97,
+  "asr_wer": 0.0,
+  "heard": [
+   "A police officer's uniform.",
+   "A police officer's uniform"
+  ],
+  "lufs": -21.4,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "police.l1_L": {
+  "cue": "police.l1",
+  "take": "L",
+  "role": "police",
+  "display": "When I grow up, I want to be a police officer.",
+  "spoken": "When I grow up, I want to be a police officer.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "police_l1_L.mp3",
+  "dur": 3.86,
+  "wpm": 171,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a police officer.",
+   "When I grow up, I want to be a police officer."
+  ],
+  "lufs": -17.3,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "police.l2_L": {
+  "cue": "police.l2",
+  "take": "L",
+  "role": "police",
+  "display": "I'll have a badge.",
+  "spoken": "I'll have a badge.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "police_l2_L.mp3",
+  "dur": 1.39,
+  "wpm": 173,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have a badge.",
+   "I'll have a badge."
+  ],
+  "lufs": -18.8,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "police.l3_L": {
+  "cue": "police.l3",
+  "take": "L",
+  "role": "police",
+  "display": "I'll help keep you safe.",
+  "spoken": "I'll help keep you safe.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "police_l3_L.mp3",
+  "dur": 1.86,
+  "wpm": 162,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll help keep you safe.",
+   "I'll help keep you safe."
+  ],
+  "lufs": -17.8,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "police.intro_L": {
+  "cue": "police.intro",
+  "take": "L",
+  "role": "police",
+  "display": "When I grow up, I want to be a police officer. I'll have a badge. I'll help keep you safe.",
+  "spoken": "When I grow up, I want to be a police officer. I'll have a badge. I'll help keep you safe.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "police_intro_L.mp3",
+  "dur": 8.5,
+  "wpm": 141,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a police officer. I'll have a badge. I'll help keep you safe.",
+   "When I grow up, I want to be a police officer I'll have a badge. I'll help keep you safe."
+  ],
+  "lufs": -17.3,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "police.c_L": {
+  "cue": "police.c",
+  "take": "L",
+  "role": "police",
+  "display": "I'm wearing a police officer's uniform.",
+  "spoken": "I'm wearing a police officer's uniform.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "police_c_L.mp3",
+  "dur": 3.14,
+  "wpm": 115,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a police officer's uniform.",
+   "I'm wearing a police officer's uniform."
+  ],
+  "lufs": -17.0,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "police.h_L": {
+  "cue": "police.h",
+  "take": "L",
+  "role": "police",
+  "display": "What about you, Pilot?",
+  "spoken": "What about you, Pilot?",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "police_h_L.mp3",
+  "dur": 1.77,
+  "wpm": 136,
+  "asr_wer": 0.0,
+  "heard": [
+   "What about you, pilot?",
+   "What about you, Pilot?"
+  ],
+  "lufs": -18.3,
+  "peak": -2.2,
+  "review": "unreviewed"
+ },
+ "police.l1_N": {
+  "cue": "police.l1",
+  "take": "N",
+  "role": "police",
+  "display": "When I grow up, I want to be a police officer.",
+  "spoken": "When I grow up, I want to be a police officer.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "police_l1_N.mp3",
+  "dur": 2.84,
+  "wpm": 233,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a police officer.",
+   "When I grow up, I want to be a police officer."
+  ],
+  "lufs": -18.6,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "police.l2_N": {
+  "cue": "police.l2",
+  "take": "N",
+  "role": "police",
+  "display": "I'll have a badge.",
+  "spoken": "I'll have a badge.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "police_l2_N.mp3",
+  "dur": 0.98,
+  "wpm": 245,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have a badge",
+   "I'll have a badge."
+  ],
+  "lufs": -18.3,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "police.l3_N": {
+  "cue": "police.l3",
+  "take": "N",
+  "role": "police",
+  "display": "I'll help keep you safe.",
+  "spoken": "I'll help keep you safe.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "police_l3_N.mp3",
+  "dur": 1.45,
+  "wpm": 207,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll help keep you safe.",
+   "I'll help keep you safe."
+  ],
+  "lufs": -18.2,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "police.intro_N": {
+  "cue": "police.intro",
+  "take": "N",
+  "role": "police",
+  "display": "When I grow up, I want to be a police officer. I'll have a badge. I'll help keep you safe.",
+  "spoken": "When I grow up, I want to be a police officer. I'll have a badge. I'll help keep you safe.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "police_intro_N.mp3",
+  "dur": 5.99,
+  "wpm": 200,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a police officer. I'll have a badge. I'll help keep you safe.",
+   "When I grow up, I want to be a police officer. I'll have a badge. I'll help keep you safe."
+  ],
+  "lufs": -16.9,
+  "peak": -1.7,
+  "review": "unreviewed"
+ },
+ "police.c_N": {
+  "cue": "police.c",
+  "take": "N",
+  "role": "police",
+  "display": "I'm wearing a police officer's uniform.",
+  "spoken": "I'm wearing a police officer's uniform.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "police_c_N.mp3",
+  "dur": 2.41,
+  "wpm": 149,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a police officer's uniform.",
+   "I'm wearing a police officer's uniform."
+  ],
+  "lufs": -21.5,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "police.h_N": {
+  "cue": "police.h",
+  "take": "N",
+  "role": "police",
+  "display": "What about you, Pilot?",
+  "spoken": "What about you, Pilot?",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "police_h_N.mp3",
+  "dur": 1.34,
+  "wpm": 179,
+  "asr_wer": 0.0,
+  "heard": [
+   "What about you, pilot?",
+   "What about you, pilot?"
+  ],
+  "lufs": -18.4,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "pilot.a": {
+  "cue": "pilot.a",
+  "take": "chunk",
+  "role": "pilot",
+  "display": "a pilot",
+  "spoken": "a pilot.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "pilot_a.mp3",
+  "dur": 1.09,
+  "wpm": 110,
+  "asr_wer": 0.5,
+  "heard": [
+   "The pilot.",
+   "The pilot"
+  ],
+  "lufs": -18.9,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "pilot.want": {
+  "cue": "pilot.want",
+  "take": "chunk",
+  "role": "pilot",
+  "display": "I want to be a pilot.",
+  "spoken": "I want to be a pilot.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "pilot_want.mp3",
+  "dur": 1.88,
+  "wpm": 192,
+  "asr_wer": 0.0,
+  "heard": [
+   "I want to be a pilot.",
+   "I want to be a pilot."
+  ],
+  "lufs": -18.2,
+  "peak": -1.7,
+  "review": "unreviewed"
+ },
+ "pilot.prop": {
+  "cue": "pilot.prop",
+  "take": "chunk",
+  "role": "pilot",
+  "display": "a plane",
+  "spoken": "a plane.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "pilot_prop.mp3",
+  "dur": 1.07,
+  "wpm": 112,
+  "asr_wer": 0.5,
+  "heard": [
+   "The plane.",
+   "The plane."
+  ],
+  "lufs": -19.4,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "pilot.act": {
+  "cue": "pilot.act",
+  "take": "chunk",
+  "role": "pilot",
+  "display": "high in the sky",
+  "spoken": "high in the sky.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "pilot_act.mp3",
+  "dur": 1.49,
+  "wpm": 161,
+  "asr_wer": 0.0,
+  "heard": [
+   "high in the sky",
+   "High in the sky."
+  ],
+  "lufs": -16.4,
+  "peak": -3.3,
+  "review": "unreviewed"
+ },
+ "pilot.cost": {
+  "cue": "pilot.cost",
+  "take": "chunk",
+  "role": "pilot",
+  "display": "a pilot's hat and sunglasses",
+  "spoken": "a pilot's hat and sunglasses.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "pilot_cost.mp3",
+  "dur": 2.47,
+  "wpm": 121,
+  "asr_wer": 0.0,
+  "heard": [
+   "A pilot's hat and sunglasses",
+   "A pilot's hat and sunglasses."
+  ],
+  "lufs": -23.4,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "pilot.l1_L": {
+  "cue": "pilot.l1",
+  "take": "L",
+  "role": "pilot",
+  "display": "When I grow up, I want to be a pilot.",
+  "spoken": "When I grow up, I want to be a pilot.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "pilot_l1_L.mp3",
+  "dur": 3.11,
+  "wpm": 193,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a pilot.",
+   "When I grow up, I want to be a pilot."
+  ],
+  "lufs": -16.8,
+  "peak": -1.5,
+  "review": "unreviewed"
+ },
+ "pilot.l2_L": {
+  "cue": "pilot.l2",
+  "take": "L",
+  "role": "pilot",
+  "display": "I'll have a plane.",
+  "spoken": "I'll have a plane.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "pilot_l2_L.mp3",
+  "dur": 1.51,
+  "wpm": 159,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have a plane.",
+   "I'll have a plane."
+  ],
+  "lufs": -18.7,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "pilot.l3_L": {
+  "cue": "pilot.l3",
+  "take": "L",
+  "role": "pilot",
+  "display": "I'll fly high in the sky.",
+  "spoken": "I'll fly high in the sky.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "pilot_l3_L.mp3",
+  "dur": 1.96,
+  "wpm": 184,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll fly high in the sky.",
+   "I'll fly high in the sky."
+  ],
+  "lufs": -23.2,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "pilot.intro_L": {
+  "cue": "pilot.intro",
+  "take": "L",
+  "role": "pilot",
+  "display": "When I grow up, I want to be a pilot. I'll have a plane. I'll fly high in the sky.",
+  "spoken": "When I grow up, I want to be a pilot. I'll have a plane. I'll fly high in the sky.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "pilot_intro_L.mp3",
+  "dur": 7.99,
+  "wpm": 150,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a pilot. I'll have a plane. I'll fly high in the sky.",
+   "When I grow up, I want to be a pilot. I'll have a plane. I'll fly high in the sky."
+  ],
+  "lufs": -17.6,
+  "peak": -1.7,
+  "review": "unreviewed"
+ },
+ "pilot.c_L": {
+  "cue": "pilot.c",
+  "take": "L",
+  "role": "pilot",
+  "display": "I'm wearing a pilot's hat and sunglasses.",
+  "spoken": "I'm wearing a pilot's hat and sunglasses.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "pilot_c_L.mp3",
+  "dur": 3.05,
+  "wpm": 138,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a pilot's hat and sunglasses.",
+   "I'm wearing a pilot's hat and sunglasses."
+  ],
+  "lufs": -17.5,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "pilot.h_L": {
+  "cue": "pilot.h",
+  "take": "L",
+  "role": "pilot",
+  "display": "What about you, Lawyer?",
+  "spoken": "What about you, Lawyer?",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "pilot_h_L.mp3",
+  "dur": 1.63,
+  "wpm": 148,
+  "asr_wer": 0.25,
+  "heard": [
+   "What about you's lawyer?",
+   "What about you's lawyer?"
+  ],
+  "lufs": -17.6,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "pilot.l1_N": {
+  "cue": "pilot.l1",
+  "take": "N",
+  "role": "pilot",
+  "display": "When I grow up, I want to be a pilot.",
+  "spoken": "When I grow up, I want to be a pilot.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "pilot_l1_N.mp3",
+  "dur": 2.41,
+  "wpm": 249,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a pilot.",
+   "When I grow up, I want to be a pilot."
+  ],
+  "lufs": -19.7,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "pilot.l2_N": {
+  "cue": "pilot.l2",
+  "take": "N",
+  "role": "pilot",
+  "display": "I'll have a plane.",
+  "spoken": "I'll have a plane.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "pilot_l2_N.mp3",
+  "dur": 1.14,
+  "wpm": 210,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have a plane.",
+   "I'll have a plane."
+  ],
+  "lufs": -18.2,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "pilot.l3_N": {
+  "cue": "pilot.l3",
+  "take": "N",
+  "role": "pilot",
+  "display": "I'll fly high in the sky.",
+  "spoken": "I'll fly high in the sky.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "pilot_l3_N.mp3",
+  "dur": 1.49,
+  "wpm": 241,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll fly high in the sky.",
+   "I'll fly high in the sky."
+  ],
+  "lufs": -21.7,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "pilot.intro_N": {
+  "cue": "pilot.intro",
+  "take": "N",
+  "role": "pilot",
+  "display": "When I grow up, I want to be a pilot. I'll have a plane. I'll fly high in the sky.",
+  "spoken": "When I grow up, I want to be a pilot. I'll have a plane. I'll fly high in the sky.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "pilot_intro_N.mp3",
+  "dur": 5.76,
+  "wpm": 208,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a pilot. I'll have a plane. I'll fly high in the sky.",
+   "When I grow up, I want to be a pilot. I'll have a plane. I'll fly high in the sky."
+  ],
+  "lufs": -17.4,
+  "peak": -1.6,
+  "review": "unreviewed"
+ },
+ "pilot.c_N": {
+  "cue": "pilot.c",
+  "take": "N",
+  "role": "pilot",
+  "display": "I'm wearing a pilot's hat and sunglasses.",
+  "spoken": "I'm wearing a pilot's hat and sunglasses.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "pilot_c_N.mp3",
+  "dur": 2.33,
+  "wpm": 181,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a pilot's hat and sunglasses.",
+   "I'm wearing a pilot's hat and sunglasses."
+  ],
+  "lufs": -20.6,
+  "peak": -1.7,
+  "review": "unreviewed"
+ },
+ "pilot.h_N": {
+  "cue": "pilot.h",
+  "take": "N",
+  "role": "pilot",
+  "display": "What about you, Lawyer?",
+  "spoken": "What about you, Lawyer?",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "pilot_h_N.mp3",
+  "dur": 1.23,
+  "wpm": 195,
+  "asr_wer": 0.25,
+  "heard": [
+   "What about you, liar?",
+   "What about Hughes Lawyer?"
+  ],
+  "lufs": -17.2,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "lawyer.a": {
+  "cue": "lawyer.a",
+  "take": "chunk",
+  "role": "lawyer",
+  "display": "a lawyer",
+  "spoken": "a lawyer.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "lawyer_a.mp3",
+  "dur": 1.29,
+  "wpm": 93,
+  "asr_wer": 0.0,
+  "heard": [
+   "A lawyer",
+   "a lawyer."
+  ],
+  "lufs": -19.6,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "lawyer.want": {
+  "cue": "lawyer.want",
+  "take": "chunk",
+  "role": "lawyer",
+  "display": "I want to be a lawyer.",
+  "spoken": "I want to be a lawyer.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "lawyer_want.mp3",
+  "dur": 2.04,
+  "wpm": 177,
+  "asr_wer": 0.0,
+  "heard": [
+   "I want to be a lawyer.",
+   "I want to be a lawyer."
+  ],
+  "lufs": -19.6,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "lawyer.prop": {
+  "cue": "lawyer.prop",
+  "take": "chunk",
+  "role": "lawyer",
+  "display": "a briefcase",
+  "spoken": "a briefcase.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "lawyer_prop.mp3",
+  "dur": 1.58,
+  "wpm": 76,
+  "asr_wer": 1.0,
+  "heard": [
+   "A brief case.",
+   "A brief case."
+  ],
+  "lufs": -20.9,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "lawyer.act": {
+  "cue": "lawyer.act",
+  "take": "chunk",
+  "role": "lawyer",
+  "display": "help people solve problems",
+  "spoken": "help people solve problems.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "lawyer_act.mp3",
+  "dur": 2.69,
+  "wpm": 89,
+  "asr_wer": 0.0,
+  "heard": [
+   "Help people solve problems.",
+   "Help people solve problems."
+  ],
+  "lufs": -22.0,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "lawyer.cost": {
+  "cue": "lawyer.cost",
+  "take": "chunk",
+  "role": "lawyer",
+  "display": "a black coat",
+  "spoken": "a black coat.",
+  "voice": "am_michael",
+  "speed": 0.64,
+  "file": "lawyer_cost.mp3",
+  "dur": 1.84,
+  "wpm": 98,
+  "asr_wer": 0.0,
+  "heard": [
+   "A black coat.",
+   "A black coat."
+  ],
+  "lufs": -18.0,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "lawyer.l1_L": {
+  "cue": "lawyer.l1",
+  "take": "L",
+  "role": "lawyer",
+  "display": "When I grow up, I want to be a lawyer.",
+  "spoken": "When I grow up, I want to be a lawyer.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "lawyer_l1_L.mp3",
+  "dur": 3.4,
+  "wpm": 177,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a lawyer.",
+   "When I grow up I want to be a lawyer."
+  ],
+  "lufs": -16.9,
+  "peak": -1.5,
+  "review": "unreviewed"
+ },
+ "lawyer.l2_L": {
+  "cue": "lawyer.l2",
+  "take": "L",
+  "role": "lawyer",
+  "display": "I'll have a briefcase.",
+  "spoken": "I'll have a briefcase.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "lawyer_l2_L.mp3",
+  "dur": 2.03,
+  "wpm": 118,
+  "asr_wer": 0.4,
+  "heard": [
+   "I'll have a brief case.",
+   "I'll have a brief case."
+  ],
+  "lufs": -21.4,
+  "peak": -2.2,
+  "review": "unreviewed"
+ },
+ "lawyer.l3_L": {
+  "cue": "lawyer.l3",
+  "take": "L",
+  "role": "lawyer",
+  "display": "I'll help people solve problems.",
+  "spoken": "I'll help people solve problems.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "lawyer_l3_L.mp3",
+  "dur": 3.0,
+  "wpm": 100,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll help people solve problems.",
+   "I'll help people solve problems."
+  ],
+  "lufs": -18.9,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "lawyer.intro_L": {
+  "cue": "lawyer.intro",
+  "take": "L",
+  "role": "lawyer",
+  "display": "When I grow up, I want to be a lawyer. I'll have a briefcase. I'll help people solve problems.",
+  "spoken": "When I grow up, I want to be a lawyer. I'll have a briefcase. I'll help people solve problems.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "lawyer_intro_L.mp3",
+  "dur": 9.82,
+  "wpm": 116,
+  "asr_wer": 0.1,
+  "heard": [
+   "When I grow up, I want to be a lawyer. I'll have a brief case. I'll help people solve problems.",
+   "When I grow up, I want to be a lawyer. I'll have a brief case. I'll help people solve problems."
+  ],
+  "lufs": -17.4,
+  "peak": -1.2,
+  "review": "unreviewed"
+ },
+ "lawyer.c_L": {
+  "cue": "lawyer.c",
+  "take": "L",
+  "role": "lawyer",
+  "display": "I'm wearing a black coat.",
+  "spoken": "I'm wearing a black coat.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "lawyer_c_L.mp3",
+  "dur": 2.27,
+  "wpm": 132,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a black coat.",
+   "I'm wearing a black coat."
+  ],
+  "lufs": -20.8,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "lawyer.h_L": {
+  "cue": "lawyer.h",
+  "take": "L",
+  "role": "lawyer",
+  "display": "What are you wearing, Engineer?",
+  "spoken": "What are you wearing, Engineer?",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "lawyer_h_L.mp3",
+  "dur": 2.44,
+  "wpm": 123,
+  "asr_wer": 0.0,
+  "heard": [
+   "What are you wearing, engineer?",
+   "What are you wearing, engineer?"
+  ],
+  "lufs": -23.4,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "lawyer.l1_N": {
+  "cue": "lawyer.l1",
+  "take": "N",
+  "role": "lawyer",
+  "display": "When I grow up, I want to be a lawyer.",
+  "spoken": "When I grow up, I want to be a lawyer.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "lawyer_l1_N.mp3",
+  "dur": 2.51,
+  "wpm": 239,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a lawyer.",
+   "When I grow up, I want to be a lawyer."
+  ],
+  "lufs": -23.6,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "lawyer.l2_N": {
+  "cue": "lawyer.l2",
+  "take": "N",
+  "role": "lawyer",
+  "display": "I'll have a briefcase.",
+  "spoken": "I'll have a briefcase.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "lawyer_l2_N.mp3",
+  "dur": 1.56,
+  "wpm": 154,
+  "asr_wer": 0.4,
+  "heard": [
+   "I'll have a brief case.",
+   "I'll have a briefcase."
+  ],
+  "lufs": -22.0,
+  "peak": -2.2,
+  "review": "unreviewed"
+ },
+ "lawyer.l3_N": {
+  "cue": "lawyer.l3",
+  "take": "N",
+  "role": "lawyer",
+  "display": "I'll help people solve problems.",
+  "spoken": "I'll help people solve problems.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "lawyer_l3_N.mp3",
+  "dur": 2.19,
+  "wpm": 137,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll help people solve problems.",
+   "I'll help people solve problems."
+  ],
+  "lufs": -19.3,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "lawyer.intro_N": {
+  "cue": "lawyer.intro",
+  "take": "N",
+  "role": "lawyer",
+  "display": "When I grow up, I want to be a lawyer. I'll have a briefcase. I'll help people solve problems.",
+  "spoken": "When I grow up, I want to be a lawyer. I'll have a briefcase. I'll help people solve problems.",
+  "voice": "am_michael",
+  "speed": 0.84,
+  "file": "lawyer_intro_N.mp3",
+  "dur": 7.38,
+  "wpm": 154,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a lawyer. I'll have a briefcase. I'll help people solve problems.",
+   "When I grow up, I want to be a lawyer. I'll have a briefcase. I'll help people solve problems."
+  ],
+  "lufs": -17.5,
+  "peak": -1.7,
+  "review": "unreviewed"
+ },
+ "lawyer.c_N": {
+  "cue": "lawyer.c",
+  "take": "N",
+  "role": "lawyer",
+  "display": "I'm wearing a black coat.",
+  "spoken": "I'm wearing a black coat.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "lawyer_c_N.mp3",
+  "dur": 1.74,
+  "wpm": 173,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a black coat.",
+   "I'm wearing a black coat."
+  ],
+  "lufs": -20.6,
+  "peak": -1.7,
+  "review": "unreviewed"
+ },
+ "lawyer.h_N": {
+  "cue": "lawyer.h",
+  "take": "N",
+  "role": "lawyer",
+  "display": "What are you wearing, Engineer?",
+  "spoken": "What are you wearing, Engineer?",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "lawyer_h_N.mp3",
+  "dur": 1.82,
+  "wpm": 165,
+  "asr_wer": 0.0,
+  "heard": [
+   "What are you wearing, Engineer?",
+   "What are you wearing, engineer?"
+  ],
+  "lufs": -22.7,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "artist.a": {
+  "cue": "artist.a",
+  "take": "chunk",
+  "role": "artist",
+  "display": "an artist",
+  "spoken": "an artist.",
+  "voice": "af_bella",
+  "speed": 0.6799999999999999,
+  "file": "artist_a.mp3",
+  "dur": 1.28,
+  "wpm": 94,
+  "asr_wer": 0.0,
+  "heard": [
+   "an artist.",
+   "an artist."
+  ],
+  "lufs": -16.4,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "artist.want": {
+  "cue": "artist.want",
+  "take": "chunk",
+  "role": "artist",
+  "display": "I want to be an artist.",
+  "spoken": "I want to be an artist.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "artist_want.mp3",
+  "dur": 1.88,
+  "wpm": 191,
+  "asr_wer": 0.0,
+  "heard": [
+   "I want to be an artist.",
+   "I want to be an artist."
+  ],
+  "lufs": -19.4,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "artist.prop": {
+  "cue": "artist.prop",
+  "take": "chunk",
+  "role": "artist",
+  "display": "colored pencils",
+  "spoken": "colored pencils.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "artist_prop.mp3",
+  "dur": 1.56,
+  "wpm": 77,
+  "asr_wer": 0.0,
+  "heard": [
+   "Colored pencils",
+   "colored pencils."
+  ],
+  "lufs": -18.0,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "artist.act": {
+  "cue": "artist.act",
+  "take": "chunk",
+  "role": "artist",
+  "display": "draw beautiful pictures",
+  "spoken": "draw beautiful pictures.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "artist_act.mp3",
+  "dur": 2.07,
+  "wpm": 87,
+  "asr_wer": 0.0,
+  "heard": [
+   "Draw beautiful pictures.",
+   "Draw beautiful pictures."
+  ],
+  "lufs": -19.0,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "artist.cost": {
+  "cue": "artist.cost",
+  "take": "chunk",
+  "role": "artist",
+  "display": "a white coat",
+  "spoken": "a white coat.",
+  "voice": "af_bella",
+  "speed": 0.6799999999999999,
+  "file": "artist_cost.mp3",
+  "dur": 1.37,
+  "wpm": 132,
+  "asr_wer": 0.0,
+  "heard": [
+   "a white coat.",
+   "A white coat."
+  ],
+  "lufs": -17.5,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "artist.l1_L": {
+  "cue": "artist.l1",
+  "take": "L",
+  "role": "artist",
+  "display": "When I grow up, I want to be an artist.",
+  "spoken": "When I grow up, I want to be an artist.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "artist_l1_L.mp3",
+  "dur": 3.24,
+  "wpm": 185,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be an artist.",
+   "When I grow up, I want to be an artist."
+  ],
+  "lufs": -16.9,
+  "peak": -1.7,
+  "review": "unreviewed"
+ },
+ "artist.l2_L": {
+  "cue": "artist.l2",
+  "take": "L",
+  "role": "artist",
+  "display": "I'll have colored pencils.",
+  "spoken": "I'll have colored pencils.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "artist_l2_L.mp3",
+  "dur": 1.99,
+  "wpm": 121,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have colored pencils.",
+   "I'll have colored pencils."
+  ],
+  "lufs": -22.3,
+  "peak": -2.4,
+  "review": "unreviewed"
+ },
+ "artist.l3_L": {
+  "cue": "artist.l3",
+  "take": "L",
+  "role": "artist",
+  "display": "I love to draw beautiful pictures.",
+  "spoken": "I love to draw beautiful pictures.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "artist_l3_L.mp3",
+  "dur": 2.82,
+  "wpm": 128,
+  "asr_wer": 0.0,
+  "heard": [
+   "I love to draw beautiful pictures.",
+   "I love to draw beautiful pictures."
+  ],
+  "lufs": -21.5,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "artist.intro_L": {
+  "cue": "artist.intro",
+  "take": "L",
+  "role": "artist",
+  "display": "When I grow up, I want to be an artist. I'll have colored pencils. I love to draw beautiful pictures.",
+  "spoken": "When I grow up, I want to be an artist. I'll have colored pencils. I love to draw beautiful pictures.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "artist_intro_L.mp3",
+  "dur": 9.46,
+  "wpm": 127,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be an artist. I'll have colored pencils. I love to draw beautiful pictures.",
+   "When I grow up, I want to be an artist. I'll have colored pencils. I love to draw beautiful pictures."
+  ],
+  "lufs": -17.8,
+  "peak": -1.7,
+  "review": "unreviewed"
+ },
+ "artist.c_L": {
+  "cue": "artist.c",
+  "take": "L",
+  "role": "artist",
+  "display": "I'm wearing casual clothes with a white coat to stay clean.",
+  "spoken": "I'm wearing casual clothes with a white coat to stay clean.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "artist_c_L.mp3",
+  "dur": 4.42,
+  "wpm": 149,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing casual clothes with a white coat to stay clean.",
+   "I'm wearing casual clothes with a white coat to stay clean."
+  ],
+  "lufs": -17.8,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "artist.h_L": {
+  "cue": "artist.h",
+  "take": "L",
+  "role": "artist",
+  "display": "What about you, Scientist?",
+  "spoken": "What about you, Scientist?",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "artist_h_L.mp3",
+  "dur": 2.15,
+  "wpm": 111,
+  "asr_wer": 0.0,
+  "heard": [
+   "What about you, scientist?",
+   "What about you, scientist?"
+  ],
+  "lufs": -19.1,
+  "peak": -2.7,
+  "review": "unreviewed"
+ },
+ "artist.l1_N": {
+  "cue": "artist.l1",
+  "take": "N",
+  "role": "artist",
+  "display": "When I grow up, I want to be an artist.",
+  "spoken": "When I grow up, I want to be an artist.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "artist_l1_N.mp3",
+  "dur": 2.52,
+  "wpm": 238,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be an artist.",
+   "When I grow up, I want to be an artist."
+  ],
+  "lufs": -19.0,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "artist.l2_N": {
+  "cue": "artist.l2",
+  "take": "N",
+  "role": "artist",
+  "display": "I'll have colored pencils.",
+  "spoken": "I'll have colored pencils.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "artist_l2_N.mp3",
+  "dur": 1.6,
+  "wpm": 150,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have colored pencils.",
+   "I'll have colored pencils."
+  ],
+  "lufs": -19.2,
+  "peak": -2.5,
+  "review": "unreviewed"
+ },
+ "artist.l3_N": {
+  "cue": "artist.l3",
+  "take": "N",
+  "role": "artist",
+  "display": "I love to draw beautiful pictures.",
+  "spoken": "I love to draw beautiful pictures.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "artist_l3_N.mp3",
+  "dur": 2.22,
+  "wpm": 162,
+  "asr_wer": 0.0,
+  "heard": [
+   "I love to draw beautiful pictures.",
+   "I love to draw beautiful pictures."
+  ],
+  "lufs": -19.0,
+  "peak": -1.7,
+  "review": "unreviewed"
+ },
+ "artist.intro_N": {
+  "cue": "artist.intro",
+  "take": "N",
+  "role": "artist",
+  "display": "When I grow up, I want to be an artist. I'll have colored pencils. I love to draw beautiful pictures.",
+  "spoken": "When I grow up, I want to be an artist. I'll have colored pencils. I love to draw beautiful pictures.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "artist_intro_N.mp3",
+  "dur": 7.06,
+  "wpm": 170,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be an artist. I'll have colored pencils. I love to draw beautiful pictures.",
+   "When I grow up, I want to be an artist. I'll have colored pencils. I love to draw beautiful pictures."
+  ],
+  "lufs": -17.2,
+  "peak": -1.4,
+  "review": "unreviewed"
+ },
+ "artist.c_N": {
+  "cue": "artist.c",
+  "take": "N",
+  "role": "artist",
+  "display": "I'm wearing casual clothes with a white coat to stay clean.",
+  "spoken": "I'm wearing casual clothes with a white coat to stay clean.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "artist_c_N.mp3",
+  "dur": 3.41,
+  "wpm": 193,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing casual clothes with a white coat to stay clean.",
+   "I'm wearing casual clothes with a white coat to stay clean."
+  ],
+  "lufs": -17.6,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "artist.h_N": {
+  "cue": "artist.h",
+  "take": "N",
+  "role": "artist",
+  "display": "What about you, Scientist?",
+  "spoken": "What about you, Scientist?",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "artist_h_N.mp3",
+  "dur": 1.64,
+  "wpm": 146,
+  "asr_wer": 0.0,
+  "heard": [
+   "What about you, scientist?",
+   "What about you, scientist?"
+  ],
+  "lufs": -18.8,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "scientist.a": {
+  "cue": "scientist.a",
+  "take": "chunk",
+  "role": "scientist",
+  "display": "a scientist",
+  "spoken": "a scientist.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "scientist_a.mp3",
+  "dur": 1.39,
+  "wpm": 87,
+  "asr_wer": 0.0,
+  "heard": [
+   "A scientist.",
+   "a scientist."
+  ],
+  "lufs": -22.3,
+  "peak": -2.2,
+  "review": "unreviewed"
+ },
+ "scientist.want": {
+  "cue": "scientist.want",
+  "take": "chunk",
+  "role": "scientist",
+  "display": "I want to be a scientist.",
+  "spoken": "I want to be a scientist.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "scientist_want.mp3",
+  "dur": 1.98,
+  "wpm": 182,
+  "asr_wer": 0.0,
+  "heard": [
+   "I want to be a scientist.",
+   "I want to be a scientist."
+  ],
+  "lufs": -22.5,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "scientist.prop": {
+  "cue": "scientist.prop",
+  "take": "chunk",
+  "role": "scientist",
+  "display": "a microscope",
+  "spoken": "a microscope.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "scientist_prop.mp3",
+  "dur": 1.37,
+  "wpm": 88,
+  "asr_wer": 0.0,
+  "heard": [
+   "A microscope.",
+   "A microscope."
+  ],
+  "lufs": -17.3,
+  "peak": -2.2,
+  "review": "unreviewed"
+ },
+ "scientist.act": {
+  "cue": "scientist.act",
+  "take": "chunk",
+  "role": "scientist",
+  "display": "look at tiny things",
+  "spoken": "look at tiny things.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "scientist_act.mp3",
+  "dur": 1.66,
+  "wpm": 144,
+  "asr_wer": 0.0,
+  "heard": [
+   "Look at tiny things.",
+   "Look at tiny things."
+  ],
+  "lufs": -18.6,
+  "peak": -2.2,
+  "review": "unreviewed"
+ },
+ "scientist.cost": {
+  "cue": "scientist.cost",
+  "take": "chunk",
+  "role": "scientist",
+  "display": "a lab coat and safety goggles",
+  "spoken": "a lab coat and safety goggles.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "scientist_cost.mp3",
+  "dur": 2.41,
+  "wpm": 149,
+  "asr_wer": 0.0,
+  "heard": [
+   "a lab coat and safety goggles.",
+   "A lab coat and safety goggles."
+  ],
+  "lufs": -22.0,
+  "peak": -2.3,
+  "review": "unreviewed"
+ },
+ "scientist.l1_L": {
+  "cue": "scientist.l1",
+  "take": "L",
+  "role": "scientist",
+  "display": "When I grow up, I want to be a scientist.",
+  "spoken": "When I grow up, I want to be a scientist.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "scientist_l1_L.mp3",
+  "dur": 3.35,
+  "wpm": 179,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a scientist.",
+   "When I grow up, I want to be a scientist."
+  ],
+  "lufs": -17.1,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "scientist.l2_L": {
+  "cue": "scientist.l2",
+  "take": "L",
+  "role": "scientist",
+  "display": "I'll have a microscope.",
+  "spoken": "I'll have a microscope.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "scientist_l2_L.mp3",
+  "dur": 1.85,
+  "wpm": 130,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have a microscope.",
+   "I'll have a microscope."
+  ],
+  "lufs": -18.4,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "scientist.l3_L": {
+  "cue": "scientist.l3",
+  "take": "L",
+  "role": "scientist",
+  "display": "I'll look at tiny things.",
+  "spoken": "I'll look at tiny things.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "scientist_l3_L.mp3",
+  "dur": 1.88,
+  "wpm": 159,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll look at tiny things.",
+   "I'll look at tiny things."
+  ],
+  "lufs": -21.0,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "scientist.intro_L": {
+  "cue": "scientist.intro",
+  "take": "L",
+  "role": "scientist",
+  "display": "When I grow up, I want to be a scientist. I'll have a microscope. I'll look at tiny things.",
+  "spoken": "When I grow up, I want to be a scientist. I'll have a microscope. I'll look at tiny things.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "scientist_intro_L.mp3",
+  "dur": 8.48,
+  "wpm": 134,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a scientist. I'll have a microscope. I'll look at tiny things.",
+   "When I grow up, I want to be a scientist. I'll have a microscope. I'll look at tiny things."
+  ],
+  "lufs": -17.3,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "scientist.c_L": {
+  "cue": "scientist.c",
+  "take": "L",
+  "role": "scientist",
+  "display": "I'm wearing a lab coat and safety goggles.",
+  "spoken": "I'm wearing a lab coat and safety goggles.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "scientist_c_L.mp3",
+  "dur": 3.43,
+  "wpm": 140,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a lab coat and safety goggles.",
+   "I'm wearing a lab coat and safety goggles."
+  ],
+  "lufs": -17.0,
+  "peak": -2.7,
+  "review": "unreviewed"
+ },
+ "scientist.h_L": {
+  "cue": "scientist.h",
+  "take": "L",
+  "role": "scientist",
+  "display": "What about you, Nurse?",
+  "spoken": "What about you, Nurse?",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "scientist_h_L.mp3",
+  "dur": 1.58,
+  "wpm": 152,
+  "asr_wer": 0.0,
+  "heard": [
+   "What about you, Nurse?",
+   "What about you, nurse?"
+  ],
+  "lufs": -17.6,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "scientist.l1_N": {
+  "cue": "scientist.l1",
+  "take": "N",
+  "role": "scientist",
+  "display": "When I grow up, I want to be a scientist.",
+  "spoken": "When I grow up, I want to be a scientist.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "scientist_l1_N.mp3",
+  "dur": 2.71,
+  "wpm": 221,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a scientist.",
+   "When I grow up, I want to be a scientist."
+  ],
+  "lufs": -19.0,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "scientist.l2_N": {
+  "cue": "scientist.l2",
+  "take": "N",
+  "role": "scientist",
+  "display": "I'll have a microscope.",
+  "spoken": "I'll have a microscope.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "scientist_l2_N.mp3",
+  "dur": 1.38,
+  "wpm": 174,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have a microscope.",
+   "I'll have a microscope."
+  ],
+  "lufs": -16.4,
+  "peak": -2.2,
+  "review": "unreviewed"
+ },
+ "scientist.l3_N": {
+  "cue": "scientist.l3",
+  "take": "N",
+  "role": "scientist",
+  "display": "I'll look at tiny things.",
+  "spoken": "I'll look at tiny things.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "scientist_l3_N.mp3",
+  "dur": 1.51,
+  "wpm": 198,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll look at tiny things.",
+   "I'll look at tiny things."
+  ],
+  "lufs": -20.5,
+  "peak": -2.2,
+  "review": "unreviewed"
+ },
+ "scientist.intro_N": {
+  "cue": "scientist.intro",
+  "take": "N",
+  "role": "scientist",
+  "display": "When I grow up, I want to be a scientist. I'll have a microscope. I'll look at tiny things.",
+  "spoken": "When I grow up, I want to be a scientist. I'll have a microscope. I'll look at tiny things.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "scientist_intro_N.mp3",
+  "dur": 6.32,
+  "wpm": 180,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a scientist. I'll have a microscope. I'll look at tiny things.",
+   "When I grow up, I want to be a scientist. I'll have a microscope. I'll look at tiny things."
+  ],
+  "lufs": -16.9,
+  "peak": -1.5,
+  "review": "unreviewed"
+ },
+ "scientist.c_N": {
+  "cue": "scientist.c",
+  "take": "N",
+  "role": "scientist",
+  "display": "I'm wearing a lab coat and safety goggles.",
+  "spoken": "I'm wearing a lab coat and safety goggles.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "scientist_c_N.mp3",
+  "dur": 2.62,
+  "wpm": 183,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a lab coat and safety goggles.",
+   "I'm wearing a lab coat and safety goggles."
+  ],
+  "lufs": -19.9,
+  "peak": -1.7,
+  "review": "unreviewed"
+ },
+ "scientist.h_N": {
+  "cue": "scientist.h",
+  "take": "N",
+  "role": "scientist",
+  "display": "What about you, Nurse?",
+  "spoken": "What about you, Nurse?",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "scientist_h_N.mp3",
+  "dur": 1.26,
+  "wpm": 191,
+  "asr_wer": 0.0,
+  "heard": [
+   "What about you nurse?",
+   "What about you, nurse?"
+  ],
+  "lufs": -18.3,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "nurse.a": {
+  "cue": "nurse.a",
+  "take": "chunk",
+  "role": "nurse",
+  "display": "a nurse",
+  "spoken": "a nurse.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "nurse_a.mp3",
+  "dur": 1.26,
+  "wpm": 96,
+  "asr_wer": 0.0,
+  "heard": [
+   "a nurse",
+   "A nurse."
+  ],
+  "lufs": -18.1,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "nurse.want": {
+  "cue": "nurse.want",
+  "take": "chunk",
+  "role": "nurse",
+  "display": "I want to be a nurse.",
+  "spoken": "I want to be a nurse.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "nurse_want.mp3",
+  "dur": 1.94,
+  "wpm": 185,
+  "asr_wer": 0.0,
+  "heard": [
+   "I want to be a nurse.",
+   "I want to be a nurse."
+  ],
+  "lufs": -20.7,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "nurse.prop": {
+  "cue": "nurse.prop",
+  "take": "chunk",
+  "role": "nurse",
+  "display": "scissors",
+  "spoken": "scissors.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "nurse_prop.mp3",
+  "dur": 1.19,
+  "wpm": 50,
+  "asr_wer": 1.0,
+  "heard": [
+   "Assessors.",
+   "Assessors"
+  ],
+  "lufs": -19.4,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "nurse.act": {
+  "cue": "nurse.act",
+  "take": "chunk",
+  "role": "nurse",
+  "display": "take care of you",
+  "spoken": "take care of you.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "nurse_act.mp3",
+  "dur": 1.71,
+  "wpm": 140,
+  "asr_wer": 0.0,
+  "heard": [
+   "Take care of you.",
+   "Take care of you."
+  ],
+  "lufs": -19.1,
+  "peak": -1.7,
+  "review": "unreviewed"
+ },
+ "nurse.cost": {
+  "cue": "nurse.cost",
+  "take": "chunk",
+  "role": "nurse",
+  "display": "a green coat",
+  "spoken": "a green coat.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "nurse_cost.mp3",
+  "dur": 1.63,
+  "wpm": 111,
+  "asr_wer": 0.0,
+  "heard": [
+   "a green coat.",
+   "a green coat."
+  ],
+  "lufs": -19.3,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "nurse.l1_L": {
+  "cue": "nurse.l1",
+  "take": "L",
+  "role": "nurse",
+  "display": "When I grow up, I want to be a nurse.",
+  "spoken": "When I grow up, I want to be a nurse.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "nurse_l1_L.mp3",
+  "dur": 3.3,
+  "wpm": 182,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a nurse.",
+   "When I grow up, I want to be a nurse."
+  ],
+  "lufs": -16.7,
+  "peak": -1.2,
+  "review": "unreviewed"
+ },
+ "nurse.l2_L": {
+  "cue": "nurse.l2",
+  "take": "L",
+  "role": "nurse",
+  "display": "I'll have scissors.",
+  "spoken": "I'll have scissors.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "nurse_l2_L.mp3",
+  "dur": 1.79,
+  "wpm": 101,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have scissors.",
+   "I'll have scissors."
+  ],
+  "lufs": -19.6,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "nurse.l3_L": {
+  "cue": "nurse.l3",
+  "take": "L",
+  "role": "nurse",
+  "display": "I'll help the doctor and take care of you.",
+  "spoken": "I'll help the doctor and take care of you.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "nurse_l3_L.mp3",
+  "dur": 3.36,
+  "wpm": 161,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll help the doctor and take care of you.",
+   "I'll help the doctor and take care of you."
+  ],
+  "lufs": -17.9,
+  "peak": -1.6,
+  "review": "unreviewed"
+ },
+ "nurse.intro_L": {
+  "cue": "nurse.intro",
+  "take": "L",
+  "role": "nurse",
+  "display": "When I grow up, I want to be a nurse. I'll have scissors. I'll help the doctor and take care of you.",
+  "spoken": "When I grow up, I want to be a nurse. I'll have scissors. I'll help the doctor and take care of you.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "nurse_intro_L.mp3",
+  "dur": 9.85,
+  "wpm": 134,
+  "asr_wer": 0.04,
+  "heard": [
+   "When I grow up, I want to be a nurse. I'll have scissors. I'll help the doctor and take care of you.",
+   "When I grow up, I want to be a nurse. I'll have sisters. I'll help the doctor and take care of you."
+  ],
+  "lufs": -17.4,
+  "peak": -1.5,
+  "review": "unreviewed"
+ },
+ "nurse.c_L": {
+  "cue": "nurse.c",
+  "take": "L",
+  "role": "nurse",
+  "display": "I'm wearing a green coat.",
+  "spoken": "I'm wearing a green coat.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "nurse_c_L.mp3",
+  "dur": 2.22,
+  "wpm": 135,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a green coat.",
+   "I'm wearing a green coat."
+  ],
+  "lufs": -23.2,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "nurse.h_L": {
+  "cue": "nurse.h",
+  "take": "L",
+  "role": "nurse",
+  "display": "What are you wearing, Baker?",
+  "spoken": "What are you wearing, Baker?",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "nurse_h_L.mp3",
+  "dur": 2.17,
+  "wpm": 138,
+  "asr_wer": 0.0,
+  "heard": [
+   "What are you wearing, Baker?",
+   "What are you wearing, Baker?"
+  ],
+  "lufs": -22.9,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "nurse.l1_N": {
+  "cue": "nurse.l1",
+  "take": "N",
+  "role": "nurse",
+  "display": "When I grow up, I want to be a nurse.",
+  "spoken": "When I grow up, I want to be a nurse.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "nurse_l1_N.mp3",
+  "dur": 2.45,
+  "wpm": 245,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a nurse.",
+   "When I grow up, I want to be a nurse."
+  ],
+  "lufs": -18.8,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "nurse.l2_N": {
+  "cue": "nurse.l2",
+  "take": "N",
+  "role": "nurse",
+  "display": "I'll have scissors.",
+  "spoken": "I'll have scissors.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "nurse_l2_N.mp3",
+  "dur": 1.32,
+  "wpm": 136,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have scissors.",
+   "I'll have scissors."
+  ],
+  "lufs": -20.5,
+  "peak": -2.2,
+  "review": "unreviewed"
+ },
+ "nurse.l3_N": {
+  "cue": "nurse.l3",
+  "take": "N",
+  "role": "nurse",
+  "display": "I'll help the doctor and take care of you.",
+  "spoken": "I'll help the doctor and take care of you.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "nurse_l3_N.mp3",
+  "dur": 2.57,
+  "wpm": 210,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll help the doctor and take care of you.",
+   "I'll help the doctor and take care of you."
+  ],
+  "lufs": -21.4,
+  "peak": -1.7,
+  "review": "unreviewed"
+ },
+ "nurse.intro_N": {
+  "cue": "nurse.intro",
+  "take": "N",
+  "role": "nurse",
+  "display": "When I grow up, I want to be a nurse. I'll have scissors. I'll help the doctor and take care of you.",
+  "spoken": "When I grow up, I want to be a nurse. I'll have scissors. I'll help the doctor and take care of you.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "nurse_intro_N.mp3",
+  "dur": 7.07,
+  "wpm": 187,
+  "asr_wer": 0.04,
+  "heard": [
+   "When I grow up, I want to be a nurse. I'll have scissors. I'll help the doctor and take care of you.",
+   "When I grow up, I want to be a nurse. I'll have sisters. I'll help the doctor and take care of you."
+  ],
+  "lufs": -17.6,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "nurse.c_N": {
+  "cue": "nurse.c",
+  "take": "N",
+  "role": "nurse",
+  "display": "I'm wearing a green coat.",
+  "spoken": "I'm wearing a green coat.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "nurse_c_N.mp3",
+  "dur": 1.71,
+  "wpm": 175,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a green coat.",
+   "I'm wearing a green coat."
+  ],
+  "lufs": -22.0,
+  "peak": -1.5,
+  "review": "unreviewed"
+ },
+ "nurse.h_N": {
+  "cue": "nurse.h",
+  "take": "N",
+  "role": "nurse",
+  "display": "What are you wearing, Baker?",
+  "spoken": "What are you wearing, Baker?",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "nurse_h_N.mp3",
+  "dur": 1.63,
+  "wpm": 184,
+  "asr_wer": 0.0,
+  "heard": [
+   "What are you wearing, Baker?",
+   "What are you wearing, Baker?"
+  ],
+  "lufs": -24.0,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "engineer.a": {
+  "cue": "engineer.a",
+  "take": "chunk",
+  "role": "engineer",
+  "display": "an engineer",
+  "spoken": "an engineer.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "engineer_a.mp3",
+  "dur": 1.24,
+  "wpm": 97,
+  "asr_wer": 0.0,
+  "heard": [
+   "an engineer.",
+   "An engineer."
+  ],
+  "lufs": -18.4,
+  "peak": -2.3,
+  "review": "unreviewed"
+ },
+ "engineer.want": {
+  "cue": "engineer.want",
+  "take": "chunk",
+  "role": "engineer",
+  "display": "I want to be an engineer.",
+  "spoken": "I want to be an engineer.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "engineer_want.mp3",
+  "dur": 1.95,
+  "wpm": 185,
+  "asr_wer": 0.0,
+  "heard": [
+   "I want to be an engineer.",
+   "I want to be an engineer."
+  ],
+  "lufs": -20.4,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "engineer.prop": {
+  "cue": "engineer.prop",
+  "take": "chunk",
+  "role": "engineer",
+  "display": "tools",
+  "spoken": "tools.",
+  "voice": "af_bella",
+  "speed": 0.76,
+  "file": "engineer_prop.mp3",
+  "dur": 0.9,
+  "wpm": 67,
+  "asr_wer": 0.0,
+  "heard": [
+   "tools",
+   "Tools"
+  ],
+  "lufs": -16.4,
+  "peak": -5.0,
+  "review": "unreviewed"
+ },
+ "engineer.act": {
+  "cue": "engineer.act",
+  "take": "chunk",
+  "role": "engineer",
+  "display": "build strong buildings",
+  "spoken": "build strong buildings.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "engineer_act.mp3",
+  "dur": 1.81,
+  "wpm": 99,
+  "asr_wer": 0.0,
+  "heard": [
+   "Build strong buildings.",
+   "Build strong buildings."
+  ],
+  "lufs": -20.2,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "engineer.cost": {
+  "cue": "engineer.cost",
+  "take": "chunk",
+  "role": "engineer",
+  "display": "a helmet and a tool belt",
+  "spoken": "a helmet and a tool belt.",
+  "voice": "af_bella",
+  "speed": 0.64,
+  "file": "engineer_cost.mp3",
+  "dur": 2.69,
+  "wpm": 134,
+  "asr_wer": 0.0,
+  "heard": [
+   "A helmet and a tool belt.",
+   "a helmet and a tool belt."
+  ],
+  "lufs": -21.3,
+  "peak": -2.5,
+  "review": "unreviewed"
+ },
+ "engineer.l1_L": {
+  "cue": "engineer.l1",
+  "take": "L",
+  "role": "engineer",
+  "display": "When I grow up, I want to be an engineer.",
+  "spoken": "When I grow up, I want to be an engineer.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "engineer_l1_L.mp3",
+  "dur": 3.39,
+  "wpm": 177,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be an engineer.",
+   "When I grow up, I want to be an engineer."
+  ],
+  "lufs": -16.9,
+  "peak": -1.7,
+  "review": "unreviewed"
+ },
+ "engineer.l2_L": {
+  "cue": "engineer.l2",
+  "take": "L",
+  "role": "engineer",
+  "display": "I'll have tools.",
+  "spoken": "I'll have tools.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "engineer_l2_L.mp3",
+  "dur": 1.43,
+  "wpm": 126,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have tools.",
+   "I'll have tools."
+  ],
+  "lufs": -19.9,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "engineer.l3_L": {
+  "cue": "engineer.l3",
+  "take": "L",
+  "role": "engineer",
+  "display": "I'll build strong buildings.",
+  "spoken": "I'll build strong buildings.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "engineer_l3_L.mp3",
+  "dur": 2.16,
+  "wpm": 111,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll build strong buildings.",
+   "I'll build strong buildings."
+  ],
+  "lufs": -24.1,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "engineer.intro_L": {
+  "cue": "engineer.intro",
+  "take": "L",
+  "role": "engineer",
+  "display": "When I grow up, I want to be an engineer. I'll have tools. I'll build strong buildings.",
+  "spoken": "When I grow up, I want to be an engineer. I'll have tools. I'll build strong buildings.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "engineer_intro_L.mp3",
+  "dur": 8.38,
+  "wpm": 122,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be an engineer. I'll have tools. I'll build strong buildings.",
+   "When I grow up, I want to be an engineer. I'll have tools. I'll build strong buildings."
+  ],
+  "lufs": -17.5,
+  "peak": -1.7,
+  "review": "unreviewed"
+ },
+ "engineer.c_L": {
+  "cue": "engineer.c",
+  "take": "L",
+  "role": "engineer",
+  "display": "I'm wearing a helmet and a tool belt.",
+  "spoken": "I'm wearing a helmet and a tool belt.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "engineer_c_L.mp3",
+  "dur": 3.01,
+  "wpm": 160,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a helmet and a tool belt.",
+   "I'm wearing a helmet and a tool belt."
+  ],
+  "lufs": -16.9,
+  "peak": -1.6,
+  "review": "unreviewed"
+ },
+ "engineer.h_L": {
+  "cue": "engineer.h",
+  "take": "L",
+  "role": "engineer",
+  "display": "What about you, Artist?",
+  "spoken": "What about you, Artist?",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "engineer_h_L.mp3",
+  "dur": 1.77,
+  "wpm": 136,
+  "asr_wer": 0.0,
+  "heard": [
+   "What about you, artist?",
+   "What about you, artist?"
+  ],
+  "lufs": -17.6,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "engineer.l1_N": {
+  "cue": "engineer.l1",
+  "take": "N",
+  "role": "engineer",
+  "display": "When I grow up, I want to be an engineer.",
+  "spoken": "When I grow up, I want to be an engineer.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "engineer_l1_N.mp3",
+  "dur": 2.56,
+  "wpm": 234,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be an engineer.",
+   "When I grow up, I want to be an engineer."
+  ],
+  "lufs": -19.1,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "engineer.l2_N": {
+  "cue": "engineer.l2",
+  "take": "N",
+  "role": "engineer",
+  "display": "I'll have tools.",
+  "spoken": "I'll have tools.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "engineer_l2_N.mp3",
+  "dur": 1.11,
+  "wpm": 162,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have tools.",
+   "I'll have tools."
+  ],
+  "lufs": -18.3,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "engineer.l3_N": {
+  "cue": "engineer.l3",
+  "take": "N",
+  "role": "engineer",
+  "display": "I'll build strong buildings.",
+  "spoken": "I'll build strong buildings.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "engineer_l3_N.mp3",
+  "dur": 1.64,
+  "wpm": 147,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll build strong buildings.",
+   "I'll build strong buildings."
+  ],
+  "lufs": -21.7,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "engineer.intro_N": {
+  "cue": "engineer.intro",
+  "take": "N",
+  "role": "engineer",
+  "display": "When I grow up, I want to be an engineer. I'll have tools. I'll build strong buildings.",
+  "spoken": "When I grow up, I want to be an engineer. I'll have tools. I'll build strong buildings.",
+  "voice": "af_bella",
+  "speed": 0.84,
+  "file": "engineer_intro_N.mp3",
+  "dur": 6.34,
+  "wpm": 161,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be an engineer. I'll have tools. I'll build strong buildings.",
+   "When I grow up, I want to be an engineer. I'll have tools. I'll build strong buildings."
+  ],
+  "lufs": -17.1,
+  "peak": -1.6,
+  "review": "unreviewed"
+ },
+ "engineer.c_N": {
+  "cue": "engineer.c",
+  "take": "N",
+  "role": "engineer",
+  "display": "I'm wearing a helmet and a tool belt.",
+  "spoken": "I'm wearing a helmet and a tool belt.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "engineer_c_N.mp3",
+  "dur": 2.28,
+  "wpm": 210,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a helmet and a tool belt.",
+   "I'm wearing a helmet and a tool belt."
+  ],
+  "lufs": -19.6,
+  "peak": -2.3,
+  "review": "unreviewed"
+ },
+ "engineer.h_N": {
+  "cue": "engineer.h",
+  "take": "N",
+  "role": "engineer",
+  "display": "What about you, Artist?",
+  "spoken": "What about you, Artist?",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "engineer_h_N.mp3",
+  "dur": 1.34,
+  "wpm": 179,
+  "asr_wer": 0.0,
+  "heard": [
+   "What about you, artist?",
+   "What about you, artist?"
+  ],
+  "lufs": -16.9,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "baker.a": {
+  "cue": "baker.a",
+  "take": "chunk",
+  "role": "baker",
+  "display": "a baker",
+  "spoken": "a baker.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "baker_a.mp3",
+  "dur": 1.33,
+  "wpm": 90,
+  "asr_wer": 0.0,
+  "heard": [
+   "A baker",
+   "a baker."
+  ],
+  "lufs": -20.8,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "baker.want": {
+  "cue": "baker.want",
+  "take": "chunk",
+  "role": "baker",
+  "display": "I want to be a baker.",
+  "spoken": "I want to be a baker.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "baker_want.mp3",
+  "dur": 2.1,
+  "wpm": 172,
+  "asr_wer": 0.0,
+  "heard": [
+   "I want to be a baker.",
+   "I want to be a baker."
+  ],
+  "lufs": -20.5,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "baker.prop": {
+  "cue": "baker.prop",
+  "take": "chunk",
+  "role": "baker",
+  "display": "flour and sugar",
+  "spoken": "flour and sugar.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "baker_prop.mp3",
+  "dur": 1.77,
+  "wpm": 101,
+  "asr_wer": 0.0,
+  "heard": [
+   "flour and sugar",
+   "flour and sugar."
+  ],
+  "lufs": -18.7,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "baker.act": {
+  "cue": "baker.act",
+  "take": "chunk",
+  "role": "baker",
+  "display": "bake yummy cakes",
+  "spoken": "bake yummy cakes.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "baker_act.mp3",
+  "dur": 1.88,
+  "wpm": 96,
+  "asr_wer": 0.0,
+  "heard": [
+   "Bake yummy cakes",
+   "Bake Yummy Cakes"
+  ],
+  "lufs": -19.2,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "baker.cost": {
+  "cue": "baker.cost",
+  "take": "chunk",
+  "role": "baker",
+  "display": "a white coat",
+  "spoken": "a white coat.",
+  "voice": "am_michael",
+  "speed": 0.6799999999999999,
+  "file": "baker_cost.mp3",
+  "dur": 1.69,
+  "wpm": 107,
+  "asr_wer": 0.0,
+  "heard": [
+   "a white coat.",
+   "A white coat."
+  ],
+  "lufs": -18.6,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "baker.l1_L": {
+  "cue": "baker.l1",
+  "take": "L",
+  "role": "baker",
+  "display": "When I grow up, I want to be a baker.",
+  "spoken": "When I grow up, I want to be a baker.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "baker_l1_L.mp3",
+  "dur": 3.53,
+  "wpm": 170,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a baker.",
+   "When I grow up I want to be a baker."
+  ],
+  "lufs": -16.9,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "baker.l2_L": {
+  "cue": "baker.l2",
+  "take": "L",
+  "role": "baker",
+  "display": "I'll have flour and sugar.",
+  "spoken": "I'll have flour and sugar.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "baker_l2_L.mp3",
+  "dur": 2.3,
+  "wpm": 131,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have flour and sugar.",
+   "I'll have flour and sugar."
+  ],
+  "lufs": -20.8,
+  "peak": -1.4,
+  "review": "unreviewed"
+ },
+ "baker.l3_L": {
+  "cue": "baker.l3",
+  "take": "L",
+  "role": "baker",
+  "display": "I'll bake yummy cakes.",
+  "spoken": "I'll bake yummy cakes.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "baker_l3_L.mp3",
+  "dur": 2.18,
+  "wpm": 110,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll bake yummy cakes.",
+   "I'll bake yummy cakes."
+  ],
+  "lufs": -21.1,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "baker.intro_L": {
+  "cue": "baker.intro",
+  "take": "L",
+  "role": "baker",
+  "display": "When I grow up, I want to be a baker. I'll have flour and sugar. I'll bake yummy cakes.",
+  "spoken": "When I grow up, I want to be a baker. I'll have flour and sugar. I'll bake yummy cakes.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "baker_intro_L.mp3",
+  "dur": 9.41,
+  "wpm": 121,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a baker. I'll have flour and sugar. I'll bake yummy cakes.",
+   "When I grow up, I want to be a baker. I'll have flour and sugar. I'll bake yummy cakes."
+  ],
+  "lufs": -17.2,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "baker.c_L": {
+  "cue": "baker.c",
+  "take": "L",
+  "role": "baker",
+  "display": "I'm wearing a white coat.",
+  "spoken": "I'm wearing a white coat.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "baker_c_L.mp3",
+  "dur": 2.3,
+  "wpm": 131,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a white coat.",
+   "I'm wearing a white coat."
+  ],
+  "lufs": -21.6,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "baker.h_L": {
+  "cue": "baker.h",
+  "take": "L",
+  "role": "baker",
+  "display": "What are you wearing, Principal?",
+  "spoken": "What are you wearing, Principal?",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "baker_h_L.mp3",
+  "dur": 2.36,
+  "wpm": 127,
+  "asr_wer": 0.0,
+  "heard": [
+   "What are you wearing, Principal?",
+   "What are you wearing, principal?"
+  ],
+  "lufs": -21.5,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "baker.l1_N": {
+  "cue": "baker.l1",
+  "take": "N",
+  "role": "baker",
+  "display": "When I grow up, I want to be a baker.",
+  "spoken": "When I grow up, I want to be a baker.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "baker_l1_N.mp3",
+  "dur": 2.68,
+  "wpm": 223,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a baker.",
+   "When I grow up, I want to be a baker."
+  ],
+  "lufs": -21.9,
+  "peak": -3.0,
+  "review": "unreviewed"
+ },
+ "baker.l2_N": {
+  "cue": "baker.l2",
+  "take": "N",
+  "role": "baker",
+  "display": "I'll have flour and sugar.",
+  "spoken": "I'll have flour and sugar.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "baker_l2_N.mp3",
+  "dur": 1.8,
+  "wpm": 167,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have flour and sugar.",
+   "I'll have flour and sugar."
+  ],
+  "lufs": -21.1,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "baker.l3_N": {
+  "cue": "baker.l3",
+  "take": "N",
+  "role": "baker",
+  "display": "I'll bake yummy cakes.",
+  "spoken": "I'll bake yummy cakes.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "baker_l3_N.mp3",
+  "dur": 1.67,
+  "wpm": 144,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll bake yummy cakes.",
+   "I'll bake yummy cakes."
+  ],
+  "lufs": -22.0,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "baker.intro_N": {
+  "cue": "baker.intro",
+  "take": "N",
+  "role": "baker",
+  "display": "When I grow up, I want to be a baker. I'll have flour and sugar. I'll bake yummy cakes.",
+  "spoken": "When I grow up, I want to be a baker. I'll have flour and sugar. I'll bake yummy cakes.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "baker_intro_N.mp3",
+  "dur": 6.87,
+  "wpm": 166,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a baker. I'll have flour and sugar. I'll bake yummy cakes.",
+   "When I grow up, I want to be a baker. I'll have flour and sugar. I'll bake yummy cakes."
+  ],
+  "lufs": -17.1,
+  "peak": -1.5,
+  "review": "unreviewed"
+ },
+ "baker.c_N": {
+  "cue": "baker.c",
+  "take": "N",
+  "role": "baker",
+  "display": "I'm wearing a white coat.",
+  "spoken": "I'm wearing a white coat.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "baker_c_N.mp3",
+  "dur": 1.78,
+  "wpm": 168,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a white coat.",
+   "I'm wearing a white coat."
+  ],
+  "lufs": -22.0,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "baker.h_N": {
+  "cue": "baker.h",
+  "take": "N",
+  "role": "baker",
+  "display": "What are you wearing, Principal?",
+  "spoken": "What are you wearing, Principal?",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "baker_h_N.mp3",
+  "dur": 1.8,
+  "wpm": 167,
+  "asr_wer": 0.0,
+  "heard": [
+   "What are you wearing, Principal?",
+   "What are you wearing principal?"
+  ],
+  "lufs": -22.2,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "principal.a": {
+  "cue": "principal.a",
+  "take": "chunk",
+  "role": "principal",
+  "display": "a principal",
+  "spoken": "a principal.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "principal_a.mp3",
+  "dur": 1.13,
+  "wpm": 106,
+  "asr_wer": 0.5,
+  "heard": [
+   "A principal.",
+   "A principle."
+  ],
+  "lufs": -16.5,
+  "peak": -3.2,
+  "review": "unreviewed"
+ },
+ "principal.want": {
+  "cue": "principal.want",
+  "take": "chunk",
+  "role": "principal",
+  "display": "I want to be a principal.",
+  "spoken": "I want to be a principal.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "principal_want.mp3",
+  "dur": 1.98,
+  "wpm": 182,
+  "asr_wer": 0.0,
+  "heard": [
+   "I want to be a principal.",
+   "I want to be a principal."
+  ],
+  "lufs": -18.5,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "principal.prop": {
+  "cue": "principal.prop",
+  "take": "chunk",
+  "role": "principal",
+  "display": "a computer",
+  "spoken": "a computer.",
+  "voice": "af_bella",
+  "speed": 0.76,
+  "file": "principal_prop.mp3",
+  "dur": 1.07,
+  "wpm": 112,
+  "asr_wer": 0.0,
+  "heard": [
+   "A computer.",
+   "A computer."
+  ],
+  "lufs": -16.4,
+  "peak": -2.5,
+  "review": "unreviewed"
+ },
+ "principal.act": {
+  "cue": "principal.act",
+  "take": "chunk",
+  "role": "principal",
+  "display": "help students learn and grow",
+  "spoken": "help students learn and grow.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "principal_act.mp3",
+  "dur": 2.34,
+  "wpm": 128,
+  "asr_wer": 0.0,
+  "heard": [
+   "Help students learn and grow.",
+   "Help students learn and grow."
+  ],
+  "lufs": -19.8,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "principal.cost": {
+  "cue": "principal.cost",
+  "take": "chunk",
+  "role": "principal",
+  "display": "a suit",
+  "spoken": "a suit.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "principal_cost.mp3",
+  "dur": 1.0,
+  "wpm": 120,
+  "asr_wer": 0.0,
+  "heard": [
+   "A suit.",
+   "A suit."
+  ],
+  "lufs": -17.6,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "principal.l1_L": {
+  "cue": "principal.l1",
+  "take": "L",
+  "role": "principal",
+  "display": "When I grow up, I want to be a principal.",
+  "spoken": "When I grow up, I want to be a principal.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "principal_l1_L.mp3",
+  "dur": 3.33,
+  "wpm": 180,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a principal.",
+   "When I grow up, I want to be a principal."
+  ],
+  "lufs": -16.5,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "principal.l2_L": {
+  "cue": "principal.l2",
+  "take": "L",
+  "role": "principal",
+  "display": "I'll have a computer.",
+  "spoken": "I'll have a computer.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "principal_l2_L.mp3",
+  "dur": 1.58,
+  "wpm": 152,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have a computer.",
+   "I'll have a computer."
+  ],
+  "lufs": -19.9,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "principal.l3_L": {
+  "cue": "principal.l3",
+  "take": "L",
+  "role": "principal",
+  "display": "I'll help students learn and grow.",
+  "spoken": "I'll help students learn and grow.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "principal_l3_L.mp3",
+  "dur": 2.52,
+  "wpm": 143,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll help students learn and grow.",
+   "I'll help students learn and grow."
+  ],
+  "lufs": -21.0,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "principal.intro_L": {
+  "cue": "principal.intro",
+  "take": "L",
+  "role": "principal",
+  "display": "When I grow up, I want to be a principal. I'll have a computer. I'll help students learn and grow.",
+  "spoken": "When I grow up, I want to be a principal. I'll have a computer. I'll help students learn and grow.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "principal_intro_L.mp3",
+  "dur": 8.83,
+  "wpm": 136,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a principal. I'll have a computer. I'll help students learn and grow.",
+   "When I grow up, I want to be a principal. I'll have a computer. I'll help students learn and grow."
+  ],
+  "lufs": -17.3,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "principal.c_L": {
+  "cue": "principal.c",
+  "take": "L",
+  "role": "principal",
+  "display": "I'm wearing a suit.",
+  "spoken": "I'm wearing a suit.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "principal_c_L.mp3",
+  "dur": 1.6,
+  "wpm": 150,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a suit.",
+   "I'm wearing a suit."
+  ],
+  "lufs": -18.7,
+  "peak": -2.2,
+  "review": "unreviewed"
+ },
+ "principal.h_L": {
+  "cue": "principal.h",
+  "take": "L",
+  "role": "principal",
+  "display": "What about you, Astronaut?",
+  "spoken": "What about you, Astronaut?",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "principal_h_L.mp3",
+  "dur": 2.01,
+  "wpm": 119,
+  "asr_wer": 0.0,
+  "heard": [
+   "What about you, astronaut?",
+   "What about you, astronaut?"
+  ],
+  "lufs": -18.1,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "principal.l1_N": {
+  "cue": "principal.l1",
+  "take": "N",
+  "role": "principal",
+  "display": "When I grow up, I want to be a principal.",
+  "spoken": "When I grow up, I want to be a principal.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "principal_l1_N.mp3",
+  "dur": 2.43,
+  "wpm": 247,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a principal.",
+   "When I grow up, I want to be a principal."
+  ],
+  "lufs": -19.9,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "principal.l2_N": {
+  "cue": "principal.l2",
+  "take": "N",
+  "role": "principal",
+  "display": "I'll have a computer.",
+  "spoken": "I'll have a computer.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "principal_l2_N.mp3",
+  "dur": 1.21,
+  "wpm": 198,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have a computer.",
+   "I'll have a computer."
+  ],
+  "lufs": -18.2,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "principal.l3_N": {
+  "cue": "principal.l3",
+  "take": "N",
+  "role": "principal",
+  "display": "I'll help students learn and grow.",
+  "spoken": "I'll help students learn and grow.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "principal_l3_N.mp3",
+  "dur": 2.0,
+  "wpm": 180,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll help students learn and grow.",
+   "I'll help students learn and grow."
+  ],
+  "lufs": -21.4,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "principal.intro_N": {
+  "cue": "principal.intro",
+  "take": "N",
+  "role": "principal",
+  "display": "When I grow up, I want to be a principal. I'll have a computer. I'll help students learn and grow.",
+  "spoken": "When I grow up, I want to be a principal. I'll have a computer. I'll help students learn and grow.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "principal_intro_N.mp3",
+  "dur": 6.36,
+  "wpm": 189,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a principal. I'll have a computer. I'll help students learn and grow.",
+   "When I grow up, I want to be a principal. I'll have a computer. I'll help students learn and grow."
+  ],
+  "lufs": -17.1,
+  "peak": -1.6,
+  "review": "unreviewed"
+ },
+ "principal.c_N": {
+  "cue": "principal.c",
+  "take": "N",
+  "role": "principal",
+  "display": "I'm wearing a suit.",
+  "spoken": "I'm wearing a suit.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "principal_c_N.mp3",
+  "dur": 1.19,
+  "wpm": 201,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a suit.",
+   "I'm wearing a suit."
+  ],
+  "lufs": -18.2,
+  "peak": -2.4,
+  "review": "unreviewed"
+ },
+ "principal.h_N": {
+  "cue": "principal.h",
+  "take": "N",
+  "role": "principal",
+  "display": "What about you, Astronaut?",
+  "spoken": "What about you, Astronaut?",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "principal_h_N.mp3",
+  "dur": 1.55,
+  "wpm": 155,
+  "asr_wer": 0.0,
+  "heard": [
+   "What about you, astronaut?",
+   "What about you, astronaut?"
+  ],
+  "lufs": -17.9,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "astronaut.a": {
+  "cue": "astronaut.a",
+  "take": "chunk",
+  "role": "astronaut",
+  "display": "an astronaut",
+  "spoken": "an astronaut.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "astronaut_a.mp3",
+  "dur": 1.76,
+  "wpm": 68,
+  "asr_wer": 0.0,
+  "heard": [
+   "an astronaut.",
+   "an astronaut."
+  ],
+  "lufs": -17.4,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "astronaut.want": {
+  "cue": "astronaut.want",
+  "take": "chunk",
+  "role": "astronaut",
+  "display": "I want to be an astronaut.",
+  "spoken": "I want to be an astronaut.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "astronaut_want.mp3",
+  "dur": 2.44,
+  "wpm": 148,
+  "asr_wer": 0.0,
+  "heard": [
+   "I want to be an astronaut.",
+   "I want to be an astronaut."
+  ],
+  "lufs": -21.0,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "astronaut.prop": {
+  "cue": "astronaut.prop",
+  "take": "chunk",
+  "role": "astronaut",
+  "display": "a rocket",
+  "spoken": "a rocket.",
+  "voice": "am_michael",
+  "speed": 0.76,
+  "file": "astronaut_prop.mp3",
+  "dur": 1.34,
+  "wpm": 90,
+  "asr_wer": 0.5,
+  "heard": [
+   "a rocket.",
+   "La Rocket."
+  ],
+  "lufs": -18.7,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "astronaut.act": {
+  "cue": "astronaut.act",
+  "take": "chunk",
+  "role": "astronaut",
+  "display": "go to space and explore",
+  "spoken": "go to space and explore.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "astronaut_act.mp3",
+  "dur": 2.39,
+  "wpm": 126,
+  "asr_wer": 0.0,
+  "heard": [
+   "Go to space and explore.",
+   "Go to space and explore."
+  ],
+  "lufs": -21.0,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "astronaut.cost": {
+  "cue": "astronaut.cost",
+  "take": "chunk",
+  "role": "astronaut",
+  "display": "a space suit",
+  "spoken": "a space suit.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "astronaut_cost.mp3",
+  "dur": 1.61,
+  "wpm": 112,
+  "asr_wer": 0.0,
+  "heard": [
+   "A space suit.",
+   "A space suit."
+  ],
+  "lufs": -18.5,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "astronaut.l1_L": {
+  "cue": "astronaut.l1",
+  "take": "L",
+  "role": "astronaut",
+  "display": "When I grow up, I want to be an astronaut.",
+  "spoken": "When I grow up, I want to be an astronaut.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "astronaut_l1_L.mp3",
+  "dur": 3.87,
+  "wpm": 155,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be an astronaut.",
+   "when I grow up, I want to be an astronaut."
+  ],
+  "lufs": -17.1,
+  "peak": -1.7,
+  "review": "unreviewed"
+ },
+ "astronaut.l2_L": {
+  "cue": "astronaut.l2",
+  "take": "L",
+  "role": "astronaut",
+  "display": "I'll have a rocket.",
+  "spoken": "I'll have a rocket.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "astronaut_l2_L.mp3",
+  "dur": 1.88,
+  "wpm": 127,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have a rocket.",
+   "I'll have a rocket."
+  ],
+  "lufs": -18.9,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "astronaut.l3_L": {
+  "cue": "astronaut.l3",
+  "take": "L",
+  "role": "astronaut",
+  "display": "I'll go to space and explore.",
+  "spoken": "I'll go to space and explore.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "astronaut_l3_L.mp3",
+  "dur": 2.65,
+  "wpm": 136,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll go to space and explore.",
+   "I'll go to space and explore."
+  ],
+  "lufs": -22.1,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "astronaut.intro_L": {
+  "cue": "astronaut.intro",
+  "take": "L",
+  "role": "astronaut",
+  "display": "When I grow up, I want to be an astronaut. I'll have a rocket. I'll go to space and explore.",
+  "spoken": "When I grow up, I want to be an astronaut. I'll have a rocket. I'll go to space and explore.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "astronaut_intro_L.mp3",
+  "dur": 9.8,
+  "wpm": 122,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be an astronaut. I'll have a rocket. I'll go to space and explore.",
+   "When I grow up, I want to be an astronaut. I'll have a rocket. I'll go to space and explore."
+  ],
+  "lufs": -17.3,
+  "peak": -1.5,
+  "review": "unreviewed"
+ },
+ "astronaut.c_L": {
+  "cue": "astronaut.c",
+  "take": "L",
+  "role": "astronaut",
+  "display": "I'm wearing a space suit.",
+  "spoken": "I'm wearing a space suit.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "astronaut_c_L.mp3",
+  "dur": 2.18,
+  "wpm": 137,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a space suit.",
+   "I'm wearing a space suit."
+  ],
+  "lufs": -22.2,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "astronaut.h_L": {
+  "cue": "astronaut.h",
+  "take": "L",
+  "role": "astronaut",
+  "display": "What about you, Singer?",
+  "spoken": "What about you, Singer?",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "astronaut_h_L.mp3",
+  "dur": 1.97,
+  "wpm": 122,
+  "asr_wer": 0.0,
+  "heard": [
+   "What about you, singer?",
+   "What about you singer?"
+  ],
+  "lufs": -21.4,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "astronaut.l1_N": {
+  "cue": "astronaut.l1",
+  "take": "N",
+  "role": "astronaut",
+  "display": "When I grow up, I want to be an astronaut.",
+  "spoken": "When I grow up, I want to be an astronaut.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "astronaut_l1_N.mp3",
+  "dur": 3.05,
+  "wpm": 197,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be an astronaut.",
+   "When I grow up, I want to be an astronaut."
+  ],
+  "lufs": -16.7,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "astronaut.l2_N": {
+  "cue": "astronaut.l2",
+  "take": "N",
+  "role": "astronaut",
+  "display": "I'll have a rocket.",
+  "spoken": "I'll have a rocket.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "astronaut_l2_N.mp3",
+  "dur": 1.47,
+  "wpm": 164,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have a rocket.",
+   "I'll have a rocket."
+  ],
+  "lufs": -18.1,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "astronaut.l3_N": {
+  "cue": "astronaut.l3",
+  "take": "N",
+  "role": "astronaut",
+  "display": "I'll go to space and explore.",
+  "spoken": "I'll go to space and explore.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "astronaut_l3_N.mp3",
+  "dur": 2.06,
+  "wpm": 175,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll go to space and explore.",
+   "I'll go to space and explore."
+  ],
+  "lufs": -23.9,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "astronaut.intro_N": {
+  "cue": "astronaut.intro",
+  "take": "N",
+  "role": "astronaut",
+  "display": "When I grow up, I want to be an astronaut. I'll have a rocket. I'll go to space and explore.",
+  "spoken": "When I grow up, I want to be an astronaut. I'll have a rocket. I'll go to space and explore.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "astronaut_intro_N.mp3",
+  "dur": 7.29,
+  "wpm": 164,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be an astronaut. I'll have a rocket. I'll go to space and explore.",
+   "When I grow up, I want to be an astronaut. I'll have a rocket. I'll go to space and explore."
+  ],
+  "lufs": -17.1,
+  "peak": -1.4,
+  "review": "unreviewed"
+ },
+ "astronaut.c_N": {
+  "cue": "astronaut.c",
+  "take": "N",
+  "role": "astronaut",
+  "display": "I'm wearing a space suit.",
+  "spoken": "I'm wearing a space suit.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "astronaut_c_N.mp3",
+  "dur": 1.65,
+  "wpm": 181,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a space suit.",
+   "I'm wearing a space suit."
+  ],
+  "lufs": -22.9,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "astronaut.h_N": {
+  "cue": "astronaut.h",
+  "take": "N",
+  "role": "astronaut",
+  "display": "What about you, Singer?",
+  "spoken": "What about you, Singer?",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "astronaut_h_N.mp3",
+  "dur": 1.48,
+  "wpm": 162,
+  "asr_wer": 0.0,
+  "heard": [
+   "What about you, singer?",
+   "What about you, singer?"
+  ],
+  "lufs": -19.1,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "singer.a": {
+  "cue": "singer.a",
+  "take": "chunk",
+  "role": "singer",
+  "display": "a singer",
+  "spoken": "a singer.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "singer_a.mp3",
+  "dur": 1.02,
+  "wpm": 118,
+  "asr_wer": 0.0,
+  "heard": [
+   "A singer",
+   "A singer."
+  ],
+  "lufs": -17.1,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "singer.want": {
+  "cue": "singer.want",
+  "take": "chunk",
+  "role": "singer",
+  "display": "I want to be a singer.",
+  "spoken": "I want to be a singer.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "singer_want.mp3",
+  "dur": 1.64,
+  "wpm": 220,
+  "asr_wer": 0.0,
+  "heard": [
+   "I want to be a singer.",
+   "I want to be a singer."
+  ],
+  "lufs": -20.3,
+  "peak": -2.4,
+  "review": "unreviewed"
+ },
+ "singer.prop": {
+  "cue": "singer.prop",
+  "take": "chunk",
+  "role": "singer",
+  "display": "a microphone",
+  "spoken": "a microphone.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "singer_prop.mp3",
+  "dur": 1.32,
+  "wpm": 91,
+  "asr_wer": 0.0,
+  "heard": [
+   "A microphone.",
+   "A microphone."
+  ],
+  "lufs": -19.4,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "singer.act": {
+  "cue": "singer.act",
+  "take": "chunk",
+  "role": "singer",
+  "display": "sing songs",
+  "spoken": "sing songs.",
+  "voice": "af_bella",
+  "speed": 0.6799999999999999,
+  "file": "singer_act.mp3",
+  "dur": 1.32,
+  "wpm": 91,
+  "asr_wer": 0.0,
+  "heard": [
+   "Sing songs.",
+   "Sing songs."
+  ],
+  "lufs": -17.2,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "singer.cost": {
+  "cue": "singer.cost",
+  "take": "chunk",
+  "role": "singer",
+  "display": "a t-shirt and jeans",
+  "spoken": "a t-shirt and jeans.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "singer_cost.mp3",
+  "dur": 1.81,
+  "wpm": 132,
+  "asr_wer": 0.0,
+  "heard": [
+   "A t-shirt and jeans",
+   "A T shirt and jeans."
+  ],
+  "lufs": -22.8,
+  "peak": -1.7,
+  "review": "unreviewed"
+ },
+ "singer.l1_L": {
+  "cue": "singer.l1",
+  "take": "L",
+  "role": "singer",
+  "display": "When I grow up, I want to be a singer.",
+  "spoken": "When I grow up, I want to be a singer.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "singer_l1_L.mp3",
+  "dur": 3.09,
+  "wpm": 194,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a singer.",
+   "When I grow up, I want to be a singer."
+  ],
+  "lufs": -16.6,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "singer.l2_L": {
+  "cue": "singer.l2",
+  "take": "L",
+  "role": "singer",
+  "display": "I'll have a microphone.",
+  "spoken": "I'll have a microphone.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "singer_l2_L.mp3",
+  "dur": 1.72,
+  "wpm": 139,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have a microphone.",
+   "I'll have a microphone."
+  ],
+  "lufs": -19.5,
+  "peak": -1.4,
+  "review": "unreviewed"
+ },
+ "singer.l3_L": {
+  "cue": "singer.l3",
+  "take": "L",
+  "role": "singer",
+  "display": "I love to sing songs!",
+  "spoken": "I love to sing songs!",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "singer_l3_L.mp3",
+  "dur": 1.88,
+  "wpm": 160,
+  "asr_wer": 0.0,
+  "heard": [
+   "I love to sing songs.",
+   "I love to sing songs."
+  ],
+  "lufs": -22.3,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "singer.intro_L": {
+  "cue": "singer.intro",
+  "take": "L",
+  "role": "singer",
+  "display": "When I grow up, I want to be a singer. I'll have a microphone. I love to sing songs!",
+  "spoken": "When I grow up, I want to be a singer. I'll have a microphone. I love to sing songs!",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "singer_intro_L.mp3",
+  "dur": 8.09,
+  "wpm": 141,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a singer. I'll have a microphone. I love to sing songs.",
+   "When I grow up, I want to be a singer. I'll have a microphone. I love to sing songs."
+  ],
+  "lufs": -17.5,
+  "peak": -1.6,
+  "review": "unreviewed"
+ },
+ "singer.c_L": {
+  "cue": "singer.c",
+  "take": "L",
+  "role": "singer",
+  "display": "I'm wearing a t-shirt and jeans.",
+  "spoken": "I'm wearing a t-shirt and jeans.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "singer_c_L.mp3",
+  "dur": 2.5,
+  "wpm": 144,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a t-shirt and jeans.",
+   "I'm wearing a T shirt and jeans."
+  ],
+  "lufs": -22.4,
+  "peak": -1.7,
+  "review": "unreviewed"
+ },
+ "singer.h_L": {
+  "cue": "singer.h",
+  "take": "L",
+  "role": "singer",
+  "display": "What about you, Vet?",
+  "spoken": "What about you, Vet?",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "singer_h_L.mp3",
+  "dur": 1.62,
+  "wpm": 148,
+  "asr_wer": 0.0,
+  "heard": [
+   "What about you, vet?",
+   "What about you, Vet?"
+  ],
+  "lufs": -17.8,
+  "peak": -2.3,
+  "review": "unreviewed"
+ },
+ "singer.l1_N": {
+  "cue": "singer.l1",
+  "take": "N",
+  "role": "singer",
+  "display": "When I grow up, I want to be a singer.",
+  "spoken": "When I grow up, I want to be a singer.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "singer_l1_N.mp3",
+  "dur": 2.33,
+  "wpm": 258,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a singer.",
+   "When I grow up, I want to be a singer."
+  ],
+  "lufs": -18.0,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "singer.l2_N": {
+  "cue": "singer.l2",
+  "take": "N",
+  "role": "singer",
+  "display": "I'll have a microphone.",
+  "spoken": "I'll have a microphone.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "singer_l2_N.mp3",
+  "dur": 1.38,
+  "wpm": 174,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have a microphone.",
+   "I'll have a microphone."
+  ],
+  "lufs": -18.2,
+  "peak": -2.2,
+  "review": "unreviewed"
+ },
+ "singer.l3_N": {
+  "cue": "singer.l3",
+  "take": "N",
+  "role": "singer",
+  "display": "I love to sing songs!",
+  "spoken": "I love to sing songs!",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "singer_l3_N.mp3",
+  "dur": 1.49,
+  "wpm": 201,
+  "asr_wer": 0.0,
+  "heard": [
+   "I love to sing songs.",
+   "I love to sing songs."
+  ],
+  "lufs": -21.5,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "singer.intro_N": {
+  "cue": "singer.intro",
+  "take": "N",
+  "role": "singer",
+  "display": "When I grow up, I want to be a singer. I'll have a microphone. I love to sing songs!",
+  "spoken": "When I grow up, I want to be a singer. I'll have a microphone. I love to sing songs!",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "singer_intro_N.mp3",
+  "dur": 5.92,
+  "wpm": 193,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a singer. I'll have a microphone. I love to sing songs.",
+   "When I grow up, I want to be a singer. I'll have a microphone. I love to sing songs."
+  ],
+  "lufs": -17.2,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "singer.c_N": {
+  "cue": "singer.c",
+  "take": "N",
+  "role": "singer",
+  "display": "I'm wearing a t-shirt and jeans.",
+  "spoken": "I'm wearing a t-shirt and jeans.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "singer_c_N.mp3",
+  "dur": 1.9,
+  "wpm": 190,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a t-shirt and jeans.",
+   "I'm wearing a t-shirt and jeans."
+  ],
+  "lufs": -20.1,
+  "peak": -1.6,
+  "review": "unreviewed"
+ },
+ "singer.h_N": {
+  "cue": "singer.h",
+  "take": "N",
+  "role": "singer",
+  "display": "What about you, Vet?",
+  "spoken": "What about you, Vet?",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "singer_h_N.mp3",
+  "dur": 1.26,
+  "wpm": 191,
+  "asr_wer": 0.25,
+  "heard": [
+   "What about you, Vette?",
+   "What about you, fat?"
+  ],
+  "lufs": -17.8,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "vet.a": {
+  "cue": "vet.a",
+  "take": "chunk",
+  "role": "vet",
+  "display": "a vet",
+  "spoken": "a vet.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "vet_a.mp3",
+  "dur": 1.15,
+  "wpm": 104,
+  "asr_wer": 1.0,
+  "heard": [
+   "event.",
+   "La Vette"
+  ],
+  "lufs": -17.6,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "vet.want": {
+  "cue": "vet.want",
+  "take": "chunk",
+  "role": "vet",
+  "display": "I want to be a vet.",
+  "spoken": "I want to be a vet.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "vet_want.mp3",
+  "dur": 1.94,
+  "wpm": 185,
+  "asr_wer": 0.0,
+  "heard": [
+   "I want to be a vet.",
+   "I want to be a vet."
+  ],
+  "lufs": -20.0,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "vet.prop": {
+  "cue": "vet.prop",
+  "take": "chunk",
+  "role": "vet",
+  "display": "a dog",
+  "spoken": "a dog.",
+  "voice": "am_michael",
+  "speed": 0.6799999999999999,
+  "file": "vet_prop.mp3",
+  "dur": 1.41,
+  "wpm": 85,
+  "asr_wer": 0.0,
+  "heard": [
+   "A dog.",
+   "A dog."
+  ],
+  "lufs": -18.1,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "vet.act": {
+  "cue": "vet.act",
+  "take": "chunk",
+  "role": "vet",
+  "display": "help animals stay healthy",
+  "spoken": "help animals stay healthy.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "vet_act.mp3",
+  "dur": 2.54,
+  "wpm": 94,
+  "asr_wer": 0.0,
+  "heard": [
+   "Help animals stay healthy.",
+   "help animals stay healthy."
+  ],
+  "lufs": -19.5,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "vet.cost": {
+  "cue": "vet.cost",
+  "take": "chunk",
+  "role": "vet",
+  "display": "a white coat",
+  "spoken": "a white coat.",
+  "voice": "am_michael",
+  "speed": 0.6799999999999999,
+  "file": "vet_cost.mp3",
+  "dur": 1.69,
+  "wpm": 107,
+  "asr_wer": 0.0,
+  "heard": [
+   "a white coat.",
+   "A white coat."
+  ],
+  "lufs": -18.6,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "vet.l1_L": {
+  "cue": "vet.l1",
+  "take": "L",
+  "role": "vet",
+  "display": "When I grow up, I want to be a vet.",
+  "spoken": "When I grow up, I want to be a vet.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "vet_l1_L.mp3",
+  "dur": 3.3,
+  "wpm": 182,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a vet.",
+   "When I grow up I want to be a vet."
+  ],
+  "lufs": -16.9,
+  "peak": -1.5,
+  "review": "unreviewed"
+ },
+ "vet.l2_L": {
+  "cue": "vet.l2",
+  "take": "L",
+  "role": "vet",
+  "display": "I'll have a dog.",
+  "spoken": "I'll have a dog.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "vet_l2_L.mp3",
+  "dur": 1.79,
+  "wpm": 134,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have a dog.",
+   "I'll have a dog."
+  ],
+  "lufs": -19.0,
+  "peak": -1.6,
+  "review": "unreviewed"
+ },
+ "vet.l3_L": {
+  "cue": "vet.l3",
+  "take": "L",
+  "role": "vet",
+  "display": "I'll help animals stay healthy.",
+  "spoken": "I'll help animals stay healthy.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "vet_l3_L.mp3",
+  "dur": 2.82,
+  "wpm": 106,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll help animals stay healthy.",
+   "I'll help animals stay healthy."
+  ],
+  "lufs": -21.9,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "vet.intro_L": {
+  "cue": "vet.intro",
+  "take": "L",
+  "role": "vet",
+  "display": "When I grow up, I want to be a vet. I'll have a dog. I'll help animals stay healthy.",
+  "spoken": "When I grow up, I want to be a vet. I'll have a dog. I'll help animals stay healthy.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "vet_intro_L.mp3",
+  "dur": 9.32,
+  "wpm": 122,
+  "asr_wer": 0.05,
+  "heard": [
+   "When I grow up, I want to be a vet. So I'll have a dog. I'll help animals stay healthy.",
+   "When I grow up, I want to be a vet. I'll have a dog. I'll help animals stay healthy."
+  ],
+  "lufs": -17.0,
+  "peak": -1.6,
+  "review": "unreviewed"
+ },
+ "vet.c_L": {
+  "cue": "vet.c",
+  "take": "L",
+  "role": "vet",
+  "display": "I'm wearing a white coat.",
+  "spoken": "I'm wearing a white coat.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "vet_c_L.mp3",
+  "dur": 2.3,
+  "wpm": 131,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a white coat.",
+   "I'm wearing a white coat."
+  ],
+  "lufs": -21.6,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "vet.h_L": {
+  "cue": "vet.h",
+  "take": "L",
+  "role": "vet",
+  "display": "What about you, Dentist?",
+  "spoken": "What about you, Dentist?",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "vet_h_L.mp3",
+  "dur": 2.2,
+  "wpm": 109,
+  "asr_wer": 0.25,
+  "heard": [
+   "What about you dentists?",
+   "What about you dentist?"
+  ],
+  "lufs": -20.9,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "vet.l1_N": {
+  "cue": "vet.l1",
+  "take": "N",
+  "role": "vet",
+  "display": "When I grow up, I want to be a vet.",
+  "spoken": "When I grow up, I want to be a vet.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "vet_l1_N.mp3",
+  "dur": 2.47,
+  "wpm": 243,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a vet.",
+   "When I grow up, I want to be a vet."
+  ],
+  "lufs": -19.7,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "vet.l2_N": {
+  "cue": "vet.l2",
+  "take": "N",
+  "role": "vet",
+  "display": "I'll have a dog.",
+  "spoken": "I'll have a dog.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "vet_l2_N.mp3",
+  "dur": 1.44,
+  "wpm": 166,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have a dog.",
+   "I'll have a dog."
+  ],
+  "lufs": -19.2,
+  "peak": -1.7,
+  "review": "unreviewed"
+ },
+ "vet.l3_N": {
+  "cue": "vet.l3",
+  "take": "N",
+  "role": "vet",
+  "display": "I'll help animals stay healthy.",
+  "spoken": "I'll help animals stay healthy.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "vet_l3_N.mp3",
+  "dur": 2.05,
+  "wpm": 147,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll help animals stay healthy.",
+   "I'll help animals stay healthy."
+  ],
+  "lufs": -21.7,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "vet.intro_N": {
+  "cue": "vet.intro",
+  "take": "N",
+  "role": "vet",
+  "display": "When I grow up, I want to be a vet. I'll have a dog. I'll help animals stay healthy.",
+  "spoken": "When I grow up, I want to be a vet. I'll have a dog. I'll help animals stay healthy.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "vet_intro_N.mp3",
+  "dur": 6.68,
+  "wpm": 171,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a vet. I'll have a dog. I'll help animals stay healthy.",
+   "When I grow up, I want to be a vet. I'll have a dog. I'll help animals stay healthy."
+  ],
+  "lufs": -16.9,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "vet.c_N": {
+  "cue": "vet.c",
+  "take": "N",
+  "role": "vet",
+  "display": "I'm wearing a white coat.",
+  "spoken": "I'm wearing a white coat.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "vet_c_N.mp3",
+  "dur": 1.78,
+  "wpm": 168,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a white coat.",
+   "I'm wearing a white coat."
+  ],
+  "lufs": -22.0,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "vet.h_N": {
+  "cue": "vet.h",
+  "take": "N",
+  "role": "vet",
+  "display": "What about you, Dentist?",
+  "spoken": "What about you, Dentist?",
+  "voice": "am_michael",
+  "speed": 0.84,
+  "file": "vet_h_N.mp3",
+  "dur": 1.81,
+  "wpm": 132,
+  "asr_wer": 0.0,
+  "heard": [
+   "What about you, dentist?",
+   "What about you, dentist?"
+  ],
+  "lufs": -20.6,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "dentist.a": {
+  "cue": "dentist.a",
+  "take": "chunk",
+  "role": "dentist",
+  "display": "a dentist",
+  "spoken": "a dentist.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "dentist_a.mp3",
+  "dur": 1.22,
+  "wpm": 99,
+  "asr_wer": 0.0,
+  "heard": [
+   "A dentist.",
+   "A dentist."
+  ],
+  "lufs": -16.9,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "dentist.want": {
+  "cue": "dentist.want",
+  "take": "chunk",
+  "role": "dentist",
+  "display": "I want to be a dentist.",
+  "spoken": "I want to be a dentist.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "dentist_want.mp3",
+  "dur": 1.95,
+  "wpm": 185,
+  "asr_wer": 0.0,
+  "heard": [
+   "I want to be a dentist.",
+   "I want to be a dentist."
+  ],
+  "lufs": -20.9,
+  "peak": -2.2,
+  "review": "unreviewed"
+ },
+ "dentist.prop": {
+  "cue": "dentist.prop",
+  "take": "chunk",
+  "role": "dentist",
+  "display": "tools",
+  "spoken": "tools.",
+  "voice": "af_bella",
+  "speed": 0.76,
+  "file": "dentist_prop.mp3",
+  "dur": 0.9,
+  "wpm": 67,
+  "asr_wer": 0.0,
+  "heard": [
+   "tools",
+   "Tools"
+  ],
+  "lufs": -16.4,
+  "peak": -5.0,
+  "review": "unreviewed"
+ },
+ "dentist.act": {
+  "cue": "dentist.act",
+  "take": "chunk",
+  "role": "dentist",
+  "display": "take care of your teeth",
+  "spoken": "take care of your teeth.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "dentist_act.mp3",
+  "dur": 1.64,
+  "wpm": 183,
+  "asr_wer": 0.0,
+  "heard": [
+   "Take care of your teeth.",
+   "Take care of your teeth."
+  ],
+  "lufs": -18.5,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "dentist.cost": {
+  "cue": "dentist.cost",
+  "take": "chunk",
+  "role": "dentist",
+  "display": "a white coat, a mask, and gloves",
+  "spoken": "a white coat, a mask, and gloves.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "dentist_cost.mp3",
+  "dur": 3.11,
+  "wpm": 135,
+  "asr_wer": 0.0,
+  "heard": [
+   "a white coat, a mask and gloves.",
+   "a white coat, a mask and gloves."
+  ],
+  "lufs": -17.5,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "dentist.l1_L": {
+  "cue": "dentist.l1",
+  "take": "L",
+  "role": "dentist",
+  "display": "When I grow up, I want to be a dentist.",
+  "spoken": "When I grow up, I want to be a dentist.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "dentist_l1_L.mp3",
+  "dur": 3.18,
+  "wpm": 189,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a dentist.",
+   "When I grow up, I want to be a dentist."
+  ],
+  "lufs": -17.0,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "dentist.l2_L": {
+  "cue": "dentist.l2",
+  "take": "L",
+  "role": "dentist",
+  "display": "I'll have tools.",
+  "spoken": "I'll have tools.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "dentist_l2_L.mp3",
+  "dur": 1.43,
+  "wpm": 126,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have tools.",
+   "I'll have tools."
+  ],
+  "lufs": -19.9,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "dentist.l3_L": {
+  "cue": "dentist.l3",
+  "take": "L",
+  "role": "dentist",
+  "display": "I'll take care of your teeth.",
+  "spoken": "I'll take care of your teeth.",
+  "voice": "af_bella",
+  "speed": 0.6799999999999999,
+  "file": "dentist_l3_L.mp3",
+  "dur": 1.98,
+  "wpm": 181,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll take care of your teeth.",
+   "I'll take care of your teeth."
+  ],
+  "lufs": -20.3,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "dentist.intro_L": {
+  "cue": "dentist.intro",
+  "take": "L",
+  "role": "dentist",
+  "display": "When I grow up, I want to be a dentist. I'll have tools. I'll take care of your teeth.",
+  "spoken": "When I grow up, I want to be a dentist. I'll have tools. I'll take care of your teeth.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "dentist_intro_L.mp3",
+  "dur": 7.93,
+  "wpm": 144,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a dentist. I'll have tools. I'll take care of your teeth.",
+   "When I grow up, I want to be a dentist. I'll have tools. I'll take care of your teeth."
+  ],
+  "lufs": -17.4,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "dentist.c_L": {
+  "cue": "dentist.c",
+  "take": "L",
+  "role": "dentist",
+  "display": "I'm wearing a white coat, a mask, and gloves.",
+  "spoken": "I'm wearing a white coat, a mask, and gloves.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "dentist_c_L.mp3",
+  "dur": 3.85,
+  "wpm": 140,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a white coat, a mask and gloves.",
+   "I'm wearing a white coat, a mask and gloves."
+  ],
+  "lufs": -17.3,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "dentist.h_L": {
+  "cue": "dentist.h",
+  "take": "L",
+  "role": "dentist",
+  "display": "What about you, Photographer?",
+  "spoken": "What about you, Photographer?",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "dentist_h_L.mp3",
+  "dur": 2.31,
+  "wpm": 104,
+  "asr_wer": 0.0,
+  "heard": [
+   "What about you, photographer?",
+   "What about you, photographer?"
+  ],
+  "lufs": -18.1,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "dentist.h_alt_L": {
+  "cue": "dentist.h_alt",
+  "take": "L",
+  "role": "dentist",
+  "display": "What about you, Ballet Dancer?",
+  "spoken": "What about you, Ballet Dancer?",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "dentist_h_alt_L.mp3",
+  "dur": 2.36,
+  "wpm": 127,
+  "asr_wer": 0.0,
+  "heard": [
+   "What about you, ballet dancer?",
+   "What about you, ballet dancer?"
+  ],
+  "lufs": -20.0,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "dentist.l1_N": {
+  "cue": "dentist.l1",
+  "take": "N",
+  "role": "dentist",
+  "display": "When I grow up, I want to be a dentist.",
+  "spoken": "When I grow up, I want to be a dentist.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "dentist_l1_N.mp3",
+  "dur": 2.56,
+  "wpm": 234,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a dentist.",
+   "When I grow up, I want to be a dentist."
+  ],
+  "lufs": -17.8,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "dentist.l2_N": {
+  "cue": "dentist.l2",
+  "take": "N",
+  "role": "dentist",
+  "display": "I'll have tools.",
+  "spoken": "I'll have tools.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "dentist_l2_N.mp3",
+  "dur": 1.11,
+  "wpm": 162,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have tools.",
+   "I'll have tools."
+  ],
+  "lufs": -18.3,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "dentist.l3_N": {
+  "cue": "dentist.l3",
+  "take": "N",
+  "role": "dentist",
+  "display": "I'll take care of your teeth.",
+  "spoken": "I'll take care of your teeth.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "dentist_l3_N.mp3",
+  "dur": 1.49,
+  "wpm": 241,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll take care of your teeth",
+   "I'll take care of your teeth."
+  ],
+  "lufs": -20.8,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "dentist.intro_N": {
+  "cue": "dentist.intro",
+  "take": "N",
+  "role": "dentist",
+  "display": "When I grow up, I want to be a dentist. I'll have tools. I'll take care of your teeth.",
+  "spoken": "When I grow up, I want to be a dentist. I'll have tools. I'll take care of your teeth.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "dentist_intro_N.mp3",
+  "dur": 5.88,
+  "wpm": 194,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a dentist. I'll have tools. I'll take care of your teeth.",
+   "When I grow up, I want to be a dentist. I'll have tools. I'll take care of your teeth."
+  ],
+  "lufs": -17.2,
+  "peak": -1.6,
+  "review": "unreviewed"
+ },
+ "dentist.c_N": {
+  "cue": "dentist.c",
+  "take": "N",
+  "role": "dentist",
+  "display": "I'm wearing a white coat, a mask, and gloves.",
+  "spoken": "I'm wearing a white coat, a mask, and gloves.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "dentist_c_N.mp3",
+  "dur": 2.88,
+  "wpm": 188,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a white coat, a mask and gloves.",
+   "I'm wearing a white coat, a mask and gloves."
+  ],
+  "lufs": -19.0,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "dentist.h_N": {
+  "cue": "dentist.h",
+  "take": "N",
+  "role": "dentist",
+  "display": "What about you, Photographer?",
+  "spoken": "What about you, Photographer?",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "dentist_h_N.mp3",
+  "dur": 1.81,
+  "wpm": 133,
+  "asr_wer": 0.0,
+  "heard": [
+   "What about you, photographer?",
+   "What about you, photographer?"
+  ],
+  "lufs": -18.5,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "dentist.h_alt_N": {
+  "cue": "dentist.h_alt",
+  "take": "N",
+  "role": "dentist",
+  "display": "What about you, Ballet Dancer?",
+  "spoken": "What about you, Ballet Dancer?",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "dentist_h_alt_N.mp3",
+  "dur": 1.86,
+  "wpm": 162,
+  "asr_wer": 0.0,
+  "heard": [
+   "What about you, ballet dancer?",
+   "What about you, ballet dancer?"
+  ],
+  "lufs": -18.5,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "ballet.a": {
+  "cue": "ballet.a",
+  "take": "chunk",
+  "role": "ballet",
+  "display": "a ballet dancer",
+  "spoken": "a ballet dancer.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "ballet_a.mp3",
+  "dur": 1.6,
+  "wpm": 112,
+  "asr_wer": 0.0,
+  "heard": [
+   "a ballet dancer",
+   "A ballet dancer."
+  ],
+  "lufs": -18.4,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "ballet.want": {
+  "cue": "ballet.want",
+  "take": "chunk",
+  "role": "ballet",
+  "display": "I want to be a ballet dancer.",
+  "spoken": "I want to be a ballet dancer.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "ballet_want.mp3",
+  "dur": 2.26,
+  "wpm": 186,
+  "asr_wer": 0.0,
+  "heard": [
+   "I want to be a ballet dancer.",
+   "I want to be a ballet dancer."
+  ],
+  "lufs": -21.7,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "ballet.prop": {
+  "cue": "ballet.prop",
+  "take": "chunk",
+  "role": "ballet",
+  "display": "ballet shoes",
+  "spoken": "ballet shoes.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "ballet_prop.mp3",
+  "dur": 1.28,
+  "wpm": 94,
+  "asr_wer": 0.0,
+  "heard": [
+   "ballet shoes",
+   "Ballet shoes."
+  ],
+  "lufs": -20.9,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "ballet.act": {
+  "cue": "ballet.act",
+  "take": "chunk",
+  "role": "ballet",
+  "display": "dance",
+  "spoken": "dance.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "ballet_act.mp3",
+  "dur": 0.83,
+  "wpm": 72,
+  "asr_wer": 0.0,
+  "heard": [
+   "Dance",
+   "Dance."
+  ],
+  "lufs": -16.5,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "ballet.cost": {
+  "cue": "ballet.cost",
+  "take": "chunk",
+  "role": "ballet",
+  "display": "a ballet dress",
+  "spoken": "a ballet dress.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "ballet_cost.mp3",
+  "dur": 1.51,
+  "wpm": 119,
+  "asr_wer": 0.0,
+  "heard": [
+   "a ballet dress",
+   "A ballet dress."
+  ],
+  "lufs": -17.9,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "ballet.l1_L": {
+  "cue": "ballet.l1",
+  "take": "L",
+  "role": "ballet",
+  "display": "When I grow up, I want to be a ballet dancer.",
+  "spoken": "When I grow up, I want to be a ballet dancer.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "ballet_l1_L.mp3",
+  "dur": 3.9,
+  "wpm": 169,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a ballet dancer.",
+   "When I grow up, I want to be a ballet dancer."
+  ],
+  "lufs": -17.1,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "ballet.l2_L": {
+  "cue": "ballet.l2",
+  "take": "L",
+  "role": "ballet",
+  "display": "I'll have ballet shoes.",
+  "spoken": "I'll have ballet shoes.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "ballet_l2_L.mp3",
+  "dur": 1.73,
+  "wpm": 139,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have ballet shoes.",
+   "I'll have ballet shoes."
+  ],
+  "lufs": -21.2,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "ballet.l3_L": {
+  "cue": "ballet.l3",
+  "take": "L",
+  "role": "ballet",
+  "display": "I love to dance!",
+  "spoken": "I love to dance!",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "ballet_l3_L.mp3",
+  "dur": 1.49,
+  "wpm": 161,
+  "asr_wer": 0.0,
+  "heard": [
+   "I love to dance.",
+   "I love to dance."
+  ],
+  "lufs": -19.4,
+  "peak": -1.7,
+  "review": "unreviewed"
+ },
+ "ballet.intro_L": {
+  "cue": "ballet.intro",
+  "take": "L",
+  "role": "ballet",
+  "display": "When I grow up, I want to be a ballet dancer. I'll have ballet shoes. I love to dance!",
+  "spoken": "When I grow up, I want to be a ballet dancer. I'll have ballet shoes. I love to dance!",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "ballet_intro_L.mp3",
+  "dur": 8.52,
+  "wpm": 134,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a ballet dancer. I'll have ballet shoes. I love to dance.",
+   "When I grow up, I want to be a ballet dancer. I'll have ballet shoes. I love to dance."
+  ],
+  "lufs": -17.5,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "ballet.c_L": {
+  "cue": "ballet.c",
+  "take": "L",
+  "role": "ballet",
+  "display": "I'm wearing a ballet dress.",
+  "spoken": "I'm wearing a ballet dress.",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "ballet_c_L.mp3",
+  "dur": 2.03,
+  "wpm": 148,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a ballet dress.",
+   "I'm wearing a ballet dress."
+  ],
+  "lufs": -21.7,
+  "peak": -2.7,
+  "review": "unreviewed"
+ },
+ "ballet.l1_N": {
+  "cue": "ballet.l1",
+  "take": "N",
+  "role": "ballet",
+  "display": "When I grow up, I want to be a ballet dancer.",
+  "spoken": "When I grow up, I want to be a ballet dancer.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "ballet_l1_N.mp3",
+  "dur": 2.84,
+  "wpm": 233,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a ballet dancer.",
+   "When I grow up, I want to be a ballet dancer."
+  ],
+  "lufs": -18.5,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "ballet.l2_N": {
+  "cue": "ballet.l2",
+  "take": "N",
+  "role": "ballet",
+  "display": "I'll have ballet shoes.",
+  "spoken": "I'll have ballet shoes.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "ballet_l2_N.mp3",
+  "dur": 1.45,
+  "wpm": 165,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have ballet shoes.",
+   "I'll have ballet shoes."
+  ],
+  "lufs": -21.6,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "ballet.l3_N": {
+  "cue": "ballet.l3",
+  "take": "N",
+  "role": "ballet",
+  "display": "I love to dance!",
+  "spoken": "I love to dance!",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "ballet_l3_N.mp3",
+  "dur": 1.24,
+  "wpm": 194,
+  "asr_wer": 0.0,
+  "heard": [
+   "I love to dance.",
+   "I love to dance."
+  ],
+  "lufs": -19.0,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "ballet.intro_N": {
+  "cue": "ballet.intro",
+  "take": "N",
+  "role": "ballet",
+  "display": "When I grow up, I want to be a ballet dancer. I'll have ballet shoes. I love to dance!",
+  "spoken": "When I grow up, I want to be a ballet dancer. I'll have ballet shoes. I love to dance!",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "ballet_intro_N.mp3",
+  "dur": 6.25,
+  "wpm": 183,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a ballet dancer. I'll have ballet shoes. I love to dance.",
+   "When I grow up, I want to be a ballet dancer. I'll have ballet shoes. I love to dance."
+  ],
+  "lufs": -17.3,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "ballet.c_N": {
+  "cue": "ballet.c",
+  "take": "N",
+  "role": "ballet",
+  "display": "I'm wearing a ballet dress.",
+  "spoken": "I'm wearing a ballet dress.",
+  "voice": "af_bella",
+  "speed": 0.88,
+  "file": "ballet_c_N.mp3",
+  "dur": 1.45,
+  "wpm": 207,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a ballet dress.",
+   "I'm wearing a ballet dress."
+  ],
+  "lufs": -20.4,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "photographer.a": {
+  "cue": "photographer.a",
+  "take": "chunk",
+  "role": "photographer",
+  "display": "a photographer",
+  "spoken": "a photographer.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "photographer_a.mp3",
+  "dur": 1.79,
+  "wpm": 67,
+  "asr_wer": 0.0,
+  "heard": [
+   "A photographer.",
+   "a photographer."
+  ],
+  "lufs": -20.4,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "photographer.want": {
+  "cue": "photographer.want",
+  "take": "chunk",
+  "role": "photographer",
+  "display": "I want to be a photographer.",
+  "spoken": "I want to be a photographer.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "photographer_want.mp3",
+  "dur": 2.48,
+  "wpm": 145,
+  "asr_wer": 0.0,
+  "heard": [
+   "I want to be a photographer.",
+   "I want to be a photographer."
+  ],
+  "lufs": -21.1,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "photographer.prop": {
+  "cue": "photographer.prop",
+  "take": "chunk",
+  "role": "photographer",
+  "display": "a camera",
+  "spoken": "a camera.",
+  "voice": "am_michael",
+  "speed": 0.64,
+  "file": "photographer_prop.mp3",
+  "dur": 1.62,
+  "wpm": 74,
+  "asr_wer": 0.0,
+  "heard": [
+   "A camera",
+   "A camera."
+  ],
+  "lufs": -19.9,
+  "peak": -2.3,
+  "review": "unreviewed"
+ },
+ "photographer.act": {
+  "cue": "photographer.act",
+  "take": "chunk",
+  "role": "photographer",
+  "display": "take beautiful pictures",
+  "spoken": "take beautiful pictures.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "photographer_act.mp3",
+  "dur": 2.35,
+  "wpm": 76,
+  "asr_wer": 0.0,
+  "heard": [
+   "Take beautiful pictures.",
+   "Take beautiful pictures."
+  ],
+  "lufs": -19.5,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "photographer.cost": {
+  "cue": "photographer.cost",
+  "take": "chunk",
+  "role": "photographer",
+  "display": "a blue shirt",
+  "spoken": "a blue shirt.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "photographer_cost.mp3",
+  "dur": 1.58,
+  "wpm": 114,
+  "asr_wer": 0.0,
+  "heard": [
+   "A blue shirt.",
+   "A blue shirt."
+  ],
+  "lufs": -19.4,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "photographer.l1_L": {
+  "cue": "photographer.l1",
+  "take": "L",
+  "role": "photographer",
+  "display": "When I grow up, I want to be a photographer.",
+  "spoken": "When I grow up, I want to be a photographer.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "photographer_l1_L.mp3",
+  "dur": 4.05,
+  "wpm": 148,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a photographer.",
+   "When I grow up I want to be a photographer."
+  ],
+  "lufs": -17.3,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "photographer.l2_L": {
+  "cue": "photographer.l2",
+  "take": "L",
+  "role": "photographer",
+  "display": "I'll have a camera.",
+  "spoken": "I'll have a camera.",
+  "voice": "am_michael",
+  "speed": 0.6799999999999999,
+  "file": "photographer_l2_L.mp3",
+  "dur": 1.99,
+  "wpm": 121,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have a camera.",
+   "I'll have a camera."
+  ],
+  "lufs": -20.7,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "photographer.l3_L": {
+  "cue": "photographer.l3",
+  "take": "L",
+  "role": "photographer",
+  "display": "I'll take beautiful pictures.",
+  "spoken": "I'll take beautiful pictures.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "photographer_l3_L.mp3",
+  "dur": 2.63,
+  "wpm": 91,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll take beautiful pictures.",
+   "I'll take beautiful pictures."
+  ],
+  "lufs": -23.6,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "photographer.intro_L": {
+  "cue": "photographer.intro",
+  "take": "L",
+  "role": "photographer",
+  "display": "When I grow up, I want to be a photographer. I'll have a camera. I'll take beautiful pictures.",
+  "spoken": "When I grow up, I want to be a photographer. I'll have a camera. I'll take beautiful pictures.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "photographer_intro_L.mp3",
+  "dur": 9.92,
+  "wpm": 109,
+  "asr_wer": 0.05,
+  "heard": [
+   "When I grow up, I want to be a photographer. So I'll have a camera. I'll take beautiful pictures.",
+   "When I grow up, I want to be a photographer. I'll have a camera. I'll take beautiful pictures."
+  ],
+  "lufs": -17.7,
+  "peak": -1.3,
+  "review": "unreviewed"
+ },
+ "photographer.c_L": {
+  "cue": "photographer.c",
+  "take": "L",
+  "role": "photographer",
+  "display": "I'm wearing a blue shirt.",
+  "spoken": "I'm wearing a blue shirt.",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "photographer_c_L.mp3",
+  "dur": 2.2,
+  "wpm": 136,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a blue shirt.",
+   "I'm wearing a blue shirt."
+  ],
+  "lufs": -22.4,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "photographer.h_L": {
+  "cue": "photographer.h",
+  "take": "L",
+  "role": "photographer",
+  "display": "What about you, Ballet Dancer?",
+  "spoken": "What about you, Ballet Dancer?",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "photographer_h_L.mp3",
+  "dur": 2.59,
+  "wpm": 116,
+  "asr_wer": 0.0,
+  "heard": [
+   "What about you, ballet dancer?",
+   "What about you, ballet dancer?"
+  ],
+  "lufs": -20.9,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "photographer.l1_N": {
+  "cue": "photographer.l1",
+  "take": "N",
+  "role": "photographer",
+  "display": "When I grow up, I want to be a photographer.",
+  "spoken": "When I grow up, I want to be a photographer.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "photographer_l1_N.mp3",
+  "dur": 3.09,
+  "wpm": 194,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a photographer.",
+   "When I grow up, I want to be a photographer."
+  ],
+  "lufs": -16.8,
+  "peak": -1.6,
+  "review": "unreviewed"
+ },
+ "photographer.l2_N": {
+  "cue": "photographer.l2",
+  "take": "N",
+  "role": "photographer",
+  "display": "I'll have a camera.",
+  "spoken": "I'll have a camera.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "photographer_l2_N.mp3",
+  "dur": 1.38,
+  "wpm": 174,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have a camera.",
+   "I'll have a camera."
+  ],
+  "lufs": -20.4,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "photographer.l3_N": {
+  "cue": "photographer.l3",
+  "take": "N",
+  "role": "photographer",
+  "display": "I'll take beautiful pictures.",
+  "spoken": "I'll take beautiful pictures.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "photographer_l3_N.mp3",
+  "dur": 1.97,
+  "wpm": 122,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll take beautiful pictures.",
+   "I'll take beautiful pictures."
+  ],
+  "lufs": -23.9,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "photographer.intro_N": {
+  "cue": "photographer.intro",
+  "take": "N",
+  "role": "photographer",
+  "display": "When I grow up, I want to be a photographer. I'll have a camera. I'll take beautiful pictures.",
+  "spoken": "When I grow up, I want to be a photographer. I'll have a camera. I'll take beautiful pictures.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "photographer_intro_N.mp3",
+  "dur": 7.16,
+  "wpm": 151,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a photographer. I'll have a camera. I'll take beautiful pictures.",
+   "When I grow up, I want to be a photographer. I'll have a camera. I'll take beautiful pictures."
+  ],
+  "lufs": -17.4,
+  "peak": -1.6,
+  "review": "unreviewed"
+ },
+ "photographer.c_N": {
+  "cue": "photographer.c",
+  "take": "N",
+  "role": "photographer",
+  "display": "I'm wearing a blue shirt.",
+  "spoken": "I'm wearing a blue shirt.",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "photographer_c_N.mp3",
+  "dur": 1.75,
+  "wpm": 172,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a blue shirt.",
+   "I'm wearing a blue shirt."
+  ],
+  "lufs": -20.8,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "photographer.h_N": {
+  "cue": "photographer.h",
+  "take": "N",
+  "role": "photographer",
+  "display": "What about you, Ballet Dancer?",
+  "spoken": "What about you, Ballet Dancer?",
+  "voice": "am_michael",
+  "speed": 0.88,
+  "file": "photographer_h_N.mp3",
+  "dur": 2.01,
+  "wpm": 149,
+  "asr_wer": 0.0,
+  "heard": [
+   "What about you, ballet dancer?",
+   "What about you, ballet dancer?"
+  ],
+  "lufs": -20.7,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "teacher.opening1_L": {
+  "cue": "teacher.opening1",
+  "take": "L",
+  "role": "teacher",
+  "display": "Hello, everyone!",
+  "spoken": "Hello, everyone!",
+  "voice": "af_sarah",
+  "speed": 0.72,
+  "file": "teacher_opening1_L.mp3",
+  "dur": 1.72,
+  "wpm": 70,
+  "asr_wer": 0.0,
+  "heard": [
+   "Hello, everyone.",
+   "Hello everyone."
+  ],
+  "lufs": -20.9,
+  "peak": -2.4,
+  "review": "unreviewed"
+ },
+ "teacher.opening1_N": {
+  "cue": "teacher.opening1",
+  "take": "N",
+  "role": "teacher",
+  "display": "Hello, everyone!",
+  "spoken": "Hello, everyone!",
+  "voice": "af_sarah",
+  "speed": 0.88,
+  "file": "teacher_opening1_N.mp3",
+  "dur": 1.26,
+  "wpm": 95,
+  "asr_wer": 0.0,
+  "heard": [
+   "Hello everyone.",
+   "Hello everyone."
+  ],
+  "lufs": -20.2,
+  "peak": -2.3,
+  "review": "unreviewed"
+ },
+ "teacher.opening2_L": {
+  "cue": "teacher.opening2",
+  "take": "L",
+  "role": "teacher",
+  "display": "I'm a teacher, and I have books.",
+  "spoken": "I'm a teacher, and I have books.",
+  "voice": "af_sarah",
+  "speed": 0.72,
+  "file": "teacher_opening2_L.mp3",
+  "dur": 2.6,
+  "wpm": 162,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm a teacher and I have books.",
+   "I'm a teacher and I have books."
+  ],
+  "lufs": -20.5,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "teacher.opening2_N": {
+  "cue": "teacher.opening2",
+  "take": "N",
+  "role": "teacher",
+  "display": "I'm a teacher, and I have books.",
+  "spoken": "I'm a teacher, and I have books.",
+  "voice": "af_sarah",
+  "speed": 0.88,
+  "file": "teacher_opening2_N.mp3",
+  "dur": 1.96,
+  "wpm": 214,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm a teacher and I have books.",
+   "I'm a teacher and I have books."
+  ],
+  "lufs": -20.8,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "teacher.opening3_L": {
+  "cue": "teacher.opening3",
+  "take": "L",
+  "role": "teacher",
+  "display": "I want to help children learn.",
+  "spoken": "I want to help children learn.",
+  "voice": "af_sarah",
+  "speed": 0.72,
+  "file": "teacher_opening3_L.mp3",
+  "dur": 2.28,
+  "wpm": 158,
+  "asr_wer": 0.0,
+  "heard": [
+   "I want to help children learn.",
+   "I want to help children learn."
+  ],
+  "lufs": -18.3,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "teacher.opening3_N": {
+  "cue": "teacher.opening3",
+  "take": "N",
+  "role": "teacher",
+  "display": "I want to help children learn.",
+  "spoken": "I want to help children learn.",
+  "voice": "af_sarah",
+  "speed": 0.88,
+  "file": "teacher_opening3_N.mp3",
+  "dur": 1.7,
+  "wpm": 212,
+  "asr_wer": 0.0,
+  "heard": [
+   "I want to help children learn.",
+   "I want to help children learn."
+  ],
+  "lufs": -22.0,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "teacher.opening4_L": {
+  "cue": "teacher.opening4",
+  "take": "L",
+  "role": "teacher",
+  "display": "Today, we will talk about our dream jobs!",
+  "spoken": "Today, we will talk about our dream jobs!",
+  "voice": "af_sarah",
+  "speed": 0.72,
+  "file": "teacher_opening4_L.mp3",
+  "dur": 3.22,
+  "wpm": 149,
+  "asr_wer": 0.0,
+  "heard": [
+   "Today, we will talk about our dream jobs.",
+   "Today, we will talk about our dream jobs."
+  ],
+  "lufs": -16.3,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "teacher.opening4_N": {
+  "cue": "teacher.opening4",
+  "take": "N",
+  "role": "teacher",
+  "display": "Today, we will talk about our dream jobs!",
+  "spoken": "Today, we will talk about our dream jobs!",
+  "voice": "af_sarah",
+  "speed": 0.88,
+  "file": "teacher_opening4_N.mp3",
+  "dur": 2.5,
+  "wpm": 192,
+  "asr_wer": 0.0,
+  "heard": [
+   "Today, we will talk about our dream jobs.",
+   "Today, we will talk about our dream jobs."
+  ],
+  "lufs": -17.1,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "teacher.opening5_L": {
+  "cue": "teacher.opening5",
+  "take": "L",
+  "role": "teacher",
+  "display": "Let's meet everyone and hear about their jobs!",
+  "spoken": "Let's meet everyone and hear about their jobs!",
+  "voice": "af_sarah",
+  "speed": 0.72,
+  "file": "teacher_opening5_L.mp3",
+  "dur": 3.41,
+  "wpm": 141,
+  "asr_wer": 0.0,
+  "heard": [
+   "Let's meet everyone and hear about their jobs.",
+   "Let's meet everyone and hear about their jobs."
+  ],
+  "lufs": -17.4,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "teacher.opening5_N": {
+  "cue": "teacher.opening5",
+  "take": "N",
+  "role": "teacher",
+  "display": "Let's meet everyone and hear about their jobs!",
+  "spoken": "Let's meet everyone and hear about their jobs!",
+  "voice": "af_sarah",
+  "speed": 0.88,
+  "file": "teacher_opening5_N.mp3",
+  "dur": 2.65,
+  "wpm": 181,
+  "asr_wer": 0.0,
+  "heard": [
+   "Let's meet everyone and hear about their jobs.",
+   "Let's meet everyone and hear about their jobs."
+  ],
+  "lufs": -21.8,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "teacher.clothes1_L": {
+  "cue": "teacher.clothes1",
+  "take": "L",
+  "role": "teacher",
+  "display": "Thank you!",
+  "spoken": "Thank you!",
+  "voice": "af_sarah",
+  "speed": 0.72,
+  "file": "teacher_clothes1_L.mp3",
+  "dur": 1.17,
+  "wpm": 102,
+  "asr_wer": 0.5,
+  "heard": [
+   "A thank you.",
+   "A thank you."
+  ],
+  "lufs": -19.7,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "teacher.clothes1_N": {
+  "cue": "teacher.clothes1",
+  "take": "N",
+  "role": "teacher",
+  "display": "Thank you!",
+  "spoken": "Thank you!",
+  "voice": "af_sarah",
+  "speed": 0.88,
+  "file": "teacher_clothes1_N.mp3",
+  "dur": 0.9,
+  "wpm": 134,
+  "asr_wer": 0.0,
+  "heard": [
+   "Thank you.",
+   "Thank you."
+  ],
+  "lufs": -19.2,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "teacher.clothes2_L": {
+  "cue": "teacher.clothes2",
+  "take": "L",
+  "role": "teacher",
+  "display": "I'm wearing glasses.",
+  "spoken": "I'm wearing glasses.",
+  "voice": "af_sarah",
+  "speed": 0.72,
+  "file": "teacher_clothes2_L.mp3",
+  "dur": 1.9,
+  "wpm": 95,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing glasses.",
+   "I'm wearing glasses."
+  ],
+  "lufs": -18.5,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "teacher.clothes2_N": {
+  "cue": "teacher.clothes2",
+  "take": "N",
+  "role": "teacher",
+  "display": "I'm wearing glasses.",
+  "spoken": "I'm wearing glasses.",
+  "voice": "af_sarah",
+  "speed": 0.88,
+  "file": "teacher_clothes2_N.mp3",
+  "dur": 1.38,
+  "wpm": 130,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing glasses.",
+   "I'm wearing glasses."
+  ],
+  "lufs": -20.9,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "teacher.clothes3_L": {
+  "cue": "teacher.clothes3",
+  "take": "L",
+  "role": "teacher",
+  "display": "What are you wearing, Doctor?",
+  "spoken": "What are you wearing, Doctor?",
+  "voice": "af_sarah",
+  "speed": 0.72,
+  "file": "teacher_clothes3_L.mp3",
+  "dur": 1.98,
+  "wpm": 151,
+  "asr_wer": 0.0,
+  "heard": [
+   "What are you wearing, doctor?",
+   "What are you wearing, Doctor?"
+  ],
+  "lufs": -18.9,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "teacher.clothes3_N": {
+  "cue": "teacher.clothes3",
+  "take": "N",
+  "role": "teacher",
+  "display": "What are you wearing, Doctor?",
+  "spoken": "What are you wearing, Doctor?",
+  "voice": "af_sarah",
+  "speed": 0.88,
+  "file": "teacher_clothes3_N.mp3",
+  "dur": 1.49,
+  "wpm": 201,
+  "asr_wer": 0.0,
+  "heard": [
+   "What are you wearing, doctor?",
+   "What are you wearing, Doctor?"
+  ],
+  "lufs": -18.3,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "teacher.closing1_L": {
+  "cue": "teacher.closing1",
+  "take": "L",
+  "role": "teacher",
+  "display": "Wow! You all have wonderful dreams and amazing jobs!",
+  "spoken": "Wow! You all have wonderful dreams and amazing jobs!",
+  "voice": "af_sarah",
+  "speed": 0.72,
+  "file": "teacher_closing1_L.mp3",
+  "dur": 5.5,
+  "wpm": 98,
+  "asr_wer": 0.11,
+  "heard": [
+   "Meanwhile, you all have wonderful dreams and amazing jobs.",
+   "Dewow. You all have wonderful dreams and amazing jobs."
+  ],
+  "lufs": -16.9,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "teacher.closing1_N": {
+  "cue": "teacher.closing1",
+  "take": "N",
+  "role": "teacher",
+  "display": "Wow! You all have wonderful dreams and amazing jobs!",
+  "spoken": "Wow! You all have wonderful dreams and amazing jobs!",
+  "voice": "af_sarah",
+  "speed": 0.88,
+  "file": "teacher_closing1_N.mp3",
+  "dur": 4.09,
+  "wpm": 132,
+  "asr_wer": 0.0,
+  "heard": [
+   "Wow, you all have wonderful dreams and amazing jobs.",
+   "Wow. You all have wonderful dreams and amazing jobs."
+  ],
+  "lufs": -16.6,
+  "peak": -1.7,
+  "review": "unreviewed"
+ },
+ "teacher.closing2_L": {
+  "cue": "teacher.closing2",
+  "take": "L",
+  "role": "teacher",
+  "display": "Let's clap for everyone's dreams!",
+  "spoken": "Let's clap for everyone's dreams!",
+  "voice": "af_sarah",
+  "speed": 0.72,
+  "file": "teacher_closing2_L.mp3",
+  "dur": 2.6,
+  "wpm": 115,
+  "asr_wer": 0.0,
+  "heard": [
+   "Let's clap for everyone's dreams.",
+   "Let's clap for everyone's dreams."
+  ],
+  "lufs": -20.1,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "teacher.closing2_N": {
+  "cue": "teacher.closing2",
+  "take": "N",
+  "role": "teacher",
+  "display": "Let's clap for everyone's dreams!",
+  "spoken": "Let's clap for everyone's dreams!",
+  "voice": "af_sarah",
+  "speed": 0.88,
+  "file": "teacher_closing2_N.mp3",
+  "dur": 1.98,
+  "wpm": 151,
+  "asr_wer": 0.0,
+  "heard": [
+   "Let's clap for everyone's dreams.",
+   "Let's clap for everyone's dreams."
+  ],
+  "lufs": -19.2,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "teacher.closing3_L": {
+  "cue": "teacher.closing3",
+  "take": "L",
+  "role": "teacher",
+  "display": "They are all so special!",
+  "spoken": "They are all so special!",
+  "voice": "af_sarah",
+  "speed": 0.72,
+  "file": "teacher_closing3_L.mp3",
+  "dur": 1.86,
+  "wpm": 162,
+  "asr_wer": 0.4,
+  "heard": [
+   "They are also special.",
+   "They are all so special."
+  ],
+  "lufs": -19.3,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "teacher.closing3_N": {
+  "cue": "teacher.closing3",
+  "take": "N",
+  "role": "teacher",
+  "display": "They are all so special!",
+  "spoken": "They are all so special!",
+  "voice": "af_sarah",
+  "speed": 0.88,
+  "file": "teacher_closing3_N.mp3",
+  "dur": 1.43,
+  "wpm": 210,
+  "asr_wer": 0.4,
+  "heard": [
+   "They are also special.",
+   "They are also special."
+  ],
+  "lufs": -18.3,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "teacher.a": {
+  "cue": "teacher.a",
+  "take": "chunk",
+  "role": "teacher",
+  "display": "a teacher",
+  "spoken": "a teacher.",
+  "voice": "af_sarah",
+  "speed": 0.6799999999999999,
+  "file": "teacher_a.mp3",
+  "dur": 1.32,
+  "wpm": 91,
+  "asr_wer": 0.0,
+  "heard": [
+   "a teacher",
+   "A teacher."
+  ],
+  "lufs": -18.7,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "teacher.prop": {
+  "cue": "teacher.prop",
+  "take": "chunk",
+  "role": "teacher",
+  "display": "books",
+  "spoken": "books.",
+  "voice": "af_sarah",
+  "speed": 0.72,
+  "file": "teacher_prop.mp3",
+  "dur": 0.9,
+  "wpm": 67,
+  "asr_wer": 1.0,
+  "heard": [
+   "My books.",
+   "And books."
+  ],
+  "lufs": -16.4,
+  "peak": -3.6,
+  "review": "unreviewed"
+ },
+ "teacher.cost": {
+  "cue": "teacher.cost",
+  "take": "chunk",
+  "role": "teacher",
+  "display": "glasses",
+  "spoken": "glasses.",
+  "voice": "af_sarah",
+  "speed": 0.72,
+  "file": "teacher_cost.mp3",
+  "dur": 1.17,
+  "wpm": 51,
+  "asr_wer": 1.0,
+  "heard": [
+   "and glasses",
+   "and glasses."
+  ],
+  "lufs": -16.5,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "student.line1_L": {
+  "cue": "student.line1",
+  "take": "L",
+  "role": "student",
+  "display": "Now let's talk about what we are wearing!",
+  "spoken": "Now let's talk about what we are wearing!",
+  "voice": "am_puck",
+  "speed": 0.72,
+  "file": "student_line1_L.mp3",
+  "dur": 2.64,
+  "wpm": 182,
+  "asr_wer": 0.0,
+  "heard": [
+   "Now let's talk about what we are wearing.",
+   "Now let's talk about what we are wearing."
+  ],
+  "lufs": -17.4,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "student.line1_N": {
+  "cue": "student.line1",
+  "take": "N",
+  "role": "student",
+  "display": "Now let's talk about what we are wearing!",
+  "spoken": "Now let's talk about what we are wearing!",
+  "voice": "am_puck",
+  "speed": 0.88,
+  "file": "student_line1_N.mp3",
+  "dur": 2.05,
+  "wpm": 234,
+  "asr_wer": 0.0,
+  "heard": [
+   "Now let's talk about what we are wearing.",
+   "Now let's talk about what we are wearing."
+  ],
+  "lufs": -18.7,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "student.line2_L": {
+  "cue": "student.line2",
+  "take": "L",
+  "role": "student",
+  "display": "We all look amazing in our costumes!",
+  "spoken": "We all look amazing in our costumes!",
+  "voice": "am_puck",
+  "speed": 0.72,
+  "file": "student_line2_L.mp3",
+  "dur": 2.56,
+  "wpm": 164,
+  "asr_wer": 0.0,
+  "heard": [
+   "We all look amazing in our costumes.",
+   "We all look amazing in our costumes."
+  ],
+  "lufs": -18.7,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "student.line2_N": {
+  "cue": "student.line2",
+  "take": "N",
+  "role": "student",
+  "display": "We all look amazing in our costumes!",
+  "spoken": "We all look amazing in our costumes!",
+  "voice": "am_puck",
+  "speed": 0.88,
+  "file": "student_line2_N.mp3",
+  "dur": 2.11,
+  "wpm": 199,
+  "asr_wer": 0.0,
+  "heard": [
+   "We all look amazing in our costumes.",
+   "We all look amazing in our costumes."
+  ],
+  "lufs": -18.5,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "all.dreams_L": {
+  "cue": "all.dreams",
+  "take": "L",
+  "role": "all",
+  "display": "Yes! We have dreams! Big dreams!",
+  "spoken": "Yes! We have dreams! Big dreams!",
+  "voice": "af_kore",
+  "speed": 0.72,
+  "file": "all_dreams_L.mp3",
+  "dur": 5.04,
+  "wpm": 71,
+  "asr_wer": 0.0,
+  "heard": [
+   "Yes, we have dreams. Big dreams.",
+   "Yes. We have dreams. Big dreams."
+  ],
+  "lufs": -15.8,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "all.dreams_N": {
+  "cue": "all.dreams",
+  "take": "N",
+  "role": "all",
+  "display": "Yes! We have dreams! Big dreams!",
+  "spoken": "Yes! We have dreams! Big dreams!",
+  "voice": "af_kore",
+  "speed": 0.88,
+  "file": "all_dreams_N.mp3",
+  "dur": 3.49,
+  "wpm": 103,
+  "asr_wer": 0.0,
+  "heard": [
+   "Yes, we have dreams. Big dreams.",
+   "Yes. We have dreams. Big dreams."
+  ],
+  "lufs": -16.0,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "all.work_L": {
+  "cue": "all.work",
+  "take": "L",
+  "role": "all",
+  "display": "We want to work hard and make our dreams come true!",
+  "spoken": "We want to work hard and make our dreams come true!",
+  "voice": "af_kore",
+  "speed": 0.72,
+  "file": "all_work_L.mp3",
+  "dur": 3.96,
+  "wpm": 167,
+  "asr_wer": 0.0,
+  "heard": [
+   "We want to work hard and make our dreams come true.",
+   "We want to work hard and make our dreams come true."
+  ],
+  "lufs": -16.9,
+  "peak": -3.3,
+  "review": "unreviewed"
+ },
+ "all.work_N": {
+  "cue": "all.work",
+  "take": "N",
+  "role": "all",
+  "display": "We want to work hard and make our dreams come true!",
+  "spoken": "We want to work hard and make our dreams come true!",
+  "voice": "af_kore",
+  "speed": 0.88,
+  "file": "all_work_N.mp3",
+  "dur": 3.02,
+  "wpm": 219,
+  "asr_wer": 0.0,
+  "heard": [
+   "We want to work hard and make our dreams come true.",
+   "We want to work hard and make our dreams come true."
+  ],
+  "lufs": -16.1,
+  "peak": -2.7,
+  "review": "unreviewed"
+ },
+ "all.bye_L": {
+  "cue": "all.bye",
+  "take": "L",
+  "role": "all",
+  "display": "Thank you for watching our show! See you soon!",
+  "spoken": "Thank you for watching our show! See you soon!",
+  "voice": "af_kore",
+  "speed": 0.72,
+  "file": "all_bye_L.mp3",
+  "dur": 4.37,
+  "wpm": 124,
+  "asr_wer": 0.0,
+  "heard": [
+   "Thank you for watching our show. See you soon.",
+   "Thank you for watching our show. See you soon."
+  ],
+  "lufs": -15.1,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "all.bye_N": {
+  "cue": "all.bye",
+  "take": "N",
+  "role": "all",
+  "display": "Thank you for watching our show! See you soon!",
+  "spoken": "Thank you for watching our show! See you soon!",
+  "voice": "af_kore",
+  "speed": 0.88,
+  "file": "all_bye_N.mp3",
+  "dur": 3.24,
+  "wpm": 166,
+  "asr_wer": 0.0,
+  "heard": [
+   "Thank you for watching our show. See you soon.",
+   "Thank you for watching our show. See you soon."
+  ],
+  "lufs": -15.6,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "g.word.teacher": {
+  "cue": "g.word.teacher",
+  "take": "chunk",
+  "role": "guide",
+  "display": "teacher",
+  "spoken": "teacher.",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_word_teacher.mp3",
+  "dur": 1.08,
+  "wpm": 56,
+  "asr_wer": 1.0,
+  "heard": [
+   "A teacher.",
+   "A teacher."
+  ],
+  "lufs": -18.6,
+  "peak": -2.2,
+  "review": "unreviewed"
+ },
+ "g.word.student": {
+  "cue": "g.word.student",
+  "take": "chunk",
+  "role": "guide",
+  "display": "student presenter",
+  "spoken": "student presenter.",
+  "voice": "af_heart",
+  "speed": 0.76,
+  "file": "g_word_student.mp3",
+  "dur": 1.6,
+  "wpm": 75,
+  "asr_wer": 0.0,
+  "heard": [
+   "Student presenter.",
+   "Student presenter."
+  ],
+  "lufs": -18.4,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "g.word.all": {
+  "cue": "g.word.all",
+  "take": "chunk",
+  "role": "guide",
+  "display": "all students",
+  "spoken": "all students.",
+  "voice": "af_heart",
+  "speed": 0.72,
+  "file": "g_word_all.mp3",
+  "dur": 1.46,
+  "wpm": 82,
+  "asr_wer": 0.5,
+  "heard": [
+   "A all students.",
+   "A all students."
+  ],
+  "lufs": -17.5,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "vf.grow": {
+  "cue": "vf.grow",
+  "take": "chunk",
+  "role": "voice-f",
+  "display": "When I grow up,",
+  "spoken": "When I grow up,",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "vf_grow.mp3",
+  "dur": 1.26,
+  "wpm": 191,
+  "asr_wer": 0.0,
+  "heard": [
+   "when I grow up.",
+   "When I grow up."
+  ],
+  "lufs": -17.9,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "vf.iwant": {
+  "cue": "vf.iwant",
+  "take": "chunk",
+  "role": "voice-f",
+  "display": "I want to be",
+  "spoken": "I want to be...",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "vf_iwant.mp3",
+  "dur": 1.4,
+  "wpm": 172,
+  "asr_wer": 0.0,
+  "heard": [
+   "I want to be.",
+   "I want to be."
+  ],
+  "lufs": -18.3,
+  "peak": -2.4,
+  "review": "unreviewed"
+ },
+ "vf.stem": {
+  "cue": "vf.stem",
+  "take": "chunk",
+  "role": "voice-f",
+  "display": "When I grow up, I want to be \u2026",
+  "spoken": "When I grow up, I want to be...",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "vf_stem.mp3",
+  "dur": 2.54,
+  "wpm": 189,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be.",
+   "When I grow up, I want to be."
+  ],
+  "lufs": -18.4,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "vf.have": {
+  "cue": "vf.have",
+  "take": "chunk",
+  "role": "voice-f",
+  "display": "I'll have",
+  "spoken": "I'll have...",
+  "voice": "af_bella",
+  "speed": 0.72,
+  "file": "vf_have.mp3",
+  "dur": 1.09,
+  "wpm": 110,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have.",
+   "I'll have."
+  ],
+  "lufs": -16.7,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "vm.grow": {
+  "cue": "vm.grow",
+  "take": "chunk",
+  "role": "voice-m",
+  "display": "When I grow up,",
+  "spoken": "When I grow up,",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "vm_grow.mp3",
+  "dur": 1.64,
+  "wpm": 146,
+  "asr_wer": 0.0,
+  "heard": [
+   "when I grow up.",
+   "when I grow up."
+  ],
+  "lufs": -20.3,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "vm.iwant": {
+  "cue": "vm.iwant",
+  "take": "chunk",
+  "role": "voice-m",
+  "display": "I want to be",
+  "spoken": "I want to be...",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "vm_iwant.mp3",
+  "dur": 1.7,
+  "wpm": 142,
+  "asr_wer": 0.0,
+  "heard": [
+   "I want to be.",
+   "I want to be."
+  ],
+  "lufs": -19.0,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "vm.stem": {
+  "cue": "vm.stem",
+  "take": "chunk",
+  "role": "voice-m",
+  "display": "When I grow up, I want to be \u2026",
+  "spoken": "When I grow up, I want to be...",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "vm_stem.mp3",
+  "dur": 2.91,
+  "wpm": 165,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be.",
+   "When I grow up I want to be."
+  ],
+  "lufs": -20.4,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "vm.have": {
+  "cue": "vm.have",
+  "take": "chunk",
+  "role": "voice-m",
+  "display": "I'll have",
+  "spoken": "I'll have...",
+  "voice": "am_michael",
+  "speed": 0.72,
+  "file": "vm_have.mp3",
+  "dur": 1.38,
+  "wpm": 87,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have.",
+   "I'll have."
+  ],
+  "lufs": -17.9,
+  "peak": -2.0,
+  "review": "unreviewed"
+ },
+ "vt.grow": {
+  "cue": "vt.grow",
+  "take": "chunk",
+  "role": "voice-t",
+  "display": "When I grow up,",
+  "spoken": "When I grow up,",
+  "voice": "af_sarah",
+  "speed": 0.72,
+  "file": "vt_grow.mp3",
+  "dur": 1.49,
+  "wpm": 161,
+  "asr_wer": 0.25,
+  "heard": [
+   "See when I grow up.",
+   "See when I grow up."
+  ],
+  "lufs": -17.7,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "vt.iwant": {
+  "cue": "vt.iwant",
+  "take": "chunk",
+  "role": "voice-t",
+  "display": "I want to be",
+  "spoken": "I want to be...",
+  "voice": "af_sarah",
+  "speed": 0.72,
+  "file": "vt_iwant.mp3",
+  "dur": 1.56,
+  "wpm": 154,
+  "asr_wer": 0.0,
+  "heard": [
+   "I want to be",
+   "I want to be."
+  ],
+  "lufs": -18.0,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "vt.stem": {
+  "cue": "vt.stem",
+  "take": "chunk",
+  "role": "voice-t",
+  "display": "When I grow up, I want to be \u2026",
+  "spoken": "When I grow up, I want to be...",
+  "voice": "af_sarah",
+  "speed": 0.76,
+  "file": "vt_stem.mp3",
+  "dur": 2.33,
+  "wpm": 206,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be",
+   "When I grow up, I want to be."
+  ],
+  "lufs": -19.8,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "vt.have": {
+  "cue": "vt.have",
+  "take": "chunk",
+  "role": "voice-t",
+  "display": "I'll have",
+  "spoken": "I'll have...",
+  "voice": "af_sarah",
+  "speed": 0.72,
+  "file": "vt_have.mp3",
+  "dur": 1.24,
+  "wpm": 97,
+  "asr_wer": 0.33,
+  "heard": [
+   "And I'll have...",
+   "And I'll have."
+  ],
+  "lufs": -16.4,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "vs.grow": {
+  "cue": "vs.grow",
+  "take": "chunk",
+  "role": "voice-s",
+  "display": "When I grow up,",
+  "spoken": "When I grow up,",
+  "voice": "am_puck",
+  "speed": 0.72,
+  "file": "vs_grow.mp3",
+  "dur": 1.28,
+  "wpm": 188,
+  "asr_wer": 0.0,
+  "heard": [
+   "when I grow up.",
+   "When I grow up."
+  ],
+  "lufs": -16.4,
+  "peak": -2.6,
+  "review": "unreviewed"
+ },
+ "vs.iwant": {
+  "cue": "vs.iwant",
+  "take": "chunk",
+  "role": "voice-s",
+  "display": "I want to be",
+  "spoken": "I want to be...",
+  "voice": "am_puck",
+  "speed": 0.72,
+  "file": "vs_iwant.mp3",
+  "dur": 1.41,
+  "wpm": 170,
+  "asr_wer": 0.0,
+  "heard": [
+   "I want to be...",
+   "I want to be."
+  ],
+  "lufs": -17.4,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "vs.stem": {
+  "cue": "vs.stem",
+  "take": "chunk",
+  "role": "voice-s",
+  "display": "When I grow up, I want to be \u2026",
+  "spoken": "When I grow up, I want to be...",
+  "voice": "am_puck",
+  "speed": 0.64,
+  "file": "vs_stem.mp3",
+  "dur": 2.75,
+  "wpm": 175,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be",
+   "When I grow up I want to be"
+  ],
+  "lufs": -18.5,
+  "peak": -1.9,
+  "review": "unreviewed"
+ },
+ "vs.have": {
+  "cue": "vs.have",
+  "take": "chunk",
+  "role": "voice-s",
+  "display": "I'll have",
+  "spoken": "I'll have...",
+  "voice": "am_puck",
+  "speed": 0.72,
+  "file": "vs_have.mp3",
+  "dur": 1.2,
+  "wpm": 100,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have",
+   "I'll have."
+  ],
+  "lufs": -16.4,
+  "peak": -1.9,
+  "review": "unreviewed"
  }
 }

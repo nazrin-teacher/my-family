@@ -54,4 +54,13 @@ for n,t in enumerate(S.STUDENT['lines']):
     for tk in 'LN':job(f'student.line{n+1}','student',t,V['s'],tk)
 for k in ('dreams','work','bye'):
     for tk in 'LN':job('all.'+k,'all',S.ALL[k],V['all'],tk)
+job('g.word.teacher','guide','teacher.',G,display='teacher')
+job('g.word.student','guide','student presenter.',G,display='student presenter')
+job('g.word.all','guide','all students.',G,display='all students')
+for vk in ('f','m','t','s'):
+    v=V[vk]
+    job(f'v{vk}.grow','voice-'+vk,'When I grow up,',v,display='When I grow up,')
+    job(f'v{vk}.iwant','voice-'+vk,'I want to be...',v,display='I want to be')
+    job(f'v{vk}.stem','voice-'+vk,'When I grow up, I want to be...',v,display='When I grow up, I want to be …')
+    job(f'v{vk}.have','voice-'+vk,"I'll have...",v,display="I'll have")
 print('DONE',len(rep))
