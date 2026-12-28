@@ -16,6 +16,8 @@ function iconBtn(ctx, icon, style, label) {
   ctx.area.append(b); return b;
 }
 function tapOnce(el, glow = true) { return new Promise(res => { if (glow) el.classList.add('glow-me'); el.animate && !S.reduce && el.animate([{ transform: 'scale(1)' }, { transform: 'scale(1.06)' }, { transform: 'scale(1)' }], { duration: 1400, iterations: Infinity }); el.onclick = () => { el.onclick = null; el.getAnimations && el.getAnimations().forEach(a => a.cancel()); res(); }; }); }
+/* clothes that the original picture does not show get their own picture card */
+function costCard(ctx, id, style) { if (!role(id).costimg) return; const c = h(`<div class="propcard"><img src="img/prop/${role(id).costimg}.webp" alt="${role(id).cost}" draggable="false"></div>`); Object.assign(c.style, { position: 'absolute', inset: 'auto' }, style); ctx.area.append(c); }
 const lineCue = (id, k) => id + '.' + k;
 
 /* ================= BUILD A LINE ================= */
@@ -24,9 +26,8 @@ GAMES.buildline = {
   tip: { prompt: 'Listen, then show me. We build the line one piece at a time.', gesture: 'role', prop: 'role', nonverbal: 'Pointing to the picture, lifting the prop or doing the gesture completes the step.' },
   items() {
     const id = S.role, r = role(id);
-    if (r.kind === 'job') return ['find', 'a', 'want', 'l1', 'prop', 'act', 'intro', 'cost'].map(k => ({ id, k }));
+    if (r.kind === 'job') return ['find', 'a', 'want', 'l1', 'prop', 'act', 'intro', 'cost'].flatMap(k => k === 'cost' && r.t ? [...r.t.map((x, n) => ({ id, k: 'line', cue: `${id}.line${n + 1}` })), { id, k }] : [{ id, k }]);
     if (id === 'teacher') return [...D.TEACHER.opening.map((t, n) => `opening${n + 1}`), ...D.TEACHER.clothes.map((t, n) => `clothes${n + 1}`), ...D.TEACHER.closing.map((t, n) => `closing${n + 1}`)].map(c => ({ id, k: 'line', cue: 'teacher.' + c }));
-    if (id === 'student') return ['line1', 'line2'].map(c => ({ id, k: 'line', cue: 'student.' + c }));
     return ['dreams', 'work', 'bye'].map(c => ({ id: 'all', k: 'line', cue: 'all.' + c }));
   },
   assets: it => [`img/char/${it.id}.webp`, `img/bg/${it.id}.webp`],
@@ -60,8 +61,9 @@ GAMES.buildline = {
     if (k === 'a') { target = h('<button class="hot" aria-label="Character" style="inset:0;border-radius:30px"></button>'); chE.append(target); target.classList.add('glow'); }
     else if (k === 'prop' && r.box) { target = hotspot(chE, id); target.classList.add('glow'); }
     else target = iconBtn(ctx, steps.icon, 'left:830px;top:120px', steps.label);
-    if (k === 'prop' && !r.box && hasPropImg(id)) { const pc = propEl(id); Object.assign(pc.style, { left: '1020px', top: '60px', width: '330px', height: '300px', inset: 'auto' }); pc.style.position = 'absolute'; ctx.area.append(pc); }
-    if (k === 'cost') { const nx = chain()[chain().indexOf(id) + 1]; if (nx) { const n = chEl(nx, { card: true, label: false }); Object.assign(n.style, { left: '800px', top: '320px', width: '210px', height: '260px', opacity: .9 }); ctx.area.append(n); } }
+    if (k === 'prop' && !r.box && hasPropImg(id)) { const pc = propEl(id); Object.assign(pc.style, { position: 'absolute', inset: 'auto', left: '785px', top: '300px', width: '245px', height: '290px' }); ctx.area.append(pc); }
+    if (k === 'cost') { const nx = nextOf(id); if (nx) { const n = chEl(nx, { card: true, label: false }); Object.assign(n.style, { left: '800px', top: '320px', width: '210px', height: '260px', opacity: .9 }); ctx.area.append(n); } }
+    if (k === 'cost') costCard(ctx, id, { left: '1175px', top: '490px', width: '180px', height: '200px' });
     const run = async () => { for (const c of steps.pre) { if (!ctx.alive()) return; if (steps.lift && c === steps.cue) { chE.classList.remove('lift'); void chE.offsetWidth; chE.classList.add('lift'); } await play(c, { kind: c.endsWith('.intro') || c.endsWith('.c') || c.includes('.h') ? 'cue' : 'frag', owner: chE }); await wait(250); } };
     ctx.replay = run;
     await ins(k === 'prop' ? 'Find it!' : 'Look!'); if (!ctx.alive()) return;
@@ -138,7 +140,7 @@ GAMES.missing = {
 GAMES.memory = {
   title: 'Memory Game', group: 'discover', icon: 'cards', face: 'chef',
   tip: { prompt: 'Find a pair: the friend and the thing they have.', gesture: 'Turn a card with your hand.', prop: '—', nonverbal: 'Choosing a card with a pointing finger counts.' },
-  items: () => [{ set: [firstRole(withProp()), ...shuffle(withProp().map(r => r.id).filter(x => x !== S.role))].slice(0, S.choices >= 3 ? 4 : 3) }],
+  items: () => { const f = firstRole(withProp()), set = [f]; for (const x of shuffle(withProp().map(r => r.id))) if (!set.includes(x) && !set.some(y => sameProp(x, y))) set.push(x); return [{ set: set.slice(0, S.choices >= 3 ? 4 : 3) }]; },
   async round(ctx) {
     const set = ctx.item.set, deck = shuffle([...set.map(id => ({ id, t: 'c' })), ...set.map(id => ({ id, t: 'p' }))]);
     const cols = deck.length > 6 ? 4 : 3, W = cols === 4 ? 250 : 270, H = 300;
@@ -170,7 +172,7 @@ GAMES.whose = {
   items: () => roundTargets(withProp(), 5).map(t => ({ t })),
   async round(ctx) {
     const t = ctx.item.t, pc = propEl(t); Object.assign(pc.style, { position: 'absolute', inset: 'auto', left: '130px', top: '80px', width: '420px', height: '460px' }); ctx.area.append(pc);
-    const wrap = optionsRow(ctx, shuffle([t, ...distractors(t, withProp().map(x => x.id), nChoices() - 1)]), x => chEl(x, { card: true, bg: true }), { w: 300, hgt: 420 });
+    const wrap = optionsRow(ctx, shuffle([t, ...distractors(t, propOthers(t), nChoices() - 1)]), x => chEl(x, { card: true, bg: true }), { w: 300, hgt: 420 });
     wrap.style.left = '600px'; wrap.style.right = '110px'; wrap.style.gap = '26px'; wrap.style.top = '40px';
     const say = () => play(t + '.prop', { kind: 'frag' }); ctx.replay = say;
     await ins('Whose is it?'); if (!ctx.alive()) return; await say();
@@ -187,7 +189,7 @@ GAMES.packbag = {
   async round(ctx) {
     const t = ctx.item.t, chE = bigChar(ctx, t, { x: 130, y: 40, w: 440, h: 560 });
     const wrap = h('<div style="position:absolute;left:640px;right:110px;top:30px;height:330px;display:flex;justify-content:center;gap:26px"></div>'); ctx.area.append(wrap);
-    shuffle([t, ...distractors(t, withProp().map(x => x.id), nChoices() - 1)]).forEach(id => { const b = h(`<button class="opt" data-id="${id}" style="width:250px;height:300px;flex-basis:250px;touch-action:none"></button>`); b.append(propEl(id)); wrap.append(b); });
+    shuffle([t, ...distractors(t, propOthers(t), nChoices() - 1)]).forEach(id => { const b = h(`<button class="opt" data-id="${id}" style="width:250px;height:300px;flex-basis:250px;touch-action:none"></button>`); b.append(propEl(id)); wrap.append(b); });
     const bag = h(`<div style="position:absolute;left:880px;top:420px;width:300px;height:250px;border-radius:30px 30px 60px 60px;background:linear-gradient(#b4562a,#7d3414);box-shadow:inset 0 -14px 0 rgba(0,0,0,.2),0 10px 0 rgba(0,0,0,.25);display:grid;place-items:center">${svg('bag').replace('<svg', '<svg style="width:120px;height:120px;stroke:#ffe0b8;fill:none;stroke-width:1.6"')}</div>`); ctx.area.append(bag);
     wrap.querySelectorAll('.opt').forEach(o => {   /* drag to the bag, or simply tap */
       let st = null;
@@ -312,9 +314,8 @@ GAMES.mic = {
 /* ================= REHEARSE ================= */
 function myLines(id) {
   const r = role(id);
-  if (r.kind === 'job') return [{ name: 'My job', cues: [id + '.intro'], frags: [id + '.a', id + '.want', id + '.prop', id + '.act'] }, { name: 'My costume', cues: [id + '.c', ...(handoffText(id) ? [handoffCue(id)] : [])], frags: [id + '.cost'] }];
+  if (r.kind === 'job') return [{ name: 'My job', cues: [id + '.intro'], frags: [id + '.a', id + '.want', id + '.prop', id + '.act'] }, ...(r.t ? [{ name: 'Start the costume scene', cues: r.t.map((x, n) => `${id}.line${n + 1}`), frags: [] }] : []), { name: 'My costume', cues: [id + '.c', ...(handoffText(id) ? [handoffCue(id)] : [])], frags: [id + '.cost'] }];
   if (id === 'teacher') return [['Opening', 'opening', 5], ['Costumes', 'clothes', 3], ['Closing', 'closing', 3]].map(([n, k, c]) => ({ name: n, cues: Array.from({ length: c }, (_, i) => `teacher.${k}${i + 1}`), frags: k === 'opening' ? ['teacher.a', 'teacher.prop'] : k === 'clothes' ? ['teacher.cost'] : [] }));
-  if (id === 'student') return [{ name: 'Line 1', cues: ['student.line1'], frags: [] }, { name: 'Line 2', cues: ['student.line2'], frags: [] }];
   return [['dreams'], ['work'], ['bye']].map(([k]) => ({ name: 'Chorus', cues: ['all.' + k], frags: [] }));
 }
 GAMES.myrole = {
@@ -337,14 +338,14 @@ GAMES.myrole = {
 GAMES.passturn = {
   title: 'Pass the Turn', group: 'rehearse', icon: 'pass', face: 'police',
   tip: { prompt: 'What are you wearing? … Pass the turn!', gesture: 'Open palm toward the next friend.', prop: 'Costume pieces.', nonverbal: 'Turning to the next friend with an open palm passes the turn.' },
-  items: () => ['teacher', ...chain()].map(id => ({ id })),
+  items: () => ['presenter', 'teacher', ...chain()].map(id => ({ id })),
   async round(ctx) {
-    const id = ctx.item.id, list = chain(), nx = id === 'teacher' ? list[0] : list[list.indexOf(id) + 1];
+    const id = ctx.item.id, list = chain(), nx = nextOf(id);
     const chE = bigChar(ctx, id, { x: 130, y: 30, w: 500, h: 600 });
-    const cues = id === 'teacher' ? ['teacher.clothes1', 'teacher.clothes2', 'teacher.clothes3'] : [id + '.c', ...(nx ? [handoffCue(id)] : [])];
+    const cues = id === 'teacher' ? ['teacher.clothes1', 'teacher.clothes2', 'teacher.clothes3'] : [...(role(id).t || []).map((x, n) => `${id}.line${n + 1}`), id + '.c', ...(nx ? [handoffCue(id)] : [])];
     const say = async () => { for (const c of cues) { if (!ctx.alive()) return; await play(c, { kind: 'cue', owner: chE }); await wait(300); } }; ctx.replay = say;
     await say(); if (!ctx.alive()) return;
-    if (!nx) { await play('student.line2', { kind: 'cue' }); return ctx.done(); }
+    if (!nx) return ctx.done();
     const wrap = optionsRow(ctx, shuffle([nx, ...distractors(nx, list.filter(x => x !== id), nChoices() - 1)]), x => chEl(x, { card: true, bg: true }), { w: 290, hgt: 400 });
     wrap.style.left = '680px'; wrap.style.right = '110px'; wrap.style.gap = '24px'; wrap.style.top = '60px';
     await ins('Who is next?'); if (!ctx.alive()) return;
@@ -354,12 +355,13 @@ GAMES.passturn = {
 };
 
 GAMES.bigshow = {
-  title: 'The Big Show', group: 'rehearse', icon: 'stage', face: 'student', dim: false,
+  title: 'The Big Show', group: 'rehearse', icon: 'stage', face: 'presenter', dim: false,
   tip: { prompt: 'Whole-class rehearsal. Each actor stands up when the light is on them. Press Next for the next line.', gesture: 'Bow together at the end.', prop: 'All costumes and props.', nonverbal: 'Standing in the light with the prop, or doing the gesture, is a full stage turn.' },
   items: () => showList().map((c, i) => ({ i })),
   async round(ctx) {
     const c = showList()[ctx.item.i], [owner, cue] = c, realCue = owner === 'dentist' && cue === 'dentist.h' ? handoffCue('dentist') : cue;
     const chE = chEl(owner, { card: true, bg: true, cls: 'breathe', label: false }); Object.assign(chE.style, { left: '330px', top: '20px', width: '940px', height: '620px' }); ctx.area.append(chE);
+    if (cue === owner + '.c') costCard(ctx, owner, { left: '130px', top: '300px', width: '240px', height: '300px' });
     const nm = h(`<div class="seatchip" style="left:auto;right:120px;top:30px;background:rgba(18,12,51,.7)">${svg('star').replace('<svg', '<svg style="width:30px;height:30px;fill:var(--gold)"')} ${role(owner).name}</div>`); ctx.area.append(nm);
     const say = () => play(realCue, { kind: 'cue', owner: chE }); ctx.replay = say;
     if (ctx.item.i === 0) {   /* opening reveal */

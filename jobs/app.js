@@ -49,28 +49,31 @@ const KEY = 'wigu:v1';
 const DEF = { pace: 'L', voice: 1, fx: .5, muted: false, choices: 2, photo: true, pics: true, reduce: false, names: false, role: 'pilot', seat: 0, rest: [], stars: 0 };
 let S = Object.assign({}, DEF);
 try { Object.assign(S, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
+if (S.role === 'student') S.role = 'presenter';   /* old saved choice */
 if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches && localStorage.getItem(KEY) == null) S.reduce = true;
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
 
 /* ---------------- roles ---------------- */
 const EXTRA = {
   teacher: { id: 'teacher', name: 'Teacher', a: 'a', v: 't', kind: 'teacher', g: D.TEACHER.g, box: D.TEACHER.box, hasProp: true, prop: 'books', cost: 'glasses' },
-  student: { id: 'student', name: 'Student Presenter', a: 'a', v: 's', kind: 'student', g: D.STUDENT.g, box: D.STUDENT.box, hasProp: false },
   all: { id: 'all', name: 'All Students', v: 'all', kind: 'all', g: D.ALL.g }
 };
 const RM = {}; D.ROLES.forEach(r => RM[r.id] = r); Object.assign(RM, EXTRA);
 const role = id => RM[id];
-const jobs = () => D.ROLES.filter(r => S.photo || !r.extra);   /* the 18 (or 17) job roles */
+const jobs = () => D.ROLES.filter(r => S.photo || !r.extra);   /* 19 job roles; with Teacher that makes the 20 children */
 const withProp = () => jobs().filter(r => r.hasProp);
 const chain = () => D.CHAIN.filter(id => S.photo || id !== 'photographer');
 const showList = () => D.SHOW.filter(c => S.photo || c[0] !== 'photographer');
+const nextOf = id => id === 'presenter' ? 'teacher' : id === 'teacher' ? chain()[0] : chain()[chain().indexOf(id) + 1];   /* who speaks next in the clothes scene */
+const sameProp = (x, y) => x !== y && role(x).prop === role(y).prop;   /* Singer and TV Presenter both have a microphone */
+const propOthers = t => withProp().map(r => r.id).filter(x => !sameProp(x, t));
 const handoffCue = id => (id === 'dentist' && !S.photo) ? 'dentist.h_alt' : id + '.h';
 const handoffText = id => (id === 'dentist' && !S.photo) ? role('dentist').h_alt : role(id).h;
 
 function chEl(id, o = {}) {
   const r = role(id);
   const e = h(`<div class="ch ${o.card ? 'card' : ''} ${o.bg ? 'bg' : ''} ${o.cls || ''}" data-role="${id}"></div>`);
-  if (o.bg) e.style.backgroundImage = `url(img/bg/${id === 'all' ? 'student' : id}.webp)`;
+  if (o.bg) e.style.backgroundImage = `url(img/bg/${id === 'all' ? 'presenter' : id}.webp)`;
   if (id === 'all') {
     ['doctor', 'pilot', 'chef', 'singer', 'vet'].forEach((x, k) => { const i = h(`<img class="c" src="img/char/${x}.webp" alt="">`); Object.assign(i.style, { width: '44%', left: (k * 14) + '%', right: 'auto' }); e.append(i); });
   } else e.append(h(`<img class="c" src="img/char/${id}.webp" alt="${r ? r.name : ''}" draggable="false">`));
@@ -354,7 +357,7 @@ function rolePicker() {
   teardown(); CUR = null; setTitle('My role');
   const area = $('#area'); area.append(h('<div class="bulbs"></div>'));
   const g = h('<div class="roles"></div>');
-  [...D.ROLES.map(r => r.id), 'teacher', 'student'].forEach(id => {
+  [...D.ROLES.map(r => r.id), 'teacher'].forEach(id => {
     const r = role(id); const b = h(`<button class="rchip ${S.role === id ? 'sel' : ''} ${r.extra && !S.photo ? 'off' : ''}"><img src="img/char/${id}.webp" alt=""><b>${r.name}</b></button>`);
     b.onclick = async () => { S.role = id; save(); g.querySelectorAll('.rchip').forEach(x => x.classList.remove('sel')); b.classList.add('sel'); await play('g.word.' + id, { kind: 'frag', text: r.name }); };
     g.append(b);
@@ -371,7 +374,7 @@ function panel() {
   const p = h(`<div class="panel tp keep" role="dialog" aria-label="Teacher panel"><button class="x" aria-label="Close">${svg('x')}</button><h3>Teacher panel</h3>
    <h4>Voice pace</h4><div class="seg" data-k="pace"><button data-v="L">Slow</button><button data-v="N">Natural</button></div>
    <h4>Picture choices</h4><div class="seg" data-k="choices"><button data-v="2">2</button><button data-v="3">3</button><button data-v="4">4</button></div>
-   <h4>Photographer (extra role)</h4><div class="seg" data-k="photo"><button data-v="true">On</button><button data-v="false">Off</button></div>
+   <h4>Photographer</h4><div class="seg" data-k="photo"><button data-v="true">On</button><button data-v="false">Off</button></div>
    <h4>Picture prompts</h4><div class="seg" data-k="pics"><button data-v="true">Show</button><button data-v="false">Fade</button></div>
    <h4>Name labels under pictures</h4><div class="seg" data-k="names"><button data-v="false">Off</button><button data-v="true">On</button></div>
    <h4>Motion</h4><div class="seg" data-k="reduce"><button data-v="false">Full</button><button data-v="true">Reduced</button></div>
@@ -380,7 +383,7 @@ function panel() {
    <h4>Seats (anonymous turn-taking)</h4><div class="seats"></div><div class="seg" style="margin-top:10px"><button class="nx">Next seat</button><button class="rs">Rest / return</button><button class="cl">Clear</button></div>
    <h4>Jump to a role</h4><div class="seg jr"></div>
    <h4>Jump to a show line</h4><div class="cuelist"></div>
-   <h4>About the voices</h4><p class="note">All voice clips are synthetic (Kokoro TTS, US English) and are not yet reviewed by a proficient speaker.</p></div>`);
+   <h4>About the voices</h4><p class="note">All voice clips are synthetic (US English; Kokoro TTS, and Qwen3-TTS for the TV Presenter) and are not yet reviewed by a proficient speaker.</p></div>`);
   document.body.append(p);
   p.querySelector('.x').onclick = closePanels;
   const paint = () => {
@@ -398,7 +401,7 @@ function panel() {
   p.querySelector('.rs').onclick = () => { if (!S.seat) return; S.rest = S.rest.includes(S.seat) ? S.rest.filter(x => x !== S.seat) : S.rest.concat(S.seat); save(); paint(); };
   p.querySelector('.cl').onclick = () => { S.seat = 0; S.rest = []; save(); paint(); seatChip(); };
   const jr = p.querySelector('.jr');
-  [...jobs().map(r => r.id), 'teacher', 'student'].forEach(id => { const b = h(`<button>${role(id).name}</button>`); b.onclick = () => { S.role = id; save(); closePanels(); openGame('myrole'); }; jr.append(b); });
+  [...jobs().map(r => r.id), 'teacher'].forEach(id => { const b = h(`<button>${role(id).name}</button>`); b.onclick = () => { S.role = id; save(); closePanels(); openGame('myrole'); }; jr.append(b); });
   const cl = p.querySelector('.cuelist');
   showList().forEach((c, i) => { const b = h(`<button><b>${role(c[0]).name}</b></button>`); b.append(document.createTextNode(c[0] === 'dentist' && c[1] === 'dentist.h' ? handoffText('dentist') : c[2])); b.onclick = () => { closePanels(); openGame('bigshow', { i }); }; cl.append(b); });
   paint();

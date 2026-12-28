@@ -55,9 +55,10 @@ def slug(t):return re.sub(r'[^a-z0-9]+','_',t.lower().replace("'",'')).strip('_'
 for t in guide:job('g.'+slug(t),'guide',t,G)
 allr=S.ROLES
 for r in allr:
-    job(f"g.word.{r['id']}",'guide',r['name'].lower()+'.',G,display=r['name'].lower())
-    job(f"g.this.{r['id']}",'guide',f"This is {r['a']} {r['name'].lower()}.",G)
+    job(f"g.word.{r['id']}",'guide',S.low(r)+'.',G,display=S.low(r))
+    job(f"g.this.{r['id']}",'guide',f"This is {r['a']} {S.low(r)}.",G)
 for r in allr:
+    if r['id']=='presenter':continue   # TV Presenter clips come from gen_presenter.py (child voice)
     v=V[r['v']];i=r['id'];nm=r['name'].lower()
     job(i+'.a',i,f"{r['a']} {nm}.",v,display=f"{r['a']} {nm}")
     job(i+'.want',i,f"I want to be {r['a']} {nm}.",v)
@@ -73,12 +74,9 @@ for sec in ('opening','clothes','closing'):
     for n,t in enumerate(T[sec]):
         for tk in 'LN':job(f'teacher.{sec}{n+1}',  'teacher',t,v,tk)
 for c,t in (('a','a teacher.'),('prop','books.'),('cost','glasses.')):job('teacher.'+c,'teacher',t,v,display=t[:-1])
-for n,t in enumerate(S.STUDENT['lines']):
-    for tk in 'LN':job(f'student.line{n+1}','student',t,V['s'],tk)
 for k in ('dreams','work','bye'):
     for tk in 'LN':job('all.'+k,'all',S.ALL[k],V['all'],tk)
 job('g.word.teacher','guide','teacher.',G,display='teacher')
-job('g.word.student','guide','student presenter.',G,display='student presenter')
 job('g.word.all','guide','all students.',G,display='all students')
 for vk in ('f','m','t','s'):
     v=V[vk]

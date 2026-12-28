@@ -8063,90 +8063,6 @@
   "peak": -3.1,
   "review": "unreviewed"
  },
- "student.line1_L": {
-  "cue": "student.line1",
-  "take": "L",
-  "role": "student",
-  "display": "Now let's talk about what we are wearing!",
-  "spoken": "Now let's talk about what we are wearing!",
-  "voice": "am_puck",
-  "speed": 0.58,
-  "method": "line",
-  "file": "student_line1_L.mp3",
-  "dur": 3.29,
-  "wpm": 146,
-  "asr_wer": 0.0,
-  "heard": [
-   "Now let's talk about what we are wearing.",
-   "Now let's talk about what we are wearing."
-  ],
-  "lufs": -16.4,
-  "peak": -1.8,
-  "review": "unreviewed"
- },
- "student.line1_N": {
-  "cue": "student.line1",
-  "take": "N",
-  "role": "student",
-  "display": "Now let's talk about what we are wearing!",
-  "spoken": "Now let's talk about what we are wearing!",
-  "voice": "am_puck",
-  "speed": 0.7,
-  "method": "line",
-  "file": "student_line1_N.mp3",
-  "dur": 2.6,
-  "wpm": 185,
-  "asr_wer": 0.0,
-  "heard": [
-   "Now let's talk about what we are wearing.",
-   "Now let's talk about what we are wearing."
-  ],
-  "lufs": -16.5,
-  "peak": -1.8,
-  "review": "unreviewed"
- },
- "student.line2_L": {
-  "cue": "student.line2",
-  "take": "L",
-  "role": "student",
-  "display": "We all look amazing in our costumes!",
-  "spoken": "We all look amazing in our costumes!",
-  "voice": "am_puck",
-  "speed": 0.58,
-  "method": "line",
-  "file": "student_line2_L.mp3",
-  "dur": 3.28,
-  "wpm": 128,
-  "asr_wer": 0.0,
-  "heard": [
-   "We all look amazing in our costumes.",
-   "We all look amazing in our costumes."
-  ],
-  "lufs": -16.5,
-  "peak": -1.8,
-  "review": "unreviewed"
- },
- "student.line2_N": {
-  "cue": "student.line2",
-  "take": "N",
-  "role": "student",
-  "display": "We all look amazing in our costumes!",
-  "spoken": "We all look amazing in our costumes!",
-  "voice": "am_puck",
-  "speed": 0.7,
-  "method": "line",
-  "file": "student_line2_N.mp3",
-  "dur": 2.64,
-  "wpm": 159,
-  "asr_wer": 0.0,
-  "heard": [
-   "We all look amazing in our costumes.",
-   "We all look amazing in our costumes."
-  ],
-  "lufs": -16.8,
-  "peak": -1.7,
-  "review": "unreviewed"
- },
  "all.dreams_L": {
   "cue": "all.dreams",
   "take": "L",
@@ -8294,27 +8210,6 @@
   "peak": -1.8,
   "review": "unreviewed"
  },
- "g.word.student": {
-  "cue": "g.word.student",
-  "take": "chunk",
-  "role": "guide",
-  "display": "student presenter",
-  "spoken": "student presenter.",
-  "voice": "af_heart",
-  "speed": 0.8,
-  "method": "twice",
-  "file": "g_word_student.mp3",
-  "dur": 1.42,
-  "wpm": 84,
-  "asr_wer": 0.0,
-  "heard": [
-   "Student presenter.",
-   "Student presenter."
-  ],
-  "lufs": -16.4,
-  "peak": -2.2,
-  "review": "unreviewed"
- },
  "g.word.all": {
   "cue": "g.word.all",
   "take": "chunk",
@@ -8382,7 +8277,7 @@
   "cue": "vf.stem",
   "take": "chunk",
   "role": "voice-f",
-  "display": "When I grow up, I want to be \u2026",
+  "display": "When I grow up, I want to be …",
   "spoken": "When I grow up, I want to be...",
   "voice": "af_bella",
   "speed": 0.74,
@@ -8466,7 +8361,7 @@
   "cue": "vm.stem",
   "take": "chunk",
   "role": "voice-m",
-  "display": "When I grow up, I want to be \u2026",
+  "display": "When I grow up, I want to be …",
   "spoken": "When I grow up, I want to be...",
   "voice": "am_michael",
   "speed": 0.74,
@@ -8550,7 +8445,7 @@
   "cue": "vt.stem",
   "take": "chunk",
   "role": "voice-t",
-  "display": "When I grow up, I want to be \u2026",
+  "display": "When I grow up, I want to be …",
   "spoken": "When I grow up, I want to be...",
   "voice": "af_sarah",
   "speed": 0.74,
@@ -8585,90 +8480,6 @@
    "I'll have."
   ],
   "lufs": -16.9,
-  "peak": -1.7,
-  "review": "unreviewed"
- },
- "vs.grow": {
-  "cue": "vs.grow",
-  "take": "chunk",
-  "role": "voice-s",
-  "display": "When I grow up,",
-  "spoken": "When I grow up,",
-  "voice": "am_puck",
-  "speed": 0.74,
-  "method": "direct",
-  "file": "vs_grow.mp3",
-  "dur": 1.24,
-  "wpm": 193,
-  "asr_wer": 0.0,
-  "heard": [
-   "when I grow up.",
-   "When I grow up."
-  ],
-  "lufs": -16.4,
-  "peak": -2.9,
-  "review": "unreviewed"
- },
- "vs.iwant": {
-  "cue": "vs.iwant",
-  "take": "chunk",
-  "role": "voice-s",
-  "display": "I want to be",
-  "spoken": "I want to be...",
-  "voice": "am_puck",
-  "speed": 0.74,
-  "method": "direct",
-  "file": "vs_iwant.mp3",
-  "dur": 1.33,
-  "wpm": 180,
-  "asr_wer": 0.0,
-  "heard": [
-   "I want to be...",
-   "I want to be."
-  ],
-  "lufs": -16.5,
-  "peak": -1.9,
-  "review": "unreviewed"
- },
- "vs.stem": {
-  "cue": "vs.stem",
-  "take": "chunk",
-  "role": "voice-s",
-  "display": "When I grow up, I want to be \u2026",
-  "spoken": "When I grow up, I want to be...",
-  "voice": "am_puck",
-  "speed": 0.74,
-  "method": "twice",
-  "file": "vs_stem.mp3",
-  "dur": 2.31,
-  "wpm": 207,
-  "asr_wer": 0.0,
-  "heard": [
-   "When I grow up, I want to be.",
-   "When I grow up I want to be."
-  ],
-  "lufs": -16.6,
-  "peak": -1.8,
-  "review": "unreviewed"
- },
- "vs.have": {
-  "cue": "vs.have",
-  "take": "chunk",
-  "role": "voice-s",
-  "display": "I'll have",
-  "spoken": "I'll have...",
-  "voice": "am_puck",
-  "speed": 0.74,
-  "method": "twice",
-  "file": "vs_have.mp3",
-  "dur": 1.04,
-  "wpm": 115,
-  "asr_wer": 0.0,
-  "heard": [
-   "I'll have.",
-   "I'll have."
-  ],
-  "lufs": -16.6,
   "peak": -1.7,
   "review": "unreviewed"
  },
@@ -9048,6 +8859,546 @@
   ],
   "lufs": -16.4,
   "peak": -3.6,
+  "review": "unreviewed"
+ },
+ "presenter.l1_L": {
+  "cue": "presenter.l1",
+  "take": "L",
+  "role": "presenter",
+  "display": "When I grow up, I want to be a TV presenter.",
+  "spoken": "When I grow up, I want to be a TV presenter.",
+  "voice": "qwen3-tts child",
+  "speed": 1,
+  "method": "designed synthetic voice",
+  "file": "presenter_l1_L.mp3",
+  "dur": 4.49,
+  "wpm": 147,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a TV presenter."
+  ],
+  "lufs": -16.0,
+  "peak": -2.4,
+  "review": "unreviewed"
+ },
+ "presenter.l1_N": {
+  "cue": "presenter.l1",
+  "take": "N",
+  "role": "presenter",
+  "display": "When I grow up, I want to be a TV presenter.",
+  "spoken": "When I grow up, I want to be a TV presenter.",
+  "voice": "qwen3-tts child",
+  "speed": 1,
+  "method": "designed synthetic voice",
+  "file": "presenter_l1_N.mp3",
+  "dur": 3.86,
+  "wpm": 171,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a TV presenter."
+  ],
+  "lufs": -16.0,
+  "peak": -2.1,
+  "review": "unreviewed"
+ },
+ "presenter.l2_L": {
+  "cue": "presenter.l2",
+  "take": "L",
+  "role": "presenter",
+  "display": "I'll have a microphone.",
+  "spoken": "I'll have a microphone.",
+  "voice": "qwen3-tts child",
+  "speed": 1,
+  "method": "designed synthetic voice",
+  "file": "presenter_l2_L.mp3",
+  "dur": 2.13,
+  "wpm": 113,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have a microphone."
+  ],
+  "lufs": -16.0,
+  "peak": -4.2,
+  "review": "unreviewed"
+ },
+ "presenter.l2_N": {
+  "cue": "presenter.l2",
+  "take": "N",
+  "role": "presenter",
+  "display": "I'll have a microphone.",
+  "spoken": "I'll have a microphone.",
+  "voice": "qwen3-tts child",
+  "speed": 1,
+  "method": "designed synthetic voice",
+  "file": "presenter_l2_N.mp3",
+  "dur": 1.61,
+  "wpm": 149,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have a microphone."
+  ],
+  "lufs": -16.0,
+  "peak": -4.3,
+  "review": "unreviewed"
+ },
+ "presenter.l3_L": {
+  "cue": "presenter.l3",
+  "take": "L",
+  "role": "presenter",
+  "display": "I'll host fun shows!",
+  "spoken": "I'll host fun shows!",
+  "voice": "qwen3-tts child",
+  "speed": 1,
+  "method": "designed synthetic voice",
+  "file": "presenter_l3_L.mp3",
+  "dur": 2.13,
+  "wpm": 113,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll host fun shows!"
+  ],
+  "lufs": -16.0,
+  "peak": -3.4,
+  "review": "unreviewed"
+ },
+ "presenter.l3_N": {
+  "cue": "presenter.l3",
+  "take": "N",
+  "role": "presenter",
+  "display": "I'll host fun shows!",
+  "spoken": "I'll host fun shows!",
+  "voice": "qwen3-tts child",
+  "speed": 1,
+  "method": "designed synthetic voice",
+  "file": "presenter_l3_N.mp3",
+  "dur": 1.61,
+  "wpm": 149,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll host fun shows!"
+  ],
+  "lufs": -16.0,
+  "peak": -3.1,
+  "review": "unreviewed"
+ },
+ "presenter.c_L": {
+  "cue": "presenter.c",
+  "take": "L",
+  "role": "presenter",
+  "display": "I'm wearing a suit and a bow tie.",
+  "spoken": "I'm wearing a suit and a bow tie.",
+  "voice": "qwen3-tts child",
+  "speed": 1,
+  "method": "designed synthetic voice",
+  "file": "presenter_c_L.mp3",
+  "dur": 3.22,
+  "wpm": 149,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a suit and a bow tie!"
+  ],
+  "lufs": -16.0,
+  "peak": -6.3,
+  "review": "unreviewed"
+ },
+ "presenter.c_N": {
+  "cue": "presenter.c",
+  "take": "N",
+  "role": "presenter",
+  "display": "I'm wearing a suit and a bow tie.",
+  "spoken": "I'm wearing a suit and a bow tie.",
+  "voice": "qwen3-tts child",
+  "speed": 1,
+  "method": "designed synthetic voice",
+  "file": "presenter_c_N.mp3",
+  "dur": 2.77,
+  "wpm": 173,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a suit and a bow tie!"
+  ],
+  "lufs": -16.0,
+  "peak": -6.4,
+  "review": "unreviewed"
+ },
+ "presenter.h_L": {
+  "cue": "presenter.h",
+  "take": "L",
+  "role": "presenter",
+  "display": "What are you wearing, Teacher?",
+  "spoken": "What are you wearing, Teacher?",
+  "voice": "qwen3-tts child",
+  "speed": 1,
+  "method": "designed synthetic voice",
+  "file": "presenter_h_L.mp3",
+  "dur": 2.27,
+  "wpm": 132,
+  "asr_wer": 0.0,
+  "heard": [
+   "What are you wearing, teacher?"
+  ],
+  "lufs": -16.0,
+  "peak": -5.6,
+  "review": "unreviewed"
+ },
+ "presenter.h_N": {
+  "cue": "presenter.h",
+  "take": "N",
+  "role": "presenter",
+  "display": "What are you wearing, Teacher?",
+  "spoken": "What are you wearing, Teacher?",
+  "voice": "qwen3-tts child",
+  "speed": 1,
+  "method": "designed synthetic voice",
+  "file": "presenter_h_N.mp3",
+  "dur": 1.95,
+  "wpm": 154,
+  "asr_wer": 0.0,
+  "heard": [
+   "What are you wearing, teacher?"
+  ],
+  "lufs": -16.0,
+  "peak": -5.5,
+  "review": "unreviewed"
+ },
+ "presenter.line1_L": {
+  "cue": "presenter.line1",
+  "take": "L",
+  "role": "presenter",
+  "display": "Now let's talk about what we are wearing!",
+  "spoken": "Now let's talk about what we are wearing!",
+  "voice": "qwen3-tts child",
+  "speed": 1,
+  "method": "designed synthetic voice",
+  "file": "presenter_line1_L.mp3",
+  "dur": 3.52,
+  "wpm": 136,
+  "asr_wer": 0.0,
+  "heard": [
+   "Now let's talk about what we are wearing."
+  ],
+  "lufs": -16.0,
+  "peak": -3.1,
+  "review": "unreviewed"
+ },
+ "presenter.line1_N": {
+  "cue": "presenter.line1",
+  "take": "N",
+  "role": "presenter",
+  "display": "Now let's talk about what we are wearing!",
+  "spoken": "Now let's talk about what we are wearing!",
+  "voice": "qwen3-tts child",
+  "speed": 1,
+  "method": "designed synthetic voice",
+  "file": "presenter_line1_N.mp3",
+  "dur": 3.02,
+  "wpm": 159,
+  "asr_wer": 0.0,
+  "heard": [
+   "Now let's talk about what we are wearing."
+  ],
+  "lufs": -16.0,
+  "peak": -3.2,
+  "review": "unreviewed"
+ },
+ "presenter.line2_L": {
+  "cue": "presenter.line2",
+  "take": "L",
+  "role": "presenter",
+  "display": "We all look amazing in our costumes!",
+  "spoken": "We all look amazing in our costumes!",
+  "voice": "qwen3-tts child",
+  "speed": 1,
+  "method": "designed synthetic voice",
+  "file": "presenter_line2_L.mp3",
+  "dur": 3.45,
+  "wpm": 122,
+  "asr_wer": 0.0,
+  "heard": [
+   "We all look amazing in our costumes!"
+  ],
+  "lufs": -16.0,
+  "peak": -5.7,
+  "review": "unreviewed"
+ },
+ "presenter.line2_N": {
+  "cue": "presenter.line2",
+  "take": "N",
+  "role": "presenter",
+  "display": "We all look amazing in our costumes!",
+  "spoken": "We all look amazing in our costumes!",
+  "voice": "qwen3-tts child",
+  "speed": 1,
+  "method": "designed synthetic voice",
+  "file": "presenter_line2_N.mp3",
+  "dur": 2.73,
+  "wpm": 154,
+  "asr_wer": 0.0,
+  "heard": [
+   "We all look amazing in our costumes!"
+  ],
+  "lufs": -16.0,
+  "peak": -5.7,
+  "review": "unreviewed"
+ },
+ "presenter.intro_L": {
+  "cue": "presenter.intro",
+  "take": "L",
+  "role": "presenter",
+  "display": "When I grow up, I want to be a TV presenter. I'll have a microphone. I'll host fun shows!",
+  "spoken": "When I grow up, I want to be a TV presenter. I'll have a microphone. I'll host fun shows!",
+  "voice": "qwen3-tts child",
+  "speed": 1,
+  "method": "designed synthetic voice",
+  "file": "presenter_intro_L.mp3",
+  "dur": 9.95,
+  "wpm": 115,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a TV presenter. I'll have a microphone. I'll host fun shows."
+  ],
+  "lufs": -16.0,
+  "peak": -2.5,
+  "review": "unreviewed"
+ },
+ "presenter.intro_N": {
+  "cue": "presenter.intro",
+  "take": "N",
+  "role": "presenter",
+  "display": "When I grow up, I want to be a TV presenter. I'll have a microphone. I'll host fun shows!",
+  "spoken": "When I grow up, I want to be a TV presenter. I'll have a microphone. I'll host fun shows!",
+  "voice": "qwen3-tts child",
+  "speed": 1,
+  "method": "designed synthetic voice",
+  "file": "presenter_intro_N.mp3",
+  "dur": 7.68,
+  "wpm": 148,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be a TV presenter. I'll have a microphone. I'll host fun shows."
+  ],
+  "lufs": -16.0,
+  "peak": -2.4,
+  "review": "unreviewed"
+ },
+ "presenter.a": {
+  "cue": "presenter.a",
+  "take": "chunk",
+  "role": "presenter",
+  "display": "a TV presenter",
+  "spoken": "a TV presenter.",
+  "voice": "qwen3-tts child",
+  "speed": 1,
+  "method": "designed synthetic voice",
+  "file": "presenter_a.mp3",
+  "dur": 1.5,
+  "wpm": 120,
+  "asr_wer": 0.0,
+  "heard": [
+   "A TV presenter."
+  ],
+  "lufs": -16.0,
+  "peak": -5.5,
+  "review": "unreviewed"
+ },
+ "presenter.want": {
+  "cue": "presenter.want",
+  "take": "chunk",
+  "role": "presenter",
+  "display": "I want to be a TV presenter.",
+  "spoken": "I want to be a TV presenter.",
+  "voice": "qwen3-tts child",
+  "speed": 1,
+  "method": "designed synthetic voice",
+  "file": "presenter_want.mp3",
+  "dur": 2.67,
+  "wpm": 157,
+  "asr_wer": 0.0,
+  "heard": [
+   "I want to be a TV presenter."
+  ],
+  "lufs": -16.0,
+  "peak": -3.0,
+  "review": "unreviewed"
+ },
+ "presenter.prop": {
+  "cue": "presenter.prop",
+  "take": "chunk",
+  "role": "presenter",
+  "display": "a microphone",
+  "spoken": "a microphone.",
+  "voice": "qwen3-tts child",
+  "speed": 1,
+  "method": "designed synthetic voice",
+  "file": "presenter_prop.mp3",
+  "dur": 1.12,
+  "wpm": 107,
+  "asr_wer": 0.0,
+  "heard": [
+   "A microphone."
+  ],
+  "lufs": -16.0,
+  "peak": -3.8,
+  "review": "unreviewed"
+ },
+ "presenter.act": {
+  "cue": "presenter.act",
+  "take": "chunk",
+  "role": "presenter",
+  "display": "host fun shows",
+  "spoken": "host fun shows.",
+  "voice": "qwen3-tts child",
+  "speed": 1,
+  "method": "designed synthetic voice",
+  "file": "presenter_act.mp3",
+  "dur": 1.52,
+  "wpm": 118,
+  "asr_wer": 0.0,
+  "heard": [
+   "Host fun shows!"
+  ],
+  "lufs": -16.0,
+  "peak": -1.8,
+  "review": "unreviewed"
+ },
+ "presenter.cost": {
+  "cue": "presenter.cost",
+  "take": "chunk",
+  "role": "presenter",
+  "display": "a suit and a bow tie",
+  "spoken": "a suit and a bow tie.",
+  "voice": "qwen3-tts child",
+  "speed": 1,
+  "method": "designed synthetic voice",
+  "file": "presenter_cost.mp3",
+  "dur": 2.66,
+  "wpm": 135,
+  "asr_wer": 0.0,
+  "heard": [
+   "A suit and a bow tie!"
+  ],
+  "lufs": -16.0,
+  "peak": -2.7,
+  "review": "unreviewed"
+ },
+ "vs.grow": {
+  "cue": "vs.grow",
+  "take": "chunk",
+  "role": "voice-s",
+  "display": "When I grow up,",
+  "spoken": "When I grow up,",
+  "voice": "qwen3-tts child",
+  "speed": 1,
+  "method": "designed synthetic voice",
+  "file": "vs_grow.mp3",
+  "dur": 1.46,
+  "wpm": 164,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up..."
+  ],
+  "lufs": -16.0,
+  "peak": -5.4,
+  "review": "unreviewed"
+ },
+ "vs.iwant": {
+  "cue": "vs.iwant",
+  "take": "chunk",
+  "role": "voice-s",
+  "display": "I want to be",
+  "spoken": "I want to be...",
+  "voice": "qwen3-tts child",
+  "speed": 1,
+  "method": "designed synthetic voice",
+  "file": "vs_iwant.mp3",
+  "dur": 1.23,
+  "wpm": 195,
+  "asr_wer": 0.0,
+  "heard": [
+   "I want to be..."
+  ],
+  "lufs": -16.0,
+  "peak": -5.4,
+  "review": "unreviewed"
+ },
+ "vs.stem": {
+  "cue": "vs.stem",
+  "take": "chunk",
+  "role": "voice-s",
+  "display": "When I grow up, I want to be …",
+  "spoken": "When I grow up, I want to be...",
+  "voice": "qwen3-tts child",
+  "speed": 1,
+  "method": "designed synthetic voice",
+  "file": "vs_stem.mp3",
+  "dur": 3.21,
+  "wpm": 150,
+  "asr_wer": 0.0,
+  "heard": [
+   "When I grow up, I want to be!"
+  ],
+  "lufs": -16.0,
+  "peak": -4.7,
+  "review": "unreviewed"
+ },
+ "vs.have": {
+  "cue": "vs.have",
+  "take": "chunk",
+  "role": "voice-s",
+  "display": "I'll have",
+  "spoken": "I'll have...",
+  "voice": "qwen3-tts child",
+  "speed": 1,
+  "method": "designed synthetic voice",
+  "file": "vs_have.mp3",
+  "dur": 0.94,
+  "wpm": 128,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have"
+  ],
+  "lufs": -16.0,
+  "peak": -6.6,
+  "review": "unreviewed"
+ },
+ "g.word.presenter": {
+  "cue": "g.word.presenter",
+  "take": "chunk",
+  "role": "guide",
+  "display": "TV presenter",
+  "spoken": "TV presenter.",
+  "voice": "qwen3-tts guide match",
+  "speed": 1,
+  "method": "designed synthetic voice",
+  "file": "g_word_presenter.mp3",
+  "dur": 1.1,
+  "wpm": 109,
+  "asr_wer": 0.0,
+  "heard": [
+   "TV Presenter."
+  ],
+  "lufs": -16.0,
+  "peak": -6.3,
+  "review": "unreviewed"
+ },
+ "g.this.presenter": {
+  "cue": "g.this.presenter",
+  "take": "chunk",
+  "role": "guide",
+  "display": "This is a TV presenter.",
+  "spoken": "This is a TV presenter.",
+  "voice": "qwen3-tts guide match",
+  "speed": 1,
+  "method": "designed synthetic voice",
+  "file": "g_this_presenter.mp3",
+  "dur": 2.4,
+  "wpm": 125,
+  "asr_wer": 0.0,
+  "heard": [
+   "This is a TV presenter."
+  ],
+  "lufs": -16.0,
+  "peak": -4.9,
   "review": "unreviewed"
  }
 }
