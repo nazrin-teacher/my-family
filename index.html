@@ -466,6 +466,8 @@ img{max-width:100%;-webkit-user-drag:none;user-select:none}
 .untx{display:flex;flex-direction:column;gap:4px;min-width:0}
 .untx small{font:800 24px var(--body);color:var(--c);letter-spacing:.04em}
 .untx b{font:800 38px/1.05 var(--display);color:var(--ink)}
+.unscreen{gap:20px}.ungrid .unbtn{height:174px;padding:12px 22px}
+.unshow{width:1454px;height:116px;padding:10px 22px;border-radius:32px}.unshow .unic{width:250px;height:86px;border-radius:20px}.unshow .unic img{object-position:50% 40%}
 .unsoon{font:700 20px var(--body);color:var(--muted)}
 .unbtn.soon{filter:grayscale(.75);opacity:.72;box-shadow:0 8px 0 #C9C6D8;border-color:#D8D5E4}
 .unbtn.shake{animation:unShake .4s}
@@ -1505,12 +1507,15 @@ const UNITS=[
  {n:6,t:'Be Healthy',ic:'healthy',col:'green',ready:1,href:'healthy/'},
  {n:7,t:'At Home',ic:'home',col:'orange'},
  {n:8,t:'The Seasons!',ic:'seasons',col:'purple'}];
+/* The class show (jobs and clothes) is a separate game in the jobs/ folder. */
+const SHOW={t:'When I Grow Up!',col:'pink',ready:1,href:'jobs/',pic:'jobs/img/cover.webp'};
 function unitScreen(){clearTimers();hush();cur=-4;const a=$('#area');a.innerHTML='';setTitle('English Corner','purple');$('#board').classList.remove('alt');paintStars();paintBar();
   ['bPrev','bNext','bAgain','bTip'].forEach(id=>$('#'+id).classList.add('off'));
   const v=h(`<div class="unscreen"><h1>Units</h1><div class="ungrid">${UNITS.map(u=>`<button class="unbtn ${u.ready?'':'soon'}" data-n="${u.n}" style="--c:${COLV[u.col]}">
     <div class="unic">${u.img?`<img src="${IMG[u.img]}" alt="">`:UNIT_IC[u.ic]}</div>
-    <div class="untx"><small>${u.n?'UNIT '+u.n:'STARTER'}</small><b>${u.t}</b>${u.ready?'':'<span class="unsoon">Coming soon</span>'}</div></button>`).join('')}</div></div>`);
-  v.querySelectorAll('.unbtn').forEach(b=>b.onclick=()=>{const u=UNITS[+b.dataset.n];if(!u.ready){buzz();b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake');return}ding();
+    <div class="untx"><small>${u.n?'UNIT '+u.n:'STARTER'}</small><b>${u.t}</b>${u.ready?'':'<span class="unsoon">Coming soon</span>'}</div></button>`).join('')}</div>
+    <button class="unbtn unshow" data-n="show" style="--c:${COLV[SHOW.col]}"><div class="unic"><img src="${SHOW.pic}" alt=""></div><div class="untx"><small>CLASS SHOW</small><b>${SHOW.t}</b></div></button></div>`);
+  v.querySelectorAll('.unbtn').forEach(b=>b.onclick=()=>{const u=b.dataset.n==='show'?SHOW:UNITS[+b.dataset.n];if(!u.ready){buzz();b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake');return}ding();
     if(u.href){const url=u.href+(u.href.includes('?')?'&':'?')+'mode='+(S.mode==='home'?'home':'class');if(/^https?:/.test(u.href))window.open(url,'_blank','noopener');else location.href=url;return}
     if(u.topic){setTopic(u.topic);go(-1);return}
     setTopic(S.topic==='hobby'?'family':S.topic);topicScreen()});

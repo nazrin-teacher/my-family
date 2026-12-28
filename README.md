@@ -11,6 +11,8 @@ The first screen shows the units; **Unit 2 – I Love My Family!**, **Unit 3 –
 
 **Unit 3** opens *The Enchanted Farm* (folder [`farm/`](farm/), link: https://nazrin-teacher.github.io/my-family/farm/): fourteen speaking missions with Pip the chick (from Meet the Animals to the Farm Festival). In Classroom mode Pip calls one child at a time by name, using the class list from this site's Settings → Names; the microphone button appears only in Home mode.
 
+**Class show** opens *When I Grow Up!* (folder [`jobs/`](jobs/)): fifteen games and a full rehearsal of a class play with twenty jobs and costumes.
+
 **Classes:** Settings → *Load class lists* reads a class-lists file (`.json`) kept by the school. The site then asks "Which class?" when it opens (once per browser session); the name picker, star rewards and the farm's name turns use the chosen class. Names stay on that device only — they are never part of this public site. Inside Unit 2 the teacher chooses a topic:
 
 - **Family members:** mum, dad, grandma, grandpa, sister, brother, baby brother, baby sister, uncle, aunt, cousin.
