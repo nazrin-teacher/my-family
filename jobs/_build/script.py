@@ -19,13 +19,14 @@ ROLES = [
  dict(id='dentist',name='Dentist',a='a',v='f',l=["When I grow up, I want to be a dentist.","I'll have tools.","I'll take care of your teeth."],c="I'm wearing a white coat, a mask, and gloves.",h="What about you, Photographer?",h_alt="What about you, Ballet Dancer?",prop="tools",act="take care of your teeth",cost="a white coat, a mask, and gloves",g="Pretend to brush your teeth.",img=15,bg=15,box=[.74,.08,.94,.54]),
  dict(id='ballet',name='Ballet Dancer',a='a',v='f',l=["When I grow up, I want to be a ballet dancer.","I'll have ballet shoes.","I love to dance!"],c="I'm wearing a ballet dress.",h=None,prop="ballet shoes",act="dance",cost="a ballet dress",g="Circle your arms and spin.",img=16,bg=16,box=None,propbg=[.0,.62,.30,.98]),
  dict(id='photographer',name='Photographer',a='a',v='m',extra=True,l=["When I grow up, I want to be a photographer.","I'll have a camera.","I'll take beautiful pictures."],c="I'm wearing a blue shirt.",h="What about you, Ballet Dancer?",prop="a camera",act="take beautiful pictures",cost="a blue shirt",g="Take a photo.",img=17,bg=17,box=[.52,.36,.90,.64]),
+ dict(id='student',name='TV Presenter',a='a',v='s',presenter=True,l=["When I grow up, I want to be a TV presenter.","I'll have a microphone.","I'll host fun shows!"],c="I'm wearing a suit and a bow tie.",h="What are you wearing, Teacher?",prop="a microphone",act="host fun shows",cost="a suit and a bow tie",g="Hold your microphone and smile.",img=19,bg=19,box=None),
 ]
 TEACHER=dict(id='teacher',name='Teacher',v='t',img=18,bg=18,g="Open your book.",box=[.58,.44,.93,.86],
   opening=["Hello, everyone!","I'm a teacher, and I have books.","I want to help children learn.","Today, we will talk about our dream jobs!","Let's meet everyone and hear about their jobs!"],
   clothes=["Thank you!","I'm wearing glasses.","What are you wearing, Doctor?"],
   closing=["Wow! You all have wonderful dreams and amazing jobs!","Let's clap for everyone's dreams!","They are all so special!"])
-STUDENT=dict(id='student',name='Student Presenter',v='s',img=19,bg=19,g="Show your costume.",box=[.20,.68,.56,.92],
+STUDENT=dict(id='student',name='TV Presenter',v='s',img=19,bg=19,g="Hold your microphone and smile.",box=None,
   lines=["Now let's talk about what we are wearing!","We all look amazing in our costumes!"])
 ALL=dict(id='all',name='All Students',v='all',g="Hold hands and bow.",dreams="Yes! We have dreams! Big dreams!",work="We want to work hard and make our dreams come true!",bye="Thank you for watching our show! See you soon!")
-INTRO_ORDER=['doctor','chef','firefighter','police','pilot','lawyer','artist','scientist','nurse','engineer','baker','principal','astronaut','singer','vet','dentist','ballet','photographer']
+INTRO_ORDER=['doctor','chef','firefighter','police','pilot','lawyer','artist','scientist','nurse','engineer','baker','principal','astronaut','singer','vet','dentist','photographer','ballet','student']
 COSTUME_ORDER=['doctor','chef','firefighter','police','pilot','lawyer','engineer','artist','scientist','nurse','baker','principal','astronaut','singer','vet','dentist','photographer','ballet']

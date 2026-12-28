@@ -55,14 +55,14 @@ const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch
 /* ---------------- roles ---------------- */
 const EXTRA = {
   teacher: { id: 'teacher', name: 'Teacher', a: 'a', v: 't', kind: 'teacher', g: D.TEACHER.g, box: D.TEACHER.box, hasProp: true, prop: 'books', cost: 'glasses' },
-  student: { id: 'student', name: 'Student Presenter', a: 'a', v: 's', kind: 'student', g: D.STUDENT.g, box: D.STUDENT.box, hasProp: false },
   all: { id: 'all', name: 'All Students', v: 'all', kind: 'all', g: D.ALL.g }
 };
 const RM = {}; D.ROLES.forEach(r => RM[r.id] = r); Object.assign(RM, EXTRA);
 const role = id => RM[id];
-const jobs = () => D.ROLES.filter(r => S.photo || !r.extra);   /* the 18 (or 17) job roles */
+const jobs = () => D.ROLES.filter(r => S.photo || !r.extra);   /* the job roles incl. TV Presenter (Photographer is optional) */
 const withProp = () => jobs().filter(r => r.hasProp);
 const chain = () => D.CHAIN.filter(id => S.photo || id !== 'photographer');
+const fullChain = () => ['student', 'teacher', ...chain()];   /* costume scene: TV Presenter → Teacher → Doctor … Ballet Dancer */
 const showList = () => D.SHOW.filter(c => S.photo || c[0] !== 'photographer');
 const handoffCue = id => (id === 'dentist' && !S.photo) ? 'dentist.h_alt' : id + '.h';
 const handoffText = id => (id === 'dentist' && !S.photo) ? role('dentist').h_alt : role(id).h;
@@ -354,7 +354,7 @@ function rolePicker() {
   teardown(); CUR = null; setTitle('My role');
   const area = $('#area'); area.append(h('<div class="bulbs"></div>'));
   const g = h('<div class="roles"></div>');
-  [...D.ROLES.map(r => r.id), 'teacher', 'student'].forEach(id => {
+  [...D.ROLES.map(r => r.id), 'teacher'].forEach(id => {
     const r = role(id); const b = h(`<button class="rchip ${S.role === id ? 'sel' : ''} ${r.extra && !S.photo ? 'off' : ''}"><img src="img/char/${id}.webp" alt=""><b>${r.name}</b></button>`);
     b.onclick = async () => { S.role = id; save(); g.querySelectorAll('.rchip').forEach(x => x.classList.remove('sel')); b.classList.add('sel'); await play('g.word.' + id, { kind: 'frag', text: r.name }); };
     g.append(b);
@@ -398,7 +398,7 @@ function panel() {
   p.querySelector('.rs').onclick = () => { if (!S.seat) return; S.rest = S.rest.includes(S.seat) ? S.rest.filter(x => x !== S.seat) : S.rest.concat(S.seat); save(); paint(); };
   p.querySelector('.cl').onclick = () => { S.seat = 0; S.rest = []; save(); paint(); seatChip(); };
   const jr = p.querySelector('.jr');
-  [...jobs().map(r => r.id), 'teacher', 'student'].forEach(id => { const b = h(`<button>${role(id).name}</button>`); b.onclick = () => { S.role = id; save(); closePanels(); openGame('myrole'); }; jr.append(b); });
+  [...jobs().map(r => r.id), 'teacher'].forEach(id => { const b = h(`<button>${role(id).name}</button>`); b.onclick = () => { S.role = id; save(); closePanels(); openGame('myrole'); }; jr.append(b); });
   const cl = p.querySelector('.cuelist');
   showList().forEach((c, i) => { const b = h(`<button><b>${role(c[0]).name}</b></button>`); b.append(document.createTextNode(c[0] === 'dentist' && c[1] === 'dentist.h' ? handoffText('dentist') : c[2])); b.onclick = () => { closePanels(); openGame('bigshow', { i }); }; cl.append(b); });
   paint();

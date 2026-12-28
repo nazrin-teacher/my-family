@@ -55,10 +55,11 @@ def slug(t):return re.sub(r'[^a-z0-9]+','_',t.lower().replace("'",'')).strip('_'
 for t in guide:job('g.'+slug(t),'guide',t,G)
 allr=S.ROLES
 for r in allr:
-    job(f"g.word.{r['id']}",'guide',r['name'].lower()+'.',G,display=r['name'].lower())
-    job(f"g.this.{r['id']}",'guide',f"This is {r['a']} {r['name'].lower()}.",G)
+    nm=r['name'].lower().replace('tv ','TV ')
+    job(f"g.word.{r['id']}",'guide',nm+'.',G,display=nm)
+    job(f"g.this.{r['id']}",'guide',f"This is {r['a']} {nm}.",G)
 for r in allr:
-    v=V[r['v']];i=r['id'];nm=r['name'].lower()
+    v=V[r['v']];i=r['id'];nm=r['name'].lower().replace('tv ','TV ')
     job(i+'.a',i,f"{r['a']} {nm}.",v,display=f"{r['a']} {nm}")
     job(i+'.want',i,f"I want to be {r['a']} {nm}.",v)
     job(i+'.prop',i,r['prop']+'.',v,display=r['prop'])
@@ -78,7 +79,6 @@ for n,t in enumerate(S.STUDENT['lines']):
 for k in ('dreams','work','bye'):
     for tk in 'LN':job('all.'+k,'all',S.ALL[k],V['all'],tk)
 job('g.word.teacher','guide','teacher.',G,display='teacher')
-job('g.word.student','guide','student presenter.',G,display='student presenter')
 job('g.word.all','guide','all students.',G,display='all students')
 for vk in ('f','m','t','s'):
     v=V[vk]

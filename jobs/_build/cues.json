@@ -121,7 +121,7 @@
    "Well done.",
    "Well done."
   ],
-  "lufs": -17.3,
+  "lufs": -16.8,
   "peak": -2.0,
   "review": "unreviewed"
  },
@@ -751,7 +751,7 @@
    "Chef",
    "Chef."
   ],
-  "lufs": -17.5,
+  "lufs": -16.9,
   "peak": -3.2,
   "review": "unreviewed"
  },
@@ -1444,8 +1444,8 @@
    "A doctor.",
    "A doctor."
   ],
-  "lufs": -17.3,
-  "peak": -2.7,
+  "lufs": -16.7,
+  "peak": -2.9,
   "review": "unreviewed"
  },
  "doctor.want": {
@@ -1801,7 +1801,7 @@
    "a chef",
    "A chef."
   ],
-  "lufs": -17.6,
+  "lufs": -17.0,
   "peak": -3.4,
   "review": "unreviewed"
  },
@@ -1864,8 +1864,8 @@
    "Make yummy food.",
    "Make yummy food."
   ],
-  "lufs": -17.5,
-  "peak": -3.4,
+  "lufs": -16.8,
+  "peak": -3.2,
   "review": "unreviewed"
  },
  "chef.cost": {
@@ -1948,8 +1948,8 @@
    "I'll make yummy food.",
    "I'll make yummy food."
   ],
-  "lufs": -17.3,
-  "peak": -3.0,
+  "lufs": -16.8,
+  "peak": -3.3,
   "review": "unreviewed"
  },
  "chef.intro_L": {
@@ -2011,8 +2011,8 @@
    "What are you wearing? Fire Fighter.",
    "What are you wearing, firefighter?"
   ],
-  "lufs": -17.6,
-  "peak": -3.3,
+  "lufs": -16.9,
+  "peak": -3.1,
   "review": "unreviewed"
  },
  "chef.l1_N": {
@@ -2074,8 +2074,8 @@
    "I'll make yummy food.",
    "I'll make yummy food."
   ],
-  "lufs": -17.1,
-  "peak": -3.2,
+  "lufs": -16.7,
+  "peak": -3.1,
   "review": "unreviewed"
  },
  "chef.intro_N": {
@@ -2137,8 +2137,8 @@
    "What are you wearing, firefighter?",
    "What are you wearing, firefighter?"
   ],
-  "lufs": -17.4,
-  "peak": -3.2,
+  "lufs": -16.9,
+  "peak": -3.1,
   "review": "unreviewed"
  },
  "firefighter.a": {
@@ -2158,8 +2158,8 @@
    "A fire fighter.",
    "A firefighter."
   ],
-  "lufs": -17.0,
-  "peak": -3.3,
+  "lufs": -16.6,
+  "peak": -3.0,
   "review": "unreviewed"
  },
  "firefighter.want": {
@@ -2179,7 +2179,7 @@
    "I want to be a firefighter.",
    "I want to be a firefighter."
   ],
-  "lufs": -17.5,
+  "lufs": -16.9,
   "peak": -1.7,
   "review": "unreviewed"
  },
@@ -2221,8 +2221,8 @@
    "Stop fires and help people.",
    "Stop fires and help people."
   ],
-  "lufs": -17.3,
-  "peak": -2.9,
+  "lufs": -16.9,
+  "peak": -2.3,
   "review": "unreviewed"
  },
  "firefighter.cost": {
@@ -2263,8 +2263,8 @@
    "When I grow up, I want to be a firefighter.",
    "When I grow up, I want to be a firefighter."
   ],
-  "lufs": -17.2,
-  "peak": -2.1,
+  "lufs": -16.9,
+  "peak": -1.7,
   "review": "unreviewed"
  },
  "firefighter.l2_L": {
@@ -2326,8 +2326,8 @@
    "When I grow up, I want to be a fire fighter. I'll have boots and a red helmet. I'll stop fires and help people.",
    "When I grow up I want to be a fire fighter. I'll have boots and a red helmet. I'll stop fires and help people."
   ],
-  "lufs": -16.9,
-  "peak": -1.0,
+  "lufs": -16.7,
+  "peak": -1.8,
   "review": "unreviewed"
  },
  "firefighter.c_L": {
@@ -2431,8 +2431,8 @@
    "I'll stop fires and help people.",
    "I'll stop fires and help people."
   ],
-  "lufs": -17.0,
-  "peak": -2.0,
+  "lufs": -16.7,
+  "peak": -2.8,
   "review": "unreviewed"
  },
  "firefighter.intro_N": {
@@ -2452,7 +2452,7 @@
    "When I grow up, I want to be a firefighter. I'll have boots and a red helmet. I'll stop fires and help people.",
    "When I grow up I want to be a firefighter. I'll have boots and a red helmet. I'll stop fires and help people."
   ],
-  "lufs": -17.0,
+  "lufs": -16.7,
   "peak": -2.3,
   "review": "unreviewed"
  },
@@ -2494,8 +2494,8 @@
    "What are you wearing, police officer?",
    "What are you wearing, police officer?"
   ],
-  "lufs": -17.2,
-  "peak": -2.8,
+  "lufs": -16.7,
+  "peak": -2.6,
   "review": "unreviewed"
  },
  "police.a": {
@@ -2557,8 +2557,8 @@
    "a badge",
    "A badge."
   ],
-  "lufs": -17.1,
-  "peak": -3.3,
+  "lufs": -16.6,
+  "peak": -3.4,
   "review": "unreviewed"
  },
  "police.act": {
@@ -2998,8 +2998,8 @@
    "I'll fly high in the sky.",
    "I'll fly high in the sky."
   ],
-  "lufs": -17.0,
-  "peak": -3.1,
+  "lufs": -16.6,
+  "peak": -3.2,
   "review": "unreviewed"
  },
  "pilot.intro_L": {
@@ -3229,8 +3229,8 @@
    "I want to be a lawyer.",
    "I want to be a lawyer."
   ],
-  "lufs": -17.2,
-  "peak": -1.4,
+  "lufs": -16.8,
+  "peak": -1.1,
   "review": "unreviewed"
  },
  "lawyer.prop": {
@@ -3271,7 +3271,7 @@
    "Help people solve problems.",
    "Help people solve problems."
   ],
-  "lufs": -17.3,
+  "lufs": -16.7,
   "peak": -2.8,
   "review": "unreviewed"
  },
@@ -3355,8 +3355,8 @@
    "I'll help people solve problems.",
    "I'll help people solve problems."
   ],
-  "lufs": -17.0,
-  "peak": -2.5,
+  "lufs": -16.8,
+  "peak": -2.9,
   "review": "unreviewed"
  },
  "lawyer.intro_L": {
@@ -3439,8 +3439,8 @@
    "When I grow up, I want to be a lawyer.",
    "When I grow up, I want to be a lawyer."
   ],
-  "lufs": -17.1,
-  "peak": -3.1,
+  "lufs": -16.8,
+  "peak": -2.2,
   "review": "unreviewed"
  },
  "lawyer.l2_N": {
@@ -3460,8 +3460,8 @@
    "I'll have a brief case.",
    "I'll have a brief case."
   ],
-  "lufs": -17.2,
-  "peak": -3.3,
+  "lufs": -16.7,
+  "peak": -3.2,
   "review": "unreviewed"
  },
  "lawyer.l3_N": {
@@ -3481,8 +3481,8 @@
    "I'll help people solve problems.",
    "I'll help people solve problems."
   ],
-  "lufs": -17.2,
-  "peak": -2.4,
+  "lufs": -16.8,
+  "peak": -1.9,
   "review": "unreviewed"
  },
  "lawyer.intro_N": {
@@ -3502,8 +3502,8 @@
    "When I grow up, I want to be a lawyer. I'll have a brief case. I'll help people solve problems.",
    "When I grow up I want to be a lawyer. I'll have a brief case. I'll help people solve problems."
   ],
-  "lufs": -17.0,
-  "peak": -1.7,
+  "lufs": -16.7,
+  "peak": -1.6,
   "review": "unreviewed"
  },
  "lawyer.c_N": {
@@ -3544,8 +3544,8 @@
    "What are you wearing, engineer?",
    "What are you wearing, engineer?"
   ],
-  "lufs": -17.3,
-  "peak": -3.3,
+  "lufs": -16.8,
+  "peak": -2.7,
   "review": "unreviewed"
  },
  "artist.a": {
@@ -4321,8 +4321,8 @@
    "Assessors",
    "Assessors."
   ],
-  "lufs": -17.6,
-  "peak": -3.2,
+  "lufs": -16.9,
+  "peak": -3.3,
   "review": "unreviewed"
  },
  "nurse.act": {
@@ -4342,8 +4342,8 @@
    "Take care of you.",
    "Take care of you."
   ],
-  "lufs": -17.1,
-  "peak": -2.2,
+  "lufs": -16.8,
+  "peak": -2.3,
   "review": "unreviewed"
  },
  "nurse.cost": {
@@ -4363,7 +4363,7 @@
    "A green coat",
    "A green coat."
   ],
-  "lufs": -17.2,
+  "lufs": -16.6,
   "peak": -3.3,
   "review": "unreviewed"
  },
@@ -4468,7 +4468,7 @@
    "I'm wearing a green coat.",
    "I'm wearing a green coat."
   ],
-  "lufs": -17.3,
+  "lufs": -16.8,
   "peak": -3.1,
   "review": "unreviewed"
  },
@@ -4489,8 +4489,8 @@
    "What are you wearing, Baker?",
    "What are you wearing, Baker?"
   ],
-  "lufs": -17.7,
-  "peak": -2.8,
+  "lufs": -17.1,
+  "peak": -3.1,
   "review": "unreviewed"
  },
  "nurse.l1_N": {
@@ -4552,8 +4552,8 @@
    "I'll help the doctor and take care of you.",
    "I'll help the doctor and take care of you."
   ],
-  "lufs": -17.2,
-  "peak": -1.9,
+  "lufs": -16.8,
+  "peak": -1.5,
   "review": "unreviewed"
  },
  "nurse.intro_N": {
@@ -4594,8 +4594,8 @@
    "I'm wearing a green coat.",
    "I'm wearing a green coat."
   ],
-  "lufs": -17.2,
-  "peak": -3.2,
+  "lufs": -16.7,
+  "peak": -3.1,
   "review": "unreviewed"
  },
  "nurse.h_N": {
@@ -4615,8 +4615,8 @@
    "What are you wearing, Baker?",
    "What are you wearing, baker?"
   ],
-  "lufs": -17.3,
-  "peak": -3.3,
+  "lufs": -16.8,
+  "peak": -3.2,
   "review": "unreviewed"
  },
  "engineer.a": {
@@ -4972,8 +4972,8 @@
    "A Baker",
    "A baker."
   ],
-  "lufs": -17.4,
-  "peak": -3.3,
+  "lufs": -16.8,
+  "peak": -3.1,
   "review": "unreviewed"
  },
  "baker.want": {
@@ -5308,8 +5308,8 @@
    "What are you wearing, principal?",
    "What are you wearing principal?"
   ],
-  "lufs": -17.2,
-  "peak": -1.4,
+  "lufs": -16.8,
+  "peak": -2.8,
   "review": "unreviewed"
  },
  "principal.a": {
@@ -5707,8 +5707,8 @@
    "I want to be an astronaut.",
    "I want to be an astronaut."
   ],
-  "lufs": -17.2,
-  "peak": -2.5,
+  "lufs": -16.7,
+  "peak": -2.1,
   "review": "unreviewed"
  },
  "astronaut.prop": {
@@ -5854,8 +5854,8 @@
    "What about you, singer?",
    "What about you, singer?"
   ],
-  "lufs": -17.3,
-  "peak": -3.2,
+  "lufs": -16.7,
+  "peak": -3.1,
   "review": "unreviewed"
  },
  "astronaut.l1_N": {
@@ -5980,8 +5980,8 @@
    "What about you, singer?",
    "What about you, singer?"
   ],
-  "lufs": -17.3,
-  "peak": -3.2,
+  "lufs": -16.7,
+  "peak": -3.1,
   "review": "unreviewed"
  },
  "singer.a": {
@@ -6358,8 +6358,8 @@
    "I want to be a vet.",
    "I want to be a vet."
   ],
-  "lufs": -17.2,
-  "peak": -1.0,
+  "lufs": -16.9,
+  "peak": -1.3,
   "review": "unreviewed"
  },
  "vet.prop": {
@@ -6400,8 +6400,8 @@
    "Help animals stay healthy.",
    "Help animals stay healthy."
   ],
-  "lufs": -17.1,
-  "peak": -2.8,
+  "lufs": -16.8,
+  "peak": -2.4,
   "review": "unreviewed"
  },
  "vet.cost": {
@@ -6526,7 +6526,7 @@
    "What about you dentists?",
    "What about you, dentist?"
   ],
-  "lufs": -17.4,
+  "lufs": -17.0,
   "peak": -3.1,
   "review": "unreviewed"
  },
@@ -6589,8 +6589,8 @@
    "I'll help animals stay healthy.",
    "I'll help animals stay healthy."
   ],
-  "lufs": -17.0,
-  "peak": -2.8,
+  "lufs": -16.6,
+  "peak": -3.3,
   "review": "unreviewed"
  },
  "vet.intro_N": {
@@ -6652,8 +6652,8 @@
    "What about you dentists?",
    "What about you, dentist?"
   ],
-  "lufs": -17.4,
-  "peak": -3.0,
+  "lufs": -16.9,
+  "peak": -3.1,
   "review": "unreviewed"
  },
  "dentist.a": {
@@ -7198,8 +7198,8 @@
    "I'll have ballet shoes.",
    "I'll have ballet shoes."
   ],
-  "lufs": -17.1,
-  "peak": -3.0,
+  "lufs": -16.7,
+  "peak": -3.2,
   "review": "unreviewed"
  },
  "ballet.l3_L": {
@@ -7387,8 +7387,8 @@
    "A photographer.",
    "A photographer."
   ],
-  "lufs": -17.4,
-  "peak": -1.6,
+  "lufs": -16.9,
+  "peak": -1.7,
   "review": "unreviewed"
  },
  "photographer.want": {
@@ -7408,8 +7408,8 @@
    "I want to be a photographer.",
    "I want to be a photographer."
   ],
-  "lufs": -17.5,
-  "peak": -1.7,
+  "lufs": -16.9,
+  "peak": -1.5,
   "review": "unreviewed"
  },
  "photographer.prop": {
@@ -7450,8 +7450,8 @@
    "Take beautiful pictures.",
    "Take beautiful pictures."
   ],
-  "lufs": -17.0,
-  "peak": -2.5,
+  "lufs": -16.6,
+  "peak": -1.9,
   "review": "unreviewed"
  },
  "photographer.cost": {
@@ -7492,8 +7492,8 @@
    "When I grow up, I want to be a photographer.",
    "When I grow up, I want to be a photographer."
   ],
-  "lufs": -17.1,
-  "peak": -1.8,
+  "lufs": -16.8,
+  "peak": -1.3,
   "review": "unreviewed"
  },
  "photographer.l2_L": {
@@ -7513,8 +7513,8 @@
    "I'll have a camera.",
    "I'll have a camera,"
   ],
-  "lufs": -17.1,
-  "peak": -3.3,
+  "lufs": -16.7,
+  "peak": -3.2,
   "review": "unreviewed"
  },
  "photographer.l3_L": {
@@ -7555,8 +7555,8 @@
    "When I grow up, I want to be a photographer. I'll have a camera. I'll take beautiful pictures.",
    "When I grow up I want to be a photographer. I'll have a camera. I'll take beautiful pictures."
   ],
-  "lufs": -17.0,
-  "peak": -2.3,
+  "lufs": -16.7,
+  "peak": -2.1,
   "review": "unreviewed"
  },
  "photographer.c_L": {
@@ -7597,8 +7597,8 @@
    "What about you, ballet dancer?",
    "What about you, ballet dancer?"
   ],
-  "lufs": -17.0,
-  "peak": -3.0,
+  "lufs": -16.7,
+  "peak": -2.6,
   "review": "unreviewed"
  },
  "photographer.l1_N": {
@@ -7618,8 +7618,8 @@
    "When I grow up, I want to be a photographer.",
    "When I grow up, I want to be a photographer."
   ],
-  "lufs": -17.2,
-  "peak": -1.7,
+  "lufs": -16.7,
+  "peak": -1.0,
   "review": "unreviewed"
  },
  "photographer.l2_N": {
@@ -7660,8 +7660,8 @@
    "I'll take beautiful pictures.",
    "I'll take beautiful pictures."
   ],
-  "lufs": -17.3,
-  "peak": -2.3,
+  "lufs": -16.8,
+  "peak": -3.2,
   "review": "unreviewed"
  },
  "photographer.intro_N": {
@@ -7681,8 +7681,8 @@
    "When I grow up, I want to be a photographer. I'll have a camera. I'll take beautiful pictures.",
    "When I grow up I want to be a photographer. I'll have a camera. I'll take beautiful pictures."
   ],
-  "lufs": -17.1,
-  "peak": -1.8,
+  "lufs": -16.7,
+  "peak": -1.4,
   "review": "unreviewed"
  },
  "photographer.c_N": {
@@ -7723,8 +7723,8 @@
    "What about you, ballet dancer?",
    "What about you, ballet dancer?"
   ],
-  "lufs": -17.2,
-  "peak": -3.0,
+  "lufs": -16.7,
+  "peak": -3.2,
   "review": "unreviewed"
  },
  "teacher.opening1_N": {
@@ -8059,8 +8059,8 @@
    "Glasses",
    "Glasses"
   ],
-  "lufs": -17.2,
-  "peak": -3.1,
+  "lufs": -16.7,
+  "peak": -3.0,
   "review": "unreviewed"
  },
  "student.line1_L": {
@@ -8292,27 +8292,6 @@
   ],
   "lufs": -16.4,
   "peak": -1.8,
-  "review": "unreviewed"
- },
- "g.word.student": {
-  "cue": "g.word.student",
-  "take": "chunk",
-  "role": "guide",
-  "display": "student presenter",
-  "spoken": "student presenter.",
-  "voice": "af_heart",
-  "speed": 0.8,
-  "method": "twice",
-  "file": "g_word_student.mp3",
-  "dur": 1.42,
-  "wpm": 84,
-  "asr_wer": 0.0,
-  "heard": [
-   "Student presenter.",
-   "Student presenter."
-  ],
-  "lufs": -16.4,
-  "peak": -2.2,
   "review": "unreviewed"
  },
  "g.word.all": {
@@ -9048,6 +9027,405 @@
   ],
   "lufs": -16.4,
   "peak": -3.6,
+  "review": "unreviewed"
+ },
+ "g.word.student": {
+  "cue": "g.word.student",
+  "take": "chunk",
+  "role": "guide",
+  "display": "TV presenter",
+  "spoken": "TV presenter.",
+  "voice": "af_heart",
+  "speed": 0.8,
+  "method": "twice",
+  "file": "g_word_student.mp3",
+  "dur": 1.34,
+  "wpm": 90,
+  "asr_wer": 0.0,
+  "heard": [
+   "TV presenter.",
+   "TV presenter"
+  ],
+  "lufs": -16.8,
+  "peak": -3.2,
+  "review": "unreviewed"
+ },
+ "g.this.student": {
+  "cue": "g.this.student",
+  "take": "chunk",
+  "role": "guide",
+  "display": "This is a TV presenter.",
+  "spoken": "This is a TV presenter.",
+  "voice": "af_heart",
+  "speed": 0.8,
+  "method": "direct",
+  "file": "g_this_student.mp3",
+  "dur": 2.05,
+  "wpm": 146,
+  "asr_wer": 0.0,
+  "heard": [
+   "This is a TV presenter.",
+   "This is a TV presenter."
+  ],
+  "lufs": -16.9,
+  "peak": -3.0,
+  "review": "unreviewed"
+ },
+ "student.a": {
+  "cue": "student.a",
+  "take": "chunk",
+  "role": "student",
+  "display": "a TV presenter",
+  "spoken": "a TV presenter.",
+  "voice": "am_puck",
+  "speed": 0.74,
+  "method": "twice",
+  "file": "student_a.mp3",
+  "dur": 1.73,
+  "wpm": 104,
+  "asr_wer": 0.67,
+  "heard": [
+   "a TV presenter.",
+   "A T V presenter."
+  ],
+  "lufs": -16.8,
+  "peak": -3.3,
+  "review": "unreviewed"
+ },
+ "student.want": {
+  "cue": "student.want",
+  "take": "chunk",
+  "role": "student",
+  "display": "I want to be a TV presenter.",
+  "spoken": "I want to be a TV presenter.",
+  "voice": "am_puck",
+  "speed": 0.74,
+  "method": "twice",
+  "file": "student_want.mp3",
+  "dur": 2.48,
+  "wpm": 169,
+  "asr_wer": 0.29,
+  "heard": [
+   "I want to be a TV presenter.",
+   "I want to be a T V presenter."
+  ],
+  "lufs": -17.2,
+  "peak": -3.0,
+  "review": "unreviewed"
+ },
+ "student.prop": {
+  "cue": "student.prop",
+  "take": "chunk",
+  "role": "student",
+  "display": "a microphone",
+  "spoken": "a microphone.",
+  "voice": "am_puck",
+  "speed": 0.74,
+  "method": "twice",
+  "file": "student_prop.mp3",
+  "dur": 1.3,
+  "wpm": 92,
+  "asr_wer": 0.0,
+  "heard": [
+   "a microphone",
+   "a microphone."
+  ],
+  "lufs": -17.3,
+  "peak": -3.2,
+  "review": "unreviewed"
+ },
+ "student.act": {
+  "cue": "student.act",
+  "take": "chunk",
+  "role": "student",
+  "display": "host fun shows",
+  "spoken": "host fun shows.",
+  "voice": "am_puck",
+  "speed": 0.74,
+  "method": "direct",
+  "file": "student_act.mp3",
+  "dur": 1.52,
+  "wpm": 118,
+  "asr_wer": 0.0,
+  "heard": [
+   "host fun shows",
+   "Host fun shows."
+  ],
+  "lufs": -17.2,
+  "peak": -3.4,
+  "review": "unreviewed"
+ },
+ "student.cost": {
+  "cue": "student.cost",
+  "take": "chunk",
+  "role": "student",
+  "display": "a suit and a bow tie",
+  "spoken": "a suit and a bow tie.",
+  "voice": "am_puck",
+  "speed": 0.74,
+  "method": "twice",
+  "file": "student_cost.mp3",
+  "dur": 1.73,
+  "wpm": 208,
+  "asr_wer": 0.0,
+  "heard": [
+   "A suit and a bow tie.",
+   "a suit and a bow tie."
+  ],
+  "lufs": -16.6,
+  "peak": -3.3,
+  "review": "unreviewed"
+ },
+ "student.l1_L": {
+  "cue": "student.l1",
+  "take": "L",
+  "role": "student",
+  "display": "When I grow up, I want to be a TV presenter.",
+  "spoken": "When I grow up, I want to be a TV presenter.",
+  "voice": "am_puck",
+  "speed": 0.58,
+  "method": "line",
+  "file": "student_l1_L.mp3",
+  "dur": 4.34,
+  "wpm": 152,
+  "asr_wer": 0.18,
+  "heard": [
+   "When I grow up, I want to be a TV presenter.",
+   "When I grow up, I want to be a T V presenter."
+  ],
+  "lufs": -16.9,
+  "peak": -3.1,
+  "review": "unreviewed"
+ },
+ "student.l2_L": {
+  "cue": "student.l2",
+  "take": "L",
+  "role": "student",
+  "display": "I'll have a microphone.",
+  "spoken": "I'll have a microphone.",
+  "voice": "am_puck",
+  "speed": 0.58,
+  "method": "line",
+  "file": "student_l2_L.mp3",
+  "dur": 1.99,
+  "wpm": 121,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have a microphone.",
+   "I'll have a microphone."
+  ],
+  "lufs": -17.0,
+  "peak": -3.3,
+  "review": "unreviewed"
+ },
+ "student.l3_L": {
+  "cue": "student.l3",
+  "take": "L",
+  "role": "student",
+  "display": "I'll host fun shows!",
+  "spoken": "I'll host fun shows!",
+  "voice": "am_puck",
+  "speed": 0.58,
+  "method": "line",
+  "file": "student_l3_L.mp3",
+  "dur": 2.04,
+  "wpm": 118,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll host fun shows.",
+   "I'll host fun shows."
+  ],
+  "lufs": -17.2,
+  "peak": -3.4,
+  "review": "unreviewed"
+ },
+ "student.intro_L": {
+  "cue": "student.intro",
+  "take": "L",
+  "role": "student",
+  "display": "When I grow up, I want to be a TV presenter. I'll have a microphone. I'll host fun shows!",
+  "spoken": "When I grow up, I want to be a TV presenter. I'll have a microphone. I'll host fun shows!",
+  "voice": "am_puck",
+  "speed": 0.58,
+  "method": "line",
+  "file": "student_intro_L.mp3",
+  "dur": 8.67,
+  "wpm": 132,
+  "asr_wer": 0.1,
+  "heard": [
+   "When I grow up, I want to be a TV presenter. I'll have a microphone. I'll host fun shows.",
+   "When I grow up I want to be a T V presenter. I'll have a microphone. I'll host fun shows."
+  ],
+  "lufs": -17.1,
+  "peak": -3.2,
+  "review": "unreviewed"
+ },
+ "student.c_L": {
+  "cue": "student.c",
+  "take": "L",
+  "role": "student",
+  "display": "I'm wearing a suit and a bow tie.",
+  "spoken": "I'm wearing a suit and a bow tie.",
+  "voice": "am_puck",
+  "speed": 0.58,
+  "method": "line",
+  "file": "student_c_L.mp3",
+  "dur": 2.86,
+  "wpm": 168,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a suit and a bow tie.",
+   "I'm wearing a suit and a bow tie."
+  ],
+  "lufs": -16.7,
+  "peak": -3.3,
+  "review": "unreviewed"
+ },
+ "student.h_L": {
+  "cue": "student.h",
+  "take": "L",
+  "role": "student",
+  "display": "What are you wearing, Teacher?",
+  "spoken": "What are you wearing, Teacher?",
+  "voice": "am_puck",
+  "speed": 0.58,
+  "method": "line",
+  "file": "student_h_L.mp3",
+  "dur": 2.26,
+  "wpm": 133,
+  "asr_wer": 0.0,
+  "heard": [
+   "What are you wearing, teacher?",
+   "What are you wearing teacher?"
+  ],
+  "lufs": -17.5,
+  "peak": -3.3,
+  "review": "unreviewed"
+ },
+ "student.l1_N": {
+  "cue": "student.l1",
+  "take": "N",
+  "role": "student",
+  "display": "When I grow up, I want to be a TV presenter.",
+  "spoken": "When I grow up, I want to be a TV presenter.",
+  "voice": "am_puck",
+  "speed": 0.7,
+  "method": "line",
+  "file": "student_l1_N.mp3",
+  "dur": 3.69,
+  "wpm": 179,
+  "asr_wer": 0.18,
+  "heard": [
+   "When I grow up, I want to be a TV presenter.",
+   "When I grow up, I want to be a T V presenter."
+  ],
+  "lufs": -17.0,
+  "peak": -3.2,
+  "review": "unreviewed"
+ },
+ "student.l2_N": {
+  "cue": "student.l2",
+  "take": "N",
+  "role": "student",
+  "display": "I'll have a microphone.",
+  "spoken": "I'll have a microphone.",
+  "voice": "am_puck",
+  "speed": 0.7,
+  "method": "line",
+  "file": "student_l2_N.mp3",
+  "dur": 1.65,
+  "wpm": 146,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll have a microphone.",
+   "I'll have a microphone."
+  ],
+  "lufs": -16.9,
+  "peak": -3.2,
+  "review": "unreviewed"
+ },
+ "student.l3_N": {
+  "cue": "student.l3",
+  "take": "N",
+  "role": "student",
+  "display": "I'll host fun shows!",
+  "spoken": "I'll host fun shows!",
+  "voice": "am_puck",
+  "speed": 0.7,
+  "method": "line",
+  "file": "student_l3_N.mp3",
+  "dur": 1.79,
+  "wpm": 134,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'll host fun shows.",
+   "I'll host fun shows."
+  ],
+  "lufs": -17.2,
+  "peak": -3.3,
+  "review": "unreviewed"
+ },
+ "student.intro_N": {
+  "cue": "student.intro",
+  "take": "N",
+  "role": "student",
+  "display": "When I grow up, I want to be a TV presenter. I'll have a microphone. I'll host fun shows!",
+  "spoken": "When I grow up, I want to be a TV presenter. I'll have a microphone. I'll host fun shows!",
+  "voice": "am_puck",
+  "speed": 0.7,
+  "method": "line",
+  "file": "student_intro_N.mp3",
+  "dur": 7.58,
+  "wpm": 150,
+  "asr_wer": 0.1,
+  "heard": [
+   "When I grow up, I want to be a TV presenter. I'll have a microphone. I'll host fun shows.",
+   "When I grow up I want to be a T V presenter. I'll have a microphone. I'll host fun shows."
+  ],
+  "lufs": -17.1,
+  "peak": -3.3,
+  "review": "unreviewed"
+ },
+ "student.c_N": {
+  "cue": "student.c",
+  "take": "N",
+  "role": "student",
+  "display": "I'm wearing a suit and a bow tie.",
+  "spoken": "I'm wearing a suit and a bow tie.",
+  "voice": "am_puck",
+  "speed": 0.7,
+  "method": "line",
+  "file": "student_c_N.mp3",
+  "dur": 2.45,
+  "wpm": 196,
+  "asr_wer": 0.0,
+  "heard": [
+   "I'm wearing a suit and a bow tie.",
+   "I'm wearing a suit and a bow tie."
+  ],
+  "lufs": -16.6,
+  "peak": -3.4,
+  "review": "unreviewed"
+ },
+ "student.h_N": {
+  "cue": "student.h",
+  "take": "N",
+  "role": "student",
+  "display": "What are you wearing, Teacher?",
+  "spoken": "What are you wearing, Teacher?",
+  "voice": "am_puck",
+  "speed": 0.7,
+  "method": "line",
+  "file": "student_h_N.mp3",
+  "dur": 1.8,
+  "wpm": 166,
+  "asr_wer": 0.0,
+  "heard": [
+   "What are you wearing, teacher?",
+   "What are you wearing, teacher?"
+  ],
+  "lufs": -16.8,
+  "peak": -3.4,
   "review": "unreviewed"
  }
 }

@@ -26,7 +26,6 @@ GAMES.buildline = {
     const id = S.role, r = role(id);
     if (r.kind === 'job') return ['find', 'a', 'want', 'l1', 'prop', 'act', 'intro', 'cost'].map(k => ({ id, k }));
     if (id === 'teacher') return [...D.TEACHER.opening.map((t, n) => `opening${n + 1}`), ...D.TEACHER.clothes.map((t, n) => `clothes${n + 1}`), ...D.TEACHER.closing.map((t, n) => `closing${n + 1}`)].map(c => ({ id, k: 'line', cue: 'teacher.' + c }));
-    if (id === 'student') return ['line1', 'line2'].map(c => ({ id, k: 'line', cue: 'student.' + c }));
     return ['dreams', 'work', 'bye'].map(c => ({ id: 'all', k: 'line', cue: 'all.' + c }));
   },
   assets: it => [`img/char/${it.id}.webp`, `img/bg/${it.id}.webp`],
@@ -61,7 +60,7 @@ GAMES.buildline = {
     else if (k === 'prop' && r.box) { target = hotspot(chE, id); target.classList.add('glow'); }
     else target = iconBtn(ctx, steps.icon, 'left:830px;top:120px', steps.label);
     if (k === 'prop' && !r.box && hasPropImg(id)) { const pc = propEl(id); Object.assign(pc.style, { left: '1020px', top: '60px', width: '330px', height: '300px', inset: 'auto' }); pc.style.position = 'absolute'; ctx.area.append(pc); }
-    if (k === 'cost') { const nx = chain()[chain().indexOf(id) + 1]; if (nx) { const n = chEl(nx, { card: true, label: false }); Object.assign(n.style, { left: '800px', top: '320px', width: '210px', height: '260px', opacity: .9 }); ctx.area.append(n); } }
+    if (k === 'cost') { const fc = fullChain(), nx = fc[fc.indexOf(id) + 1]; if (nx) { const n = chEl(nx, { card: true, label: false }); Object.assign(n.style, { left: '800px', top: '320px', width: '210px', height: '260px', opacity: .9 }); ctx.area.append(n); } }
     const run = async () => { for (const c of steps.pre) { if (!ctx.alive()) return; if (steps.lift && c === steps.cue) { chE.classList.remove('lift'); void chE.offsetWidth; chE.classList.add('lift'); } await play(c, { kind: c.endsWith('.intro') || c.endsWith('.c') || c.includes('.h') ? 'cue' : 'frag', owner: chE }); await wait(250); } };
     ctx.replay = run;
     await ins(k === 'prop' ? 'Find it!' : 'Look!'); if (!ctx.alive()) return;
@@ -312,9 +311,9 @@ GAMES.mic = {
 /* ================= REHEARSE ================= */
 function myLines(id) {
   const r = role(id);
+  if (r.presenter) return [{ name: 'My job', cues: [id + '.intro'], frags: [id + '.a', id + '.want', id + '.prop', id + '.act'] }, { name: 'My costume', cues: ['student.line1', id + '.c', handoffCue(id)], frags: [id + '.cost'] }, { name: 'Closing line', cues: ['student.line2'], frags: [] }];
   if (r.kind === 'job') return [{ name: 'My job', cues: [id + '.intro'], frags: [id + '.a', id + '.want', id + '.prop', id + '.act'] }, { name: 'My costume', cues: [id + '.c', ...(handoffText(id) ? [handoffCue(id)] : [])], frags: [id + '.cost'] }];
   if (id === 'teacher') return [['Opening', 'opening', 5], ['Costumes', 'clothes', 3], ['Closing', 'closing', 3]].map(([n, k, c]) => ({ name: n, cues: Array.from({ length: c }, (_, i) => `teacher.${k}${i + 1}`), frags: k === 'opening' ? ['teacher.a', 'teacher.prop'] : k === 'clothes' ? ['teacher.cost'] : [] }));
-  if (id === 'student') return [{ name: 'Line 1', cues: ['student.line1'], frags: [] }, { name: 'Line 2', cues: ['student.line2'], frags: [] }];
   return [['dreams'], ['work'], ['bye']].map(([k]) => ({ name: 'Chorus', cues: ['all.' + k], frags: [] }));
 }
 GAMES.myrole = {
@@ -337,11 +336,11 @@ GAMES.myrole = {
 GAMES.passturn = {
   title: 'Pass the Turn', group: 'rehearse', icon: 'pass', face: 'police',
   tip: { prompt: 'What are you wearing? … Pass the turn!', gesture: 'Open palm toward the next friend.', prop: 'Costume pieces.', nonverbal: 'Turning to the next friend with an open palm passes the turn.' },
-  items: () => ['teacher', ...chain()].map(id => ({ id })),
+  items: () => fullChain().map(id => ({ id })),
   async round(ctx) {
-    const id = ctx.item.id, list = chain(), nx = id === 'teacher' ? list[0] : list[list.indexOf(id) + 1];
+    const id = ctx.item.id, list = fullChain(), nx = list[list.indexOf(id) + 1];
     const chE = bigChar(ctx, id, { x: 130, y: 30, w: 500, h: 600 });
-    const cues = id === 'teacher' ? ['teacher.clothes1', 'teacher.clothes2', 'teacher.clothes3'] : [id + '.c', ...(nx ? [handoffCue(id)] : [])];
+    const cues = id === 'teacher' ? ['teacher.clothes1', 'teacher.clothes2', 'teacher.clothes3'] : id === 'student' ? ['student.line1', 'student.c', 'student.h'] : [id + '.c', ...(nx ? [handoffCue(id)] : [])];
     const say = async () => { for (const c of cues) { if (!ctx.alive()) return; await play(c, { kind: 'cue', owner: chE }); await wait(300); } }; ctx.replay = say;
     await say(); if (!ctx.alive()) return;
     if (!nx) { await play('student.line2', { kind: 'cue' }); return ctx.done(); }
