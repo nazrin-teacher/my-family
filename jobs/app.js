@@ -187,7 +187,7 @@ const wait = ms => new Promise(res => later(res, ms));
 function teardown() {
   RUN++; stopAudio(); TIMERS.forEach(clearTimeout); TIMERS = [];
   capShow(null); $('#area').innerHTML = ''; $('#area').className = '';
-  ['.panel', '.fail', '.pause'].forEach(s => document.querySelectorAll(s).forEach(e => { if (!e.classList.contains('keep')) e.remove(); }));
+  ['.panel', '.fail', '.pause', '.showgo'].forEach(s => document.querySelectorAll(s).forEach(e => { if (!e.classList.contains('keep')) e.remove(); }));
   const n = $('#bNext'); n.className = 'big'; n.onclick = null; n.style.opacity = ''; $('#bNext2').classList.remove('ready');
   $('#curtain').classList.remove('shut');
 }

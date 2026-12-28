@@ -366,7 +366,8 @@ GAMES.bigshow = {
     const say = () => play(realCue, { kind: 'cue', owner: chE }); ctx.replay = say;
     if (ctx.item.i === 0) {   /* opening reveal */
       const c2 = $('#curtain'); c2.classList.add('shut'); await wait(200); if (!ctx.alive()) { c2.classList.remove('shut'); return; }
-      const go = pillBtn(ctx, `${svg('play')} Start the show`, 'left:600px;top:330px;height:140px;font-size:46px;z-index:40'); await tapOnce(go, false); go.remove();
+      const go = pillBtn(ctx, `${svg('play')} Start the show`, 'left:600px;top:330px;height:140px;font-size:46px;z-index:40'); go.classList.add('showgo'); $('#stage').append(go);   /* above the closed curtain */
+      await tapOnce(go, false); go.remove();
       if (!ctx.alive()) { c2.classList.remove('shut'); return; }
       c2.querySelectorAll('i').forEach(x => x.style.transitionDuration = S.reduce ? '0s' : '1.6s'); c2.classList.remove('shut'); fx('chime');
       await ins("Let's start the show!"); c2.querySelectorAll('i').forEach(x => x.style.transitionDuration = ''); if (!ctx.alive()) return;
